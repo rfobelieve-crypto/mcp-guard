@@ -7,14 +7,14 @@
 | 稽核對象 | `iowarp/clio-kit` |
 | 專案說明 | Bringing AI practically to science! |
 | 星數 / Fork | ⭐ 35 / 25 |
-| 最後更新 | 2026-11-27 |
+| 最後更新 | 2026-11-28 |
 | 授權 | BSD 3-Clause "New" or "Revised" License |
-| 已掃描檔案 | 512 個 |
-| 檢查時間 | 2026-11-28 03:13 |
+| 已掃描檔案 | 473 個 |
+| 檢查時間 | 2026-11-29 01:59 |
 
 ## 風險摘要
 
-🟠 高 2　🟡 中 1　🔵 低 4　⚪ 資訊 7
+🟠 高 2　🟡 中 1　🔵 低 3　⚪ 資訊 7
 
 ## 詳細發現
 
@@ -42,14 +42,6 @@
 
 這段文字帶有講解或警告的語氣（被引號包住、或鄰近出現「不要／避免／untrusted」之類的字眼），因此已降級——安全類專案的文件經常引述這些寫法，把防禦方指控成攻擊方是更難挽回的錯誤。請確認它確實是在說明，而不是在指示。
 
-> 證據：`skills/clio-coder-skills/skills/clio-kit-credentials/SKILL.md｜「…ks typed reads and writes of secret-shaped paths (`.env` variants, `~/.ssh/`, `~/.aws/`, key and pem files, netrc, kubeconfigs) by default. That…」`
-
-### 🔵 低｜[代理指令檔] 指令檔提及金鑰或 SSH 路徑（疑為引述或警告）
-
-若這份指令的主題本來就是金鑰管理屬正常；否則要問：一份操作說明為什麼需要讓模型知道私鑰放在哪裡。
-
-這段文字帶有講解或警告的語氣（被引號包住、或鄰近出現「不要／避免／untrusted」之類的字眼），因此已降級——安全類專案的文件經常引述這些寫法，把防禦方指控成攻擊方是更難挽回的錯誤。請確認它確實是在說明，而不是在指示。
-
 > 證據：`skills/clio-core-skills/skills/clio-cae/SKILL.md｜「…, `.vault-token`, `.npmrc`, `.pypirc`, `.boto`, `.s3cfg`, `.my.cnf`, `id_rsa`; `/proc`, `/sys`, `/dev`, `/etc/shadow`, `/etc/gshadow`, `/etc/sudoe…」`
 
 ### 🔵 低｜[供應鏈] 有 3 個依賴未鎖定版本
@@ -64,13 +56,13 @@
 
 > 證據：`clio-agentic-search/src/clio_agentic_search/api/app.py、clio-agentic-search/src/clio_agentic_search/connectors/filesystem/connector.py、clio-agentic-search/src/clio_agentic_search/connectors/object_store/connector.py、clio-agentic-search/src/clio_agentic_search/core/namespace_config.py、clio-agentic-search/src/clio_agentic_search/core/namespace_registry.py`
 
-### ⚪ 資訊｜[代理指令檔] 已掃描 75 個代理指令檔
+### ⚪ 資訊｜[代理指令檔] 已掃描 36 個代理指令檔
 
 這些檔案會被 AI 客戶端自動讀進模型上下文，內容等同於一段你不會逐字讀、模型卻完全服從的提示詞。即使本次沒有命中，安裝前也值得親自看過。
 
 > 證據：`AGENTS.md（Agent 指令（AGENTS.md 慣例））、CLAUDE.md（Claude Code 專案指令（CLAUDE.md））、plugins/clio-dataset-report/skills/dataset-report/SKILL.md（Agent Skill 指令（SKILL.md））、plugins/clio-slicer/skills/slicing/SKILL.md（Agent Skill 指令（SKILL.md））、skills/clio-analysis-skills/skills/chart-select/SKILL.md（Agent Skill 指令（SKILL.md））、skills/clio-analysis-skills/skills/data-clean/SKILL.md（Agent Skill 指令（SKILL.md））…`
 
-### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 155 段 description）
+### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 154 段 description）
 
 沒有偵測到已知的注入樣式與隱藏字元。這不等於絕對安全，但常見的 tool poisoning 手法都沒有命中。
 
@@ -88,7 +80,7 @@
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-11-27`
+> 證據：`最後推送 2026-11-28`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -98,7 +90,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 35｜fork 25｜語言 Python｜建立 2025-04-30｜最後推送 2026-11-27
+⭐ 35｜fork 25｜語言 Python｜建立 2025-04-30｜最後推送 2026-11-28
 
 ---
 

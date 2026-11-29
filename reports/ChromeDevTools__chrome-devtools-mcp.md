@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `ChromeDevTools/chrome-devtools-mcp` |
 | 專案說明 | Chrome DevTools for coding agents |
-| 星數 / Fork | ⭐ 59641 / 4857 |
-| 最後更新 | 2026-11-27 |
+| 星數 / Fork | ⭐ 59732 / 4844 |
+| 最後更新 | 2026-11-29 |
 | 授權 | Apache License 2.0 |
 | npm 套件 | `chrome-devtools-mcp` |
 | 已掃描檔案 | 378 個 |
-| 檢查時間 | 2026-11-28 03:06 |
+| 檢查時間 | 2026-11-29 01:53 |
 
 ## 風險摘要
 
@@ -73,7 +73,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`scripts/count_tokens.ts、scripts/eval_gemini.ts、scripts/gclient-sync.ts、scripts/profile/footprint_mcp.ts、scripts/profile/profile_mcp.ts`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（112 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（116 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -97,11 +97,11 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 1 天內有更新
+### ⚪ 資訊｜[維護] 最近 0 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-11-27`
+> 證據：`最後推送 2026-11-29`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -111,7 +111,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 59641｜fork 4857｜語言 TypeScript｜建立 2025-09-11｜最後推送 2026-11-27
+⭐ 59732｜fork 4844｜語言 TypeScript｜建立 2025-09-11｜最後推送 2026-11-29
 
 ---
 
