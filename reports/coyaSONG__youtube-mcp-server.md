@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `coyaSONG/youtube-mcp-server` |
 | 專案說明 | Citation-ready YouTube research for AI agents — transcript search, exact timesta |
-| 星數 / Fork | ⭐ 27 / 13 |
+| 星數 / Fork | ⭐ 28 / 13 |
 | 最後更新 | 2026-11-13 |
 | 授權 | MIT License |
 | npm 套件 | `@coyasong/youtube-mcp-server` |
 | 已掃描檔案 | 44 個 |
-| 檢查時間 | 2026-11-29 01:59 |
+| 檢查時間 | 2026-11-30 02:34 |
 
 ## 風險摘要
 
@@ -63,7 +63,7 @@
 
 > 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 15 天內有更新
+### ⚪ 資訊｜[維護] 最近 16 天內有更新
 
 專案仍在活躍維護中。
 
@@ -77,7 +77,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 27｜fork 13｜語言 TypeScript｜建立 2025-03-31｜最後推送 2026-11-13
+⭐ 28｜fork 13｜語言 TypeScript｜建立 2025-03-31｜最後推送 2026-11-13
 
 ---
 

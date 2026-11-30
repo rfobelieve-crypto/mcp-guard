@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `KnockOutEZ/wigolo` |
 | 專案說明 | The go-to web for your AI coding agent — local-first search, fetch, crawl & rese |
-| 星數 / Fork | ⭐ 5567 / 466 |
-| 最後更新 | 2026-11-28 |
+| 星數 / Fork | ⭐ 5567 / 468 |
+| 最後更新 | 2026-11-29 |
 | 授權 | Other |
 | npm 套件 | `wigolo` |
 | 已掃描檔案 | 407 個 |
-| 檢查時間 | 2026-11-29 01:55 |
+| 檢查時間 | 2026-11-30 02:30 |
 
 ## 風險摘要
 
@@ -19,11 +19,11 @@
 
 ## 詳細發現
 
-### 🟡 中｜[權限] 會連往 84 個外部主機
+### 🟡 中｜[權限] 會連往 106 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`a.com、a.example、acme.example、also-good.com、api.example.com、api.indexnow.org、api.npmjs.org、api.web3forms.com、auth0.com、b.com…`
+> 證據：`a.com、a.example、acme.example、also-good.com、angular.dev、api.example.com、api.indexnow.org、api.npmjs.org、api.web3forms.com、auth0.com…`
 
 ### 🔵 低｜[供應鏈] 有 38 個依賴未鎖定版本
 
@@ -41,13 +41,13 @@
 
 環境變數常存放 API 金鑰。確認它只讀自己需要的那幾個。「瀏覽器／網頁自動化」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`assets/brand/generate.cjs、benchmarks/embedding/runner.ts、benchmarks/extraction/per-category.ts、benchmarks/perf/tool-latency.ts、benchmarks/search/rerank-quality.ts`
+> 證據：`assets/brand/generate.cjs、benchmarks/embedding/runner.ts、benchmarks/extraction/per-category.ts、benchmarks/perf/tool-latency.ts、benchmarks/referee/runner.ts`
 
 ### 🔵 低｜[權限] 會執行外部指令 / 開子行程（符合宣稱用途）
 
 這個 MCP 能在你的電腦上執行系統指令。「瀏覽器／網頁自動化」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`mcpb/server/index.cjs、packages/wigolo-langchain/wigolo_langchain/client.py、packages/wigolo-llamaindex/wigolo_llamaindex/client.py、packages/wigolo-vercel-ai-sdk/src/client.ts、packages/wigolo-vercel-ai-sdk/src/index.ts`
+> 證據：`benchmarks/referee/runner.ts、benchmarks/referee/runtime.ts、mcpb/server/index.cjs、packages/wigolo-langchain/wigolo_langchain/client.py、packages/wigolo-llamaindex/wigolo_llamaindex/client.py`
 
 ### ⚪ 資訊｜[代理指令檔] 已掃描 14 個代理指令檔
 
@@ -73,7 +73,7 @@
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-11-28`
+> 證據：`最後推送 2026-11-29`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -83,7 +83,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 5567｜fork 466｜語言 TypeScript｜建立 2026-04-12｜最後推送 2026-11-28
+⭐ 5567｜fork 468｜語言 TypeScript｜建立 2026-04-12｜最後推送 2026-11-29
 
 ---
 

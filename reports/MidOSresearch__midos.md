@@ -7,14 +7,14 @@
 | 稽核對象 | `MidOSresearch/midos` |
 | 專案說明 | Agentic OS that runs on any Linux — curated knowledge API for AI agents: MCP too |
 | 星數 / Fork | ⭐ 8 / 5 |
-| 最後更新 | 2026-05-03 |
+| 最後更新 | 2026-11-30 |
 | 授權 | MIT License |
 | 已掃描檔案 | 313 個 |
-| 檢查時間 | 2026-11-29 01:59 |
+| 檢查時間 | 2026-11-30 02:34 |
 
 ## 風險摘要
 
-🟡 中 2　🔵 低 3　⚪ 資訊 6
+🟡 中 1　🔵 低 3　⚪ 資訊 7
 
 ## 詳細發現
 
@@ -23,12 +23,6 @@
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
 > 證據：`astro.build、cloud.umami.is、dotenvx.com、feross.org、locize.com、midos.dev、opencollective.com、patreon.com、paulmillr.com、paypal.me…`
-
-### 🟡 中｜[維護] 約 7 個月沒有更新
-
-更新頻率偏低，導入前先確認它仍相容你的 MCP 客戶端。
-
-> 證據：`最後推送 2026-05-03`
 
 ### 🔵 低｜[供應鏈] 有 7 個依賴未鎖定版本
 
@@ -68,6 +62,12 @@
 
 > 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
+### ⚪ 資訊｜[維護] 最近 0 天內有更新
+
+專案仍在活躍維護中。
+
+> 證據：`最後推送 2026-11-30`
+
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
 發布者只證明了自己擁有那個 GitHub 帳號——任何人都能註冊帳號並登錄。這不是負面訊號，但它提供的保證僅止於「有個帳號」。
@@ -76,7 +76,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 8｜fork 5｜語言 Python｜建立 2026-02-14｜最後推送 2026-05-03
+⭐ 8｜fork 5｜語言 Python｜建立 2026-02-14｜最後推送 2026-11-30
 
 ---
 

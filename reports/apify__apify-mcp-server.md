@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `apify/apify-mcp-server` |
 | 專案說明 | The Apify MCP server enables your AI agents to extract data from social media, s |
-| 星數 / Fork | ⭐ 18324 / 494 |
+| 星數 / Fork | ⭐ 18467 / 498 |
 | 最後更新 | 2026-11-27 |
 | 授權 | MIT License |
 | npm 套件 | `@apify/actors-mcp-server` |
 | 已掃描檔案 | 400 個 |
-| 檢查時間 | 2026-11-29 01:56 |
+| 檢查時間 | 2026-11-30 02:31 |
 
 ## 風險摘要
 
@@ -73,7 +73,7 @@
 
 > 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 2 天內有更新
+### ⚪ 資訊｜[維護] 最近 3 天內有更新
 
 專案仍在活躍維護中。
 
@@ -87,7 +87,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 18324｜fork 494｜語言 TypeScript｜建立 2025-01-02｜最後推送 2026-11-27
+⭐ 18467｜fork 498｜語言 TypeScript｜建立 2025-01-02｜最後推送 2026-11-27
 
 ---
 

@@ -7,11 +7,11 @@
 | 稽核對象 | `AlgoVaultLabs/crypto-quant-signal-mcp` |
 | 專案說明 | AI trading brain for crypto perps — composite signals, funding rate arb scanning |
 | 星數 / Fork | ⭐ 10 / 5 |
-| 最後更新 | 2026-11-28 |
+| 最後更新 | 2026-11-29 |
 | 授權 | MIT License |
 | npm 套件 | `crypto-quant-signal-mcp` |
 | 已掃描檔案 | 403 個 |
-| 檢查時間 | 2026-11-29 01:57 |
+| 檢查時間 | 2026-11-30 02:32 |
 
 ## 風險摘要
 
@@ -23,7 +23,7 @@
 
 確認它存取的路徑範圍，避免它能讀到憑證、金鑰或私人文件。但它自述是「第三方 API 串接」，這類用途通常**不需要**這個能力。請確認這是必要功能，而不是多餘或被夾帶的權限。
 
-> 證據：`.github/workflows/deploy.yml、audits/knowledge-shape-snapshot-2026-05-18.json`
+> 證據：`.github/workflows/deploy.yml`
 
 ### 🟠 高｜[權限] ⚠ 會執行外部指令 / 開子行程（超出宣稱用途）
 
@@ -75,11 +75,11 @@
 
 > 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 1 天內有更新
+### ⚪ 資訊｜[維護] 最近 0 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-11-28`
+> 證據：`最後推送 2026-11-29`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -89,7 +89,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 10｜fork 5｜語言 TypeScript｜建立 2026-04-04｜最後推送 2026-11-28
+⭐ 10｜fork 5｜語言 TypeScript｜建立 2026-04-04｜最後推送 2026-11-29
 
 ---
 

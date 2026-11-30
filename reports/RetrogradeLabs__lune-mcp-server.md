@@ -7,11 +7,11 @@
 | 稽核對象 | `RetrogradeLabs/lune-mcp-server` |
 | 專案說明 | Official MCP server for Lune Research: search top-tier papers and methodology gu |
 | 星數 / Fork | ⭐ 4 / 1 |
-| 最後更新 | 2026-11-27 |
+| 最後更新 | 2026-11-29 |
 | 授權 | MIT License |
 | npm 套件 | `@retrograde-labs/lune-mcp-server` |
 | 已掃描檔案 | 88 個 |
-| 檢查時間 | 2026-11-29 01:59 |
+| 檢查時間 | 2026-11-30 02:34 |
 
 ## 風險摘要
 
@@ -29,7 +29,7 @@
 
 依賴用浮動版號，代表未來自動拉到的新版可能與你稽核過的內容不同。
 
-> 證據：`ajv@^8.20.0、express@^5.3.0、jose@^6.2.18、ky@^2.2.0、redis@^6.3.1、zod@^4.6.7…`
+> 證據：`ajv@^8.20.0、express@^5.3.0、jose@^6.2.18、ky@^2.2.0、redis@^6.4.0、zod@^4.6.7…`
 
 ### 🔵 低｜[權限] 會讀取環境變數（符合宣稱用途）
 
@@ -67,11 +67,11 @@
 
 > 證據：`API_KEY、PASSWORD、PRIVATE_KEY、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 2 天內有更新
+### ⚪ 資訊｜[維護] 最近 1 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-11-27`
+> 證據：`最後推送 2026-11-29`
 
 ### ⚪ 資訊｜[身分] 官方 registry：網域驗證
 
@@ -81,7 +81,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 4｜fork 1｜語言 TypeScript｜建立 2026-05-10｜最後推送 2026-11-27
+⭐ 4｜fork 1｜語言 TypeScript｜建立 2026-05-10｜最後推送 2026-11-29
 
 ---
 

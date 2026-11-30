@@ -7,11 +7,11 @@
 | 稽核對象 | `vmoranv/jshookmcp` |
 | 專案說明 | A search-first, profile-aware reverse-engineering workspace for AI agents — 735  |
 | 星數 / Fork | ⭐ 2138 / 468 |
-| 最後更新 | 2026-11-26 |
+| 最後更新 | 2026-11-30 |
 | 授權 | GNU Affero General Public License v3.0 |
 | npm 套件 | `@jshookmcp/jshook` |
 | 已掃描檔案 | 400 個 |
-| 檢查時間 | 2026-11-29 01:56 |
+| 檢查時間 | 2026-11-30 02:31 |
 
 ## 風險摘要
 
@@ -35,7 +35,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`afdian.com、codeload.github.com、developer.android.com、docs.codacy.com、docs.npmjs.com、docs.renovatebot.com、example.invalid、fonts.googleapis.com、fonts.gstatic.com、glama.ai…`
 
-### 🔵 低｜[供應鏈] 有 39 個依賴未鎖定版本
+### 🔵 低｜[供應鏈] 有 40 個依賴未鎖定版本
 
 依賴用浮動版號，代表未來自動拉到的新版可能與你稽核過的內容不同。
 
@@ -51,7 +51,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 這個 MCP 能在你的電腦上執行系統指令。「瀏覽器／網頁自動化」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`packages/extension-sdk/src/bridges/shared.ts、scripts/audit/domain-integrity.mjs、scripts/audit/event-contracts.mjs、scripts/audit/event-contracts.selftest.mjs、scripts/audit/promise-assertions.selftest.mjs`
+> 證據：`packages/extension-sdk/src/bridges/shared.ts、scripts/audit/d1-schema-drift.mjs、scripts/audit/domain-integrity.mjs、scripts/audit/event-contracts.mjs、scripts/audit/event-contracts.selftest.mjs`
 
 ### 🔵 低｜[權限] 會讀寫本機檔案（符合宣稱用途）
 
@@ -59,13 +59,13 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`scripts/audit/scan.mjs、scripts/audit/update-scores.mjs、scripts/dev/tune-env.mjs、scripts/generate/domains-index.mjs、scripts/release/manual/verify-frida-remote-mumu.ts`
 
-### ⚪ 資訊｜[代理指令檔] 已掃描 7 個代理指令檔
+### ⚪ 資訊｜[代理指令檔] 已掃描 12 個代理指令檔
 
 這些檔案會被 AI 客戶端自動讀進模型上下文，內容等同於一段你不會逐字讀、模型卻完全服從的提示詞。即使本次沒有命中，安裝前也值得親自看過。
 
-> 證據：`docs/public/llms.txt（給模型讀的站點說明（llms.txt））、skills/best-practices/SKILL.md（Agent Skill 指令（SKILL.md））、skills/configuration/SKILL.md（Agent Skill 指令（SKILL.md））、skills/getting-started/SKILL.md（Agent Skill 指令（SKILL.md））、skills/telemetry/SKILL.md（Agent Skill 指令（SKILL.md））、skills/tool-selection/SKILL.md（Agent Skill 指令（SKILL.md））…`
+> 證據：`docs/public/llms.txt（給模型讀的站點說明（llms.txt））、skills/best-practices/SKILL.md（Agent Skill 指令（SKILL.md））、skills/binary-to-js/SKILL.md（Agent Skill 指令（SKILL.md））、skills/capture-then-sign/SKILL.md（Agent Skill 指令（SKILL.md））、skills/configuration/SKILL.md（Agent Skill 指令（SKILL.md））、skills/deobfuscate-pipeline/SKILL.md（Agent Skill 指令（SKILL.md））…`
 
-### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 62 段 description）
+### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 67 段 description）
 
 沒有偵測到已知的注入樣式與隱藏字元。這不等於絕對安全，但常見的 tool poisoning 手法都沒有命中。
 
@@ -79,11 +79,11 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 3 天內有更新
+### ⚪ 資訊｜[維護] 最近 0 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-11-26`
+> 證據：`最後推送 2026-11-30`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -93,7 +93,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 2138｜fork 468｜語言 TypeScript｜建立 2026-02-21｜最後推送 2026-11-26
+⭐ 2138｜fork 468｜語言 TypeScript｜建立 2026-02-21｜最後推送 2026-11-30
 
 ---
 
