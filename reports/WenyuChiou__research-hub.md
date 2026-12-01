@@ -5,12 +5,12 @@
 | 項目 | 內容 |
 |---|---|
 | 稽核對象 | `WenyuChiou/research-hub` |
-| 專案說明 | Local-first, evidence-grounded research workstation connecting AI agents (Claude |
+| 專案說明 | Local-first AI research workstation connecting Claude, Codex, Gemini & Antigravi |
 | 星數 / Fork | ⭐ 73 / 17 |
-| 最後更新 | 2026-11-29 |
+| 最後更新 | 2026-11-30 |
 | 授權 | MIT License |
 | 已掃描檔案 | 415 個 |
-| 檢查時間 | 2026-11-30 02:34 |
+| 檢查時間 | 2026-12-01 09:50 |
 
 ## 風險摘要
 
@@ -28,11 +28,11 @@
 
 eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻可能來自外部輸入。請確認被執行的字串不可被使用者或遠端資料操控。
 
-### 🟡 中｜[權限] 會連往 49 個外部主機
+### 🟡 中｜[權限] 會連往 43 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`a9.com、api.adsabs.harvard.edu、api.biorxiv.org、api.crossref.org、api.figshare.com、api.ies.ed.gov、api.openalex.org、api.search.brave.com、api.semanticscholar.org、api.ssrn.com…`
+> 證據：`a9.com、api.adsabs.harvard.edu、api.biorxiv.org、api.crossref.org、api.figshare.com、api.ies.ed.gov、api.openalex.org、api.semanticscholar.org、api.unpaywall.org、api.zotero.org…`
 
 ### 🔵 低｜[供應鏈] 有 9 個依賴未鎖定版本
 
@@ -44,7 +44,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 確認它存取的路徑範圍，避免它能讀到憑證、金鑰或私人文件。「程式碼／版控工具」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`docs/demo/build_demo_gif.py、docs/demo/crop_dashboard_tabs.py、scripts/backfill_zotero.py、scripts/check_claims_schema.py、scripts/check_profile_bundle_compatibility.py`
+> 證據：`docs/demo/build_demo_gif.py、docs/demo/crop_dashboard_tabs.py、scripts/backfill_zotero.py、scripts/check_profile_bundle_compatibility.py、scripts/classify_ci_changes.py`
 
 ### 🔵 低｜[權限] 會執行外部指令 / 開子行程（符合宣稱用途）
 
@@ -64,7 +64,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`AGENTS.md（Agent 指令（AGENTS.md 慣例））、CLAUDE.md（Claude Code 專案指令（CLAUDE.md））、SKILL.md（Agent Skill 指令（SKILL.md））、skills/gap-to-topic/SKILL.md（Agent Skill 指令（SKILL.md））、skills/literature-triage-matrix/SKILL.md（Agent Skill 指令（SKILL.md））、skills/notebooklm-brief-verifier/SKILL.md（Agent Skill 指令（SKILL.md））…`
 
-### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 65 段 description）
+### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 66 段 description）
 
 沒有偵測到已知的注入樣式與隱藏字元。這不等於絕對安全，但常見的 tool poisoning 手法都沒有命中。
 
@@ -82,7 +82,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-11-29`
+> 證據：`最後推送 2026-11-30`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -92,7 +92,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 73｜fork 17｜語言 Python｜建立 2026-04-06｜最後推送 2026-11-29
+⭐ 73｜fork 17｜語言 Python｜建立 2026-04-06｜最後推送 2026-11-30
 
 ---
 

@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `SidneyBissoli/medical-terminologies-mcp` |
 | 專案說明 | Unified MCP server for six medical terminologies (ICD-11, LOINC, RxNorm, MeSH, A |
-| 星數 / Fork | ⭐ 17 / 6 |
-| 最後更新 | 2026-11-29 |
+| 星數 / Fork | ⭐ 18 / 6 |
+| 最後更新 | 2026-11-30 |
 | 授權 | MIT License |
 | npm 套件 | `medical-terminologies-mcp` |
 | 已掃描檔案 | 296 個 |
-| 檢查時間 | 2026-11-30 02:32 |
+| 檢查時間 | 2026-12-01 09:49 |
 
 ## 風險摘要
 
@@ -73,11 +73,11 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`API_KEY、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 0 天內有更新
+### ⚪ 資訊｜[維護] 最近 1 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-11-29`
+> 證據：`最後推送 2026-11-30`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -87,7 +87,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 17｜fork 6｜語言 TypeScript｜建立 2026-01-18｜最後推送 2026-11-29
+⭐ 18｜fork 6｜語言 TypeScript｜建立 2026-01-18｜最後推送 2026-11-30
 
 ---
 

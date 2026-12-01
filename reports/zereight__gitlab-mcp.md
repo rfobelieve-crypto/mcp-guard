@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `zereight/gitlab-mcp` |
 | 專案說明 | MCP server for GitLab: 288 tools for projects, MRs, issues, pipelines, wikis and |
-| 星數 / Fork | ⭐ 2131 / 378 |
-| 最後更新 | 2026-11-30 |
+| 星數 / Fork | ⭐ 2132 / 379 |
+| 最後更新 | 2026-12-01 |
 | 授權 | MIT License |
 | npm 套件 | `@zereight/mcp-gitlab` |
 | 已掃描檔案 | 400 個 |
-| 檢查時間 | 2026-11-30 02:31 |
+| 檢查時間 | 2026-12-01 09:47 |
 
 ## 風險摘要
 
@@ -37,7 +37,7 @@ npm/pnpm 安裝過程就會執行這段指令——你還沒使用它，程式�
 
 > 證據：`"prepare": "npm run build"`
 
-### 🟡 中｜[權限] 會連往 59 個外部主機
+### 🟡 中｜[權限] 會連往 60 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
@@ -53,7 +53,7 @@ npm/pnpm 安裝過程就會執行這段指令——你還沒使用它，程式�
 
 環境變數常存放 API 金鑰。確認它只讀自己需要的那幾個。「第三方 API 串接」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`auth-cli.ts、config.ts、customSchemas.ts、mcp-server/src/utils.ts、oauth.ts`
+> 證據：`auth-cli.ts、config-validate.ts、config.ts、customSchemas.ts、mcp-server/src/utils.ts`
 
 ### ⚪ 資訊｜[代理指令檔] 已掃描 30 個代理指令檔
 
@@ -79,7 +79,7 @@ npm/pnpm 安裝過程就會執行這段指令——你還沒使用它，程式�
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-11-30`
+> 證據：`最後推送 2026-12-01`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -89,7 +89,7 @@ npm/pnpm 安裝過程就會執行這段指令——你還沒使用它，程式�
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 2131｜fork 378｜語言 TypeScript｜建立 2025-02-11｜最後推送 2026-11-30
+⭐ 2132｜fork 379｜語言 TypeScript｜建立 2025-02-11｜最後推送 2026-12-01
 
 ---
 

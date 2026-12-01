@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `homeassistant-ai/ha-mcp` |
 | 專案說明 | Configure and automate Home Assistant with Claude, ChatGPT, and other AI assista |
-| 星數 / Fork | ⭐ 8187 / 483 |
-| 最後更新 | 2026-11-30 |
+| 星數 / Fork | ⭐ 8205 / 485 |
+| 最後更新 | 2026-12-01 |
 | 授權 | MIT License |
 | 已掃描檔案 | 412 個 |
-| 檢查時間 | 2026-11-30 02:29 |
+| 檢查時間 | 2026-12-01 09:46 |
 
 ## 風險摘要
 
@@ -46,11 +46,11 @@
 
 eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻可能來自外部輸入。請確認被執行的字串不可被使用者或遠端資料操控。
 
-### 🟡 中｜[權限] 會連往 15 個外部主機
+### 🟡 中｜[權限] 會連往 13 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`astral.sh、chatgpt.com、claude.ai、claude.com、code.claude.com、coderabbit.ai、docs.renovatebot.com、example.customurl.com、ghcr.io、ha-mcp-demo-server.qc-h.net…`
+> 證據：`chatgpt.com、claude.ai、claude.com、coderabbit.ai、docs.renovatebot.com、example.customurl.com、ghcr.io、ha-mcp-demo-server.qc-h.net、ha.example.com、homeassistant-ai.github.io…`
 
 ### 🔵 低｜[供應鏈] 有 15 個依賴未鎖定版本
 
@@ -88,7 +88,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-11-30`
+> 證據：`最後推送 2026-12-01`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -98,7 +98,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 8187｜fork 483｜語言 Python｜建立 2025-09-14｜最後推送 2026-11-30
+⭐ 8205｜fork 485｜語言 Python｜建立 2025-09-14｜最後推送 2026-12-01
 
 ---
 

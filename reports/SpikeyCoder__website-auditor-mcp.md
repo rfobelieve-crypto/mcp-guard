@@ -7,11 +7,11 @@
 | 稽核對象 | `SpikeyCoder/website-auditor-mcp` |
 | 專案說明 | （無） |
 | 星數 / Fork | ⭐ 1 / 0 |
-| 最後更新 | 2026-11-30 |
+| 最後更新 | 2026-12-01 |
 | 授權 | MIT License |
 | npm 套件 | `website-auditor-mcp` |
-| 已掃描檔案 | 163 個 |
-| 檢查時間 | 2026-11-30 02:33 |
+| 已掃描檔案 | 176 個 |
+| 檢查時間 | 2026-12-01 09:49 |
 
 ## 風險摘要
 
@@ -19,7 +19,7 @@
 
 ## 詳細發現
 
-### 🟡 中｜[權限] 會連往 45 個外部主機
+### 🟡 中｜[權限] 會連往 46 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
@@ -47,7 +47,7 @@
 
 這個 MCP 能在你的電腦上執行系統指令。「瀏覽器／網頁自動化」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`tests/codexPluginPack.test.ts、tests/codexPluginVersion.test.ts、tests/releaseFinishesWhatItStarts.test.ts`
+> 證據：`tests/checkHosted.test.ts、tests/codexPluginPack.test.ts、tests/codexPluginVersion.test.ts、tests/docs/theHostedDeployRunsInTheMcpFolder.test.ts、tests/docs/theSwitchOverDocsSayOneThing.test.ts`
 
 ### ⚪ 資訊｜[代理指令檔] 已掃描 11 個代理指令檔
 
@@ -73,7 +73,7 @@
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-11-30`
+> 證據：`最後推送 2026-12-01`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -83,7 +83,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 1｜fork 0｜語言 TypeScript｜建立 2026-07-01｜最後推送 2026-11-30
+⭐ 1｜fork 0｜語言 TypeScript｜建立 2026-07-01｜最後推送 2026-12-01
 
 ---
 

@@ -10,8 +10,8 @@
 | 最後更新 | 2026-11-30 |
 | 授權 | MIT License |
 | npm 套件 | `@jtalk22/slack-mcp` |
-| 已掃描檔案 | 189 個 |
-| 檢查時間 | 2026-11-30 02:34 |
+| 已掃描檔案 | 200 個 |
+| 檢查時間 | 2026-12-01 09:50 |
 
 ## 風險摘要
 
@@ -19,17 +19,23 @@
 
 ## 詳細發現
 
-### 🟡 中｜[權限] 會連往 38 個外部主機
+### 🟡 中｜[權限] 會連往 39 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`FILES.SLACK.COM、a.example.com、acme.enterprise.slack.com、acme.slack.com、acme.slack.com.evil.example、anything.example、api.cloudflare.com、app.example.com、app.slack.com、browser-ops.test…`
+> 證據：`FILES.SLACK.COM、a.example.com、acme.enterprise.slack.com、acme.slack.com、acme.slack.com.evil.example、anything.example、api.cloudflare.com、api.slack.com、app.example.com、app.slack.com…`
 
 ### 🔵 低｜[供應鏈] 有 5 個依賴未鎖定版本
 
 依賴用浮動版號，代表未來自動拉到的新版可能與你稽核過的內容不同。
 
 > 證據：`@modelcontextprotocol/node@^2.1.2、@modelcontextprotocol/server@^2.4.0、express@^5.3.0、@modelcontextprotocol/client@^2.4.0、playwright@^1.64.1`
+
+### 🔵 低｜[權限] 會讀寫本機檔案（符合宣稱用途）
+
+確認它存取的路徑範圍，避免它能讀到憑證、金鑰或私人文件。「開發框架／工具鏈」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
+
+> 證據：`lib/app-setup.js、scripts/token-cli.js、test/review-5.1.test.js`
 
 ### 🔵 低｜[權限] 會讀取環境變數（符合宣稱用途）
 
@@ -43,19 +49,13 @@
 
 > 證據：`lib/token-store.js、scripts/build-mobile-demo.js、scripts/check-public-surface-integrity.js、scripts/media-manifest.js、scripts/record-demo.js`
 
-### 🔵 低｜[權限] 會讀寫本機檔案（符合宣稱用途）
-
-確認它存取的路徑範圍，避免它能讀到憑證、金鑰或私人文件。「開發框架／工具鏈」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
-
-> 證據：`scripts/token-cli.js、test/review-5.1.test.js`
-
 ### ⚪ 資訊｜[代理指令檔] 已掃描 5 個代理指令檔
 
 這些檔案會被 AI 客戶端自動讀進模型上下文，內容等同於一段你不會逐字讀、模型卻完全服從的提示詞。即使本次沒有命中，安裝前也值得親自看過。
 
 > 證據：`.claude/CLAUDE.md（Claude Code 專案指令（CLAUDE.md））、.claude/REPO.md（AI 客戶端設定目錄下的指令檔）、skills/slack-catch-up/SKILL.md（Agent Skill 指令（SKILL.md））、skills/slack-send-safely/SKILL.md（Agent Skill 指令（SKILL.md））、skills/slack-workflow-profiles/SKILL.md（Agent Skill 指令（SKILL.md））`
 
-### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 154 段 description）
+### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 156 段 description）
 
 沒有偵測到已知的注入樣式與隱藏字元。這不等於絕對安全，但常見的 tool poisoning 手法都沒有命中。
 
@@ -69,7 +69,7 @@
 
 > 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 0 天內有更新
+### ⚪ 資訊｜[維護] 最近 1 天內有更新
 
 專案仍在活躍維護中。
 
