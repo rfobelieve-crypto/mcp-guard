@@ -7,10 +7,10 @@
 | 稽核對象 | `jpicklyk/task-orchestrator` |
 | 專案說明 | Server-enforced workflow discipline for AI agents. An MCP server providing persi |
 | 星數 / Fork | ⭐ 215 / 25 |
-| 最後更新 | 2026-12-01 |
+| 最後更新 | 2026-12-02 |
 | 授權 | MIT License |
-| 已掃描檔案 | 433 個 |
-| 檢查時間 | 2026-12-01 09:50 |
+| 已掃描檔案 | 435 個 |
+| 檢查時間 | 2026-12-02 16:42 |
 
 ## 風險摘要
 
@@ -42,11 +42,11 @@
 
 > 證據：`.claude/skills/implement/references/test_patch_anchored.py、claude-plugins/task-orchestrator/evals/director/checks.test.mjs、claude-plugins/task-orchestrator/evals/director/gh-stub.test.mjs、claude-plugins/task-orchestrator/evals/director/graded-action.test.mjs、claude-plugins/task-orchestrator/evals/director/run-evals.mjs`
 
-### ⚪ 資訊｜[代理指令檔] 已掃描 72 個代理指令檔
+### ⚪ 資訊｜[代理指令檔] 已掃描 75 個代理指令檔
 
 這些檔案會被 AI 客戶端自動讀進模型上下文，內容等同於一段你不會逐字讀、模型卻完全服從的提示詞。即使本次沒有命中，安裝前也值得親自看過。
 
-> 證據：`.claude/commands/check_schema_version.md（AI 客戶端設定目錄下的指令檔）、.claude/commands/deploy_to_docker.md（AI 客戶端設定目錄下的指令檔）、.claude/skills/add-component/SKILL.md（Agent Skill 指令（SKILL.md））、.claude/skills/api-compat-review/SKILL.md（Agent Skill 指令（SKILL.md））、.claude/skills/implement/SKILL.md（Agent Skill 指令（SKILL.md））、.claude/skills/implement/delegated.md（AI 客戶端設定目錄下的指令檔）…`
+> 證據：`.claude/commands/check_schema_version.md（AI 客戶端設定目錄下的指令檔）、.claude/commands/deploy_to_docker.md（AI 客戶端設定目錄下的指令檔）、.claude/skills/add-component/SKILL.md（Agent Skill 指令（SKILL.md））、.claude/skills/api-compat-review/SKILL.md（Agent Skill 指令（SKILL.md））、.claude/skills/contract-change-sweep/SKILL.md（Agent Skill 指令（SKILL.md））、.claude/skills/implement/SKILL.md（Agent Skill 指令（SKILL.md））…`
 
 ### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 13 段 description）
 
@@ -66,7 +66,7 @@
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-01`
+> 證據：`最後推送 2026-12-02`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -76,7 +76,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 215｜fork 25｜語言 Kotlin｜建立 2025-05-22｜最後推送 2026-12-01
+⭐ 215｜fork 25｜語言 Kotlin｜建立 2025-05-22｜最後推送 2026-12-02
 
 ---
 

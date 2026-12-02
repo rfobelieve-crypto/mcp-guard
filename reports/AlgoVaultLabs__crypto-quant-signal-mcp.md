@@ -7,11 +7,11 @@
 | 稽核對象 | `AlgoVaultLabs/crypto-quant-signal-mcp` |
 | 專案說明 | AI trading brain for crypto perps — composite signals, funding rate arb scanning |
 | 星數 / Fork | ⭐ 10 / 5 |
-| 最後更新 | 2026-11-30 |
+| 最後更新 | 2026-12-02 |
 | 授權 | MIT License |
 | npm 套件 | `crypto-quant-signal-mcp` |
 | 已掃描檔案 | 403 個 |
-| 檢查時間 | 2026-12-01 09:48 |
+| 檢查時間 | 2026-12-02 16:40 |
 
 ## 風險摘要
 
@@ -43,11 +43,11 @@
 
 > 證據：`agent.binance.com、algovault.com、api.algovault.com、api.deepseek.com、avatars.githubusercontent.com、basescan.org、checkout.stripe.com、crypto-quant-signal-mcp--algovault.run.tools、cursor.com、docs.cline.bot…`
 
-### 🔵 低｜[供應鏈] 有 47 個依賴未鎖定版本
+### 🔵 低｜[供應鏈] 有 46 個依賴未鎖定版本
 
 依賴用浮動版號，代表未來自動拉到的新版可能與你稽核過的內容不同。
 
-> 證據：`@anthropic-ai/sdk@^0.96.0、@buildersgarden/siwa@^0.0.24、@circle-fin/x402-batching@^3.2.0、@coinbase/x402@^2.1.0、@modelcontextprotocol/sdk@^1.12.1、@slicekit/erc8128@^0.3.3…`
+> 證據：`@anthropic-ai/sdk@^0.96.0、@buildersgarden/siwa@^0.0.24、@circle-fin/x402-batching@^3.2.0、@coinbase/x402@^2.1.0、@slicekit/erc8128@^0.3.3、@x402/core@~2.20.0…`
 
 ### 🔵 低｜[權限] 會讀取環境變數（符合宣稱用途）
 
@@ -79,7 +79,7 @@
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-11-30`
+> 證據：`最後推送 2026-12-02`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -89,7 +89,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 10｜fork 5｜語言 TypeScript｜建立 2026-04-04｜最後推送 2026-11-30
+⭐ 10｜fork 5｜語言 TypeScript｜建立 2026-04-04｜最後推送 2026-12-02
 
 ---
 

@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `WenyuChiou/research-hub` |
 | 專案說明 | Local-first AI research workstation connecting Claude, Codex, Gemini & Antigravi |
-| 星數 / Fork | ⭐ 73 / 17 |
-| 最後更新 | 2026-11-30 |
+| 星數 / Fork | ⭐ 74 / 17 |
+| 最後更新 | 2026-12-02 |
 | 授權 | MIT License |
 | 已掃描檔案 | 415 個 |
-| 檢查時間 | 2026-12-01 09:50 |
+| 檢查時間 | 2026-12-02 16:42 |
 
 ## 風險摘要
 
@@ -28,7 +28,7 @@
 
 eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻可能來自外部輸入。請確認被執行的字串不可被使用者或遠端資料操控。
 
-### 🟡 中｜[權限] 會連往 43 個外部主機
+### 🟡 中｜[權限] 會連往 41 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
@@ -44,19 +44,19 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 確認它存取的路徑範圍，避免它能讀到憑證、金鑰或私人文件。「程式碼／版控工具」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`docs/demo/build_demo_gif.py、docs/demo/crop_dashboard_tabs.py、scripts/backfill_zotero.py、scripts/check_profile_bundle_compatibility.py、scripts/classify_ci_changes.py`
+> 證據：`.github/workflows/publish.yml、docs/demo/build_demo_gif.py、docs/demo/crop_dashboard_tabs.py、scripts/backfill_zotero.py、scripts/check_profile_bundle_compatibility.py`
+
+### 🔵 低｜[權限] 會讀取環境變數（符合宣稱用途）
+
+環境變數常存放 API 金鑰。確認它只讀自己需要的那幾個。「程式碼／版控工具」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
+
+> 證據：`.github/workflows/publish.yml、scripts/check_ci_checkout.py、scripts/classify_ci_changes.py、scripts/fail_first.py、scripts/verify_native_research_handoff.py`
 
 ### 🔵 低｜[權限] 會執行外部指令 / 開子行程（符合宣稱用途）
 
 這個 MCP 能在你的電腦上執行系統指令。「程式碼／版控工具」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
 > 證據：`scripts/check_ci_checkout.py、scripts/check_profile_bundle_compatibility.py、scripts/check_summary_consumer_recovery.py、scripts/check_summary_fault_boundaries.py、scripts/classify_ci_changes.py`
-
-### 🔵 低｜[權限] 會讀取環境變數（符合宣稱用途）
-
-環境變數常存放 API 金鑰。確認它只讀自己需要的那幾個。「程式碼／版控工具」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
-
-> 證據：`scripts/check_ci_checkout.py、scripts/classify_ci_changes.py、scripts/fail_first.py、scripts/verify_native_research_handoff.py、scripts/verify_setup.py`
 
 ### ⚪ 資訊｜[代理指令檔] 已掃描 29 個代理指令檔
 
@@ -78,11 +78,11 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 1 天內有更新
+### ⚪ 資訊｜[維護] 最近 0 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-11-30`
+> 證據：`最後推送 2026-12-02`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -92,7 +92,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 73｜fork 17｜語言 Python｜建立 2026-04-06｜最後推送 2026-11-30
+⭐ 74｜fork 17｜語言 Python｜建立 2026-04-06｜最後推送 2026-12-02
 
 ---
 

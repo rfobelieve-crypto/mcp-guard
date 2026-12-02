@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `PrefectHQ/fastmcp` |
 | 專案說明 | 🚀 The fast, Pythonic way to build MCP servers and clients. |
-| 星數 / Fork | ⭐ 28826 / 2674 |
-| 最後更新 | 2026-12-01 |
+| 星數 / Fork | ⭐ 28851 / 2680 |
+| 最後更新 | 2026-12-02 |
 | 授權 | Apache License 2.0 |
 | 已掃描檔案 | 408 個 |
-| 檢查時間 | 2026-12-01 09:44 |
+| 檢查時間 | 2026-12-02 16:35 |
 
 ## 風險摘要
 
@@ -18,11 +18,11 @@
 
 ## 詳細發現
 
-### 🟡 中｜[權限] 會連往 49 個外部主機
+### 🟡 中｜[權限] 會連往 54 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`a.example、agents-md-generator.fastmcp.app、api.anthropic.com、api.example.com、api.mintlify.com、api.prefect.cloud、api2.amplitude.com、app.example、app.prefect.cloud、archive.org…`
+> 證據：`136-81-185-128.sslip.io、a.example、agents-md-generator.fastmcp.app、api.anthropic.com、api.example.com、api.mintlify.com、api.prefect.cloud、api2.amplitude.com、app.example、app.prefect.cloud…`
 
 ### 🔵 低｜[權限] 會執行外部指令 / 開子行程（符合宣稱用途）
 
@@ -40,9 +40,9 @@
 
 環境變數常存放 API 金鑰。確認它只讀自己需要的那幾個。「開發框架／工具鏈」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`.agents/skills/release/scripts/smoke.py、.github/agentic/flows/agentic_pr_verification.py、.github/agentic/flows/agentic_stack_runtime.py、.github/agentic/flows/agentic_triage.py、.github/agentic/flows/agentic_validate_patch.py`
+> 證據：`.agents/skills/release/scripts/smoke.py、.github/agentic/contributor_graph/main.py、.github/agentic/flows/agentic_pr_verification.py、.github/agentic/flows/agentic_stack_runtime.py、.github/agentic/flows/agentic_triage.py`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（148 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（171 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -74,11 +74,11 @@
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-01`
+> 證據：`最後推送 2026-12-02`
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 28826｜fork 2674｜語言 Python｜建立 2024-11-30｜最後推送 2026-12-01
+⭐ 28851｜fork 2680｜語言 Python｜建立 2024-11-30｜最後推送 2026-12-02
 
 ---
 

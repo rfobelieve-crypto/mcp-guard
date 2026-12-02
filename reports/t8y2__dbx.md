@@ -5,13 +5,13 @@
 | 項目 | 內容 |
 |---|---|
 | 稽核對象 | `t8y2/dbx` |
-| 專案說明 | 25 MB lightweight cross-platform database client for 100+ databases, including M |
-| 星數 / Fork | ⭐ 32062 / 2927 |
-| 最後更新 | 2026-12-01 |
+| 專案說明 | lightweight cross-platform database client for 100+ databases, including MySQL,  |
+| 星數 / Fork | ⭐ 32203 / 2950 |
+| 最後更新 | 2026-12-02 |
 | 授權 | Apache License 2.0 |
 | npm 套件 | `dbx` |
 | 已掃描檔案 | 498 個 |
-| 檢查時間 | 2026-12-01 09:45 |
+| 檢查時間 | 2026-12-02 16:36 |
 
 ## 風險摘要
 
@@ -57,13 +57,13 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 這個 MCP 能在你的電腦上執行系統指令。「程式碼／版控工具」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`.github/scripts/actions-efficiency.test.mjs、.github/scripts/bump-agent-versions.mjs、.github/scripts/bump-agent-versions.test.mjs、.github/scripts/bump-jdbc-plugin-version.mjs、.github/scripts/check-jdbc-plugin-version.mjs`
+> 證據：`.github/scripts/actions-efficiency.test.mjs、.github/scripts/beta-retry-watchdog.mjs、.github/scripts/bump-agent-versions.mjs、.github/scripts/bump-agent-versions.test.mjs、.github/scripts/bump-jdbc-plugin-version.mjs`
 
 ### 🔵 低｜[權限] 會讀取環境變數（符合宣稱用途）
 
 環境變數常存放 API 金鑰。確認它只讀自己需要的那幾個。「程式碼／版控工具」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`.github/scripts/actions-efficiency.test.mjs、.github/scripts/backfill-similar-issues.mjs、.github/scripts/bump-agent-versions.mjs、.github/scripts/ci-change-base.mjs、.github/scripts/ci-change-base.test.mjs`
+> 證據：`.github/scripts/actions-efficiency.test.mjs、.github/scripts/backfill-similar-issues.mjs、.github/scripts/beta-retry-watchdog.mjs、.github/scripts/bump-agent-versions.mjs、.github/scripts/ci-change-base.mjs`
 
 ### 🔵 低｜[權限] 會讀寫本機檔案（符合宣稱用途）
 
@@ -71,7 +71,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`.github/scripts/ci-gradle.py、.github/scripts/ci-gradle.test.py、.github/scripts/ci-install-mold.test.py、.github/scripts/ci-install-system-deps.py、.github/scripts/ci-install-system-deps.test.py`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（2011 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（2032 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -99,7 +99,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-01`
+> 證據：`最後推送 2026-12-02`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -109,7 +109,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 32062｜fork 2927｜語言 Rust｜建立 2026-04-29｜最後推送 2026-12-01
+⭐ 32203｜fork 2950｜語言 Rust｜建立 2026-04-29｜最後推送 2026-12-02
 
 ---
 

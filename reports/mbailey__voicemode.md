@@ -6,15 +6,15 @@
 |---|---|
 | 稽核對象 | `mbailey/voicemode` |
 | 專案說明 | Natural voice conversations with Claude Code |
-| 星數 / Fork | ⭐ 1484 / 211 |
-| 最後更新 | 2026-12-01 |
+| 星數 / Fork | ⭐ 1492 / 212 |
+| 最後更新 | 2026-12-02 |
 | 授權 | MIT License |
 | 已掃描檔案 | 400 個 |
-| 檢查時間 | 2026-12-01 09:48 |
+| 檢查時間 | 2026-12-02 16:40 |
 
 ## 風險摘要
 
-🟠 高 3　🟡 中 1　🔵 低 3　⚪ 資訊 7
+🟠 高 3　🟡 中 1　🔵 低 2　⚪ 資訊 7
 
 ## 詳細發現
 
@@ -36,7 +36,7 @@
 
 > 證據：`installer/voicemode_install/checker.py、installer/voicemode_install/cli.py、installer/voicemode_install/installer.py、installer/voicemode_install/system.py、scripts/diagnose-wsl-audio.py`
 
-### 🟡 中｜[權限] 會連往 50 個外部主機
+### 🟡 中｜[權限] 會連往 49 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
@@ -53,10 +53,6 @@
 環境變數常存放 API 金鑰。確認它只讀自己需要的那幾個。「第三方 API 串接」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
 > 證據：`installer/voicemode_install/checker.py、installer/voicemode_install/cli.py、scripts/conversation_browser.py、scripts/diagnose-wsl-audio.py、scripts/release.py`
-
-### 🔵 低｜[維護] 未處理 issue 偏多（52 則）
-
-可能代表維護者回應不及，遇到問題時求助無門。
 
 ### ⚪ 資訊｜[代理指令檔] 已掃描 14 個代理指令檔
 
@@ -82,7 +78,7 @@
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-01`
+> 證據：`最後推送 2026-12-02`
 
 ### ⚪ 資訊｜[身分] 官方 registry：網域驗證
 
@@ -92,7 +88,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 1484｜fork 211｜語言 Python｜建立 2025-06-08｜最後推送 2026-12-01
+⭐ 1492｜fork 212｜語言 Python｜建立 2025-06-08｜最後推送 2026-12-02
 
 ---
 

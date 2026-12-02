@@ -7,11 +7,11 @@
 | 稽核對象 | `PhilipAD/health-export-mcp` |
 | 專案說明 | Open-source Apple Health MCP server for the MetricBridge iOS app: 194 metrics, 2 |
 | 星數 / Fork | ⭐ 12 / 0 |
-| 最後更新 | 2026-11-27 |
+| 最後更新 | 2026-12-02 |
 | 授權 | MIT License |
 | npm 套件 | `health-export-mcp` |
-| 已掃描檔案 | 75 個 |
-| 檢查時間 | 2026-12-01 09:49 |
+| 已掃描檔案 | 78 個 |
+| 檢查時間 | 2026-12-02 16:41 |
 
 ## 風險摘要
 
@@ -31,11 +31,11 @@
 
 > 證據：`apply-mcp-config.test.mjs、cli.test.mjs、demo.test.mjs、entrypoint.test.mjs、envelope.test.mjs`
 
-### 🟡 中｜[權限] 會連往 9 個外部主機
+### 🟡 中｜[權限] 會連往 14 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`apps.apple.com、evil.example.com、glama.ai、insiders.vscode.dev、opencode.ai、registry.modelcontextprotocol.io、slsa.dev、static.modelcontextprotocol.io、www.healthexport.dev`
+> 證據：`apps.apple.com、connect.garmin.com、evil.example、evil.example.com、glama.ai、insiders.vscode.dev、opencode.ai、personal.connectapi.garmin.cn、personal.connectapi.garmin.com、personal.connectapi.garmin.com.evil.io…`
 
 ### 🔵 低｜[權限] 會讀取環境變數（符合宣稱用途）
 
@@ -61,13 +61,13 @@
 
 安裝前先確認這些金鑰的權限範圍，盡量給最小權限、可隨時撤銷的憑證。
 
-> 證據：`PASSWORD、SECRET、TOKEN`
+> 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 4 天內有更新
+### ⚪ 資訊｜[維護] 最近 0 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-11-27`
+> 證據：`最後推送 2026-12-02`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -77,7 +77,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 12｜fork 0｜語言 JavaScript｜建立 2026-06-27｜最後推送 2026-11-27
+⭐ 12｜fork 0｜語言 JavaScript｜建立 2026-06-27｜最後推送 2026-12-02
 
 ---
 

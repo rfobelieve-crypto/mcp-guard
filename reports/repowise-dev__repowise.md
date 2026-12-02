@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `repowise-dev/repowise` |
 | 專案說明 | Codebase intelligence for AI and humans: code health scores, auto-generated docs |
-| 星數 / Fork | ⭐ 8414 / 1102 |
-| 最後更新 | 2026-12-01 |
+| 星數 / Fork | ⭐ 8437 / 1106 |
+| 最後更新 | 2026-12-02 |
 | 授權 | GNU Affero General Public License v3.0 |
 | npm 套件 | `repowise-root`（registry 查無） |
 | 已掃描檔案 | 465 個 |
-| 檢查時間 | 2026-12-01 09:46 |
+| 檢查時間 | 2026-12-02 16:37 |
 
 ## 風險摘要
 
@@ -35,7 +35,7 @@
 
 確認它存取的路徑範圍，避免它能讀到憑證、金鑰或私人文件。「程式碼／版控工具」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`.github/workflows/ci.yml、ci/github/summary.sh、docs/design/contrast_check.py、packages/cli/src/repowise/cli/_helpers/markers.py、packages/cli/src/repowise/cli/agent_adapters/claude_code.py`
+> 證據：`.github/workflows/ci.yml、ci/github/summary.sh、docs/design/contrast_check.py、packages/cli/src/repowise/cli/_helpers/markers.py、packages/cli/src/repowise/cli/_instrumented_group.py`
 
 ### 🔵 低｜[權限] 會讀取環境變數（符合宣稱用途）
 
@@ -81,7 +81,7 @@
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-01`
+> 證據：`最後推送 2026-12-02`
 
 ### ⚪ 資訊｜[身分] 官方 registry：網域驗證
 
@@ -91,7 +91,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 8414｜fork 1102｜語言 Python｜建立 2026-03-23｜最後推送 2026-12-01
+⭐ 8437｜fork 1106｜語言 Python｜建立 2026-03-23｜最後推送 2026-12-02
 
 ---
 

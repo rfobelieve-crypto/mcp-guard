@@ -7,11 +7,11 @@
 | 稽核對象 | `SidneyBissoli/medical-terminologies-mcp` |
 | 專案說明 | Unified MCP server for six medical terminologies (ICD-11, LOINC, RxNorm, MeSH, A |
 | 星數 / Fork | ⭐ 18 / 6 |
-| 最後更新 | 2026-11-30 |
+| 最後更新 | 2026-12-02 |
 | 授權 | MIT License |
 | npm 套件 | `medical-terminologies-mcp` |
-| 已掃描檔案 | 296 個 |
-| 檢查時間 | 2026-12-01 09:49 |
+| 已掃描檔案 | 288 個 |
+| 檢查時間 | 2026-12-02 16:40 |
 
 ## 風險摘要
 
@@ -35,7 +35,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`api.example.test、atcddd.fhi.no、clinicaltables.nlm.nih.gov、creativecommons.org、dev.to、exemplo.invalid、glama.ai、hl7.org、icd.who.int、icdaccessmanagement.who.int…`
 
-### 🔵 低｜[供應鏈] 有 18 個依賴未鎖定版本
+### 🔵 低｜[供應鏈] 有 19 個依賴未鎖定版本
 
 依賴用浮動版號，代表未來自動拉到的新版可能與你稽核過的內容不同。
 
@@ -51,7 +51,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 這個 MCP 能在你的電腦上執行系統指令。「開發框架／工具鏈」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`scripts/dump-surface.mjs、scripts/gen-lhm-manifest.mjs、scripts/smoke-mcp.mjs、src/evals/run-answers.ts、src/pacote-npm-readme.test.ts`
+> 證據：`scripts/dump-surface.mjs、scripts/gen-lhm-manifest.mjs、scripts/smoke-mcp.mjs、src/pacote-npm-readme.test.ts`
 
 ### ⚪ 資訊｜[代理指令檔] 已掃描 1 個代理指令檔
 
@@ -77,7 +77,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-11-30`
+> 證據：`最後推送 2026-12-02`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -87,7 +87,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 18｜fork 6｜語言 TypeScript｜建立 2026-01-18｜最後推送 2026-11-30
+⭐ 18｜fork 6｜語言 TypeScript｜建立 2026-01-18｜最後推送 2026-12-02
 
 ---
 

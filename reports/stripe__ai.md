@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `stripe/ai` |
 | 專案說明 | One-stop shop for building AI-powered products and businesses with Stripe. |
-| 星數 / Fork | ⭐ 2104 / 393 |
-| 最後更新 | 2026-11-25 |
+| 星數 / Fork | ⭐ 2108 / 397 |
+| 最後更新 | 2026-12-02 |
 | 授權 | MIT License |
-| 已掃描檔案 | 480 個 |
-| 檢查時間 | 2026-12-01 09:47 |
+| 已掃描檔案 | 343 個 |
+| 檢查時間 | 2026-12-02 16:39 |
 
 ## 風險摘要
 
@@ -30,27 +30,29 @@
 
 > 證據：`providers/agent-plugins/plugin/skills/stripe-projects/SKILL.md｜「```bash curl -fsSL https://cli.stripe.com/install.sh | sh ```」（另 6 個檔案有相同內容）`
 
-### 🟡 中｜[權限] 會連往 26 個外部主機
+### 🟡 中｜[權限] 會連往 8 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`accessible.stripe.com、admin.corp.stripe.com、dashboard.stripe.com、docs.google.com、docs.stripe.com、eslint.org、feross.org、go.microsoft.com、hubble.corp.stripe.com、inaccessible.stripe.com…`
+> 證據：`agent-plugins.org、dashboard.stripe.com、docs.stripe.com、go.microsoft.com、mcp.stripe.com、stripe.com、support.stripe.com、www.youtube.com`
+
+### 🔵 低｜[權限] 會執行外部指令 / 開子行程（符合宣稱用途）
+
+這個 MCP 能在你的電腦上執行系統指令。「開發框架／工具鏈」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
+
+> 證據：`providers/claude/plugin/scripts/cli.mjs、scripts/sync.js、tests/providers/claude/plugin/scripts/hooks.integration.test.mjs、tests/providers/claude/plugin/scripts/lifecycle.integration.test.mjs`
 
 ### 🔵 低｜[權限] 會讀取環境變數（符合宣稱用途）
 
 環境變數常存放 API 金鑰。確認它只讀自己需要的那幾個。「開發框架／工具鏈」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`benchmarks/card-element-to-checkout/environment/init_products.py、benchmarks/card-element-to-checkout/environment/server/main.py、benchmarks/card-element-to-checkout/environment/server/server.py、benchmarks/card-element-to-checkout/grader/checkout_tests.py、benchmarks/card-element-to-checkout/solution/server/main.py`
+> 證據：`providers/claude/plugin/scripts/cli.mjs、providers/claude/plugin/scripts/hookHelpers.mjs、tests/providers/claude/plugin/scripts/cli.test.mjs、tests/providers/claude/plugin/scripts/hooks.integration.test.mjs、tests/providers/claude/plugin/scripts/lifecycle.integration.test.mjs`
 
 ### 🔵 低｜[權限] 會讀寫本機檔案（符合宣稱用途）
 
 確認它存取的路徑範圍，避免它能讀到憑證、金鑰或私人文件。「開發框架／工具鏈」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`benchmarks/furever/environment/app/(dashboard)/settings/layout.tsx、benchmarks/furever/environment/scripts/setup-accounts.py、benchmarks/furever/grader/payments.py`
-
-### 🔵 低｜[維護] 未處理 issue 偏多（53 則）
-
-可能代表維護者回應不及，遇到問題時求助無門。
+> 證據：`scripts/sync.js`
 
 ### 🔵 低｜[身分] 未登錄官方 MCP registry
 
@@ -62,7 +64,7 @@
 
 > 證據：`providers/agent-plugins/plugin/skills/connect-recommend/SKILL.md（Agent Skill 指令（SKILL.md））、providers/agent-plugins/plugin/skills/connect-required-verification-information/SKILL.md（Agent Skill 指令（SKILL.md））、providers/agent-plugins/plugin/skills/metronome/SKILL.md（Agent Skill 指令（SKILL.md））、providers/agent-plugins/plugin/skills/stripe-apps/SKILL.md（Agent Skill 指令（SKILL.md））、providers/agent-plugins/plugin/skills/stripe-best-practices/SKILL.md（Agent Skill 指令（SKILL.md））、providers/agent-plugins/plugin/skills/stripe-bfcm-dashboard/SKILL.md（Agent Skill 指令（SKILL.md））…`
 
-### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 63 段 description）
+### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 0 段 description）
 
 沒有偵測到已知的注入樣式與隱藏字元。這不等於絕對安全，但常見的 tool poisoning 手法都沒有命中。
 
@@ -74,17 +76,17 @@
 
 安裝前先確認這些金鑰的權限範圍，盡量給最小權限、可隨時撤銷的憑證。
 
-> 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
+> 證據：`API_KEY、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 6 天內有更新
+### ⚪ 資訊｜[維護] 最近 0 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-11-25`
+> 證據：`最後推送 2026-12-02`
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 2104｜fork 393｜語言 TypeScript｜建立 2024-11-11｜最後推送 2026-11-25
+⭐ 2108｜fork 397｜語言 JavaScript｜建立 2024-11-11｜最後推送 2026-12-02
 
 ---
 
