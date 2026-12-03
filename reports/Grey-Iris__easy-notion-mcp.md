@@ -11,7 +11,7 @@
 | 授權 | MIT License |
 | npm 套件 | `easy-notion-mcp` |
 | 已掃描檔案 | 404 個 |
-| 檢查時間 | 2026-12-02 16:42 |
+| 檢查時間 | 2026-12-03 21:00 |
 
 ## 風險摘要
 
@@ -35,7 +35,7 @@ npm/pnpm 安裝過程就會執行這段指令——你還沒使用它，程式�
 
 依賴用浮動版號，代表未來自動拉到的新版可能與你稽核過的內容不同。
 
-> 證據：`@modelcontextprotocol/sdk@^1.26.0、@notionhq/client@^5.20.0、dotenv@^17.2.3、express@^5.2.1、marked@^17.0.0、@types/express@^5.0.6…`
+> 證據：`@modelcontextprotocol/sdk@^1.32.2、@notionhq/client@^5.20.0、dotenv@^17.2.3、express@^5.2.1、marked@^17.0.0、@types/express@^5.0.6…`
 
 ### 🔵 低｜[權限] 會讀取環境變數（符合宣稱用途）
 
@@ -67,7 +67,7 @@ npm/pnpm 安裝過程就會執行這段指令——你還沒使用它，程式�
 
 安裝前先確認這些金鑰的權限範圍，盡量給最小權限、可隨時撤銷的憑證。
 
-> 證據：`API_KEY、SECRET、TOKEN`
+> 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
 ### ⚪ 資訊｜[維護] 最近 1 天內有更新
 

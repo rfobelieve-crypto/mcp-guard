@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `MervinPraison/PraisonAI` |
 | 專案說明 | Private AI agents for highly regulated teams, and for anyone who wants AI on the |
-| 星數 / Fork | ⭐ 9839 / 1627 |
-| 最後更新 | 2026-12-02 |
+| 星數 / Fork | ⭐ 9852 / 1635 |
+| 最後更新 | 2026-12-03 |
 | 授權 | MIT License |
 | 已掃描檔案 | 443 個 |
-| 檢查時間 | 2026-12-02 16:36 |
+| 檢查時間 | 2026-12-03 20:53 |
 
 ## 風險摘要
 
@@ -22,7 +22,7 @@
 
 動態執行字串會讓靜態稽核失效，需確認來源不可被外部輸入操控。但它自述是「開發框架／工具鏈」，這類用途通常**不需要**這個能力。請確認這是必要功能，而不是多餘或被夾帶的權限。
 
-> 證據：`examples/js/tools/basic-tools.ts、examples/js/tools/custom-tool.ts、examples/python/agents/math-agent.py`
+> 證據：`.github/scripts/claude-owner-selftest.py、examples/js/tools/basic-tools.ts、examples/js/tools/custom-tool.ts、examples/python/agents/math-agent.py`
 
 ### 🟡 中｜[供應鏈] setup.py 會在安裝時執行外部指令
 
@@ -44,7 +44,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 環境變數常存放 API 金鑰。確認它只讀自己需要的那幾個。「開發框架／工具鏈」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`.github/actions/claude-code-action/action.yml、.github/scripts/claude-owner-selftest.py、.github/scripts/outsider-review.js、.github/scripts/pr-review-chain-selftest.js、.github/scripts/pr-review-chain.js`
+> 證據：`.github/actions/claude-code-action/action.yml、.github/scripts/bot-pr-review-chain-selftest.js、.github/scripts/bot-pr-review-chain.js、.github/scripts/claude-owner-selftest.py、.github/scripts/outsider-review.js`
 
 ### 🔵 低｜[權限] 會讀寫本機檔案（符合宣稱用途）
 
@@ -58,7 +58,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`.github/scripts/claude-owner-selftest.py、.github/scripts/outsider-review.js、.github/scripts/release-gate.js、examples/catalog/run_all_catalog_examples.py、examples/doctor/ci_integration.py`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（163 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（142 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -86,7 +86,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-02`
+> 證據：`最後推送 2026-12-03`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -96,7 +96,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 9839｜fork 1627｜語言 Python｜建立 2024-03-19｜最後推送 2026-12-02
+⭐ 9852｜fork 1635｜語言 Python｜建立 2024-03-19｜最後推送 2026-12-03
 
 ---
 

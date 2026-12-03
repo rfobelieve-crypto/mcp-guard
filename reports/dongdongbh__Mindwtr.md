@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `dongdongbh/Mindwtr` |
 | 專案說明 | Get tasks and ideas out of your head. A free GTD to-do app for desktop and mobil |
-| 星數 / Fork | ⭐ 2520 / 179 |
-| 最後更新 | 2026-12-02 |
+| 星數 / Fork | ⭐ 2527 / 179 |
+| 最後更新 | 2026-12-03 |
 | 授權 | GNU Affero General Public License v3.0 |
 | npm 套件 | `mindwtr-monorepo`（registry 查無） |
 | 已掃描檔案 | 419 個 |
-| 檢查時間 | 2026-12-02 16:39 |
+| 檢查時間 | 2026-12-03 20:57 |
 
 ## 風險摘要
 
@@ -41,11 +41,11 @@
 
 eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻可能來自外部輸入。請確認被執行的字串不可被使用者或遠端資料操控。
 
-### 🟡 中｜[權限] 會連往 65 個外部主機
+### 🟡 中｜[權限] 會連往 66 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`aka.ms、api.appstoreconnect.apple.com、api.dropboxapi.com、api.openai.com、apps.apple.com、archive.ubuntu.com、asset.localhost、aur.archlinux.org、azure.archive.ubuntu.com、changed.invalid…`
+> 證據：`adaptivecards.io、aka.ms、api.appstoreconnect.apple.com、api.dropboxapi.com、api.openai.com、apps.apple.com、archive.ubuntu.com、asset.localhost、aur.archlinux.org、azure.archive.ubuntu.com…`
 
 ### 🔵 低｜[供應鏈] 有 61 個依賴未鎖定版本
 
@@ -59,7 +59,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`.github/workflows/appstore-status.yml、.github/workflows/msstore-flight-id.yml、.github/workflows/native-platform-ci.yml、.github/workflows/release-macos-appstore.yml、.github/workflows/release-macos.yml`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（149 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（150 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -89,7 +89,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-02`
+> 證據：`最後推送 2026-12-03`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -99,7 +99,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 2520｜fork 179｜語言 TypeScript｜建立 2025-12-08｜最後推送 2026-12-02
+⭐ 2527｜fork 179｜語言 TypeScript｜建立 2025-12-08｜最後推送 2026-12-03
 
 ---
 

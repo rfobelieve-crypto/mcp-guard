@@ -10,8 +10,8 @@
 | 最後更新 | 2026-12-02 |
 | 授權 | MIT License |
 | npm 套件 | `health-export-mcp` |
-| 已掃描檔案 | 78 個 |
-| 檢查時間 | 2026-12-02 16:41 |
+| 已掃描檔案 | 103 個 |
+| 檢查時間 | 2026-12-03 20:58 |
 
 ## 風險摘要
 
@@ -31,11 +31,11 @@
 
 > 證據：`apply-mcp-config.test.mjs、cli.test.mjs、demo.test.mjs、entrypoint.test.mjs、envelope.test.mjs`
 
-### 🟡 中｜[權限] 會連往 14 個外部主機
+### 🟡 中｜[權限] 會連往 16 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`apps.apple.com、connect.garmin.com、evil.example、evil.example.com、glama.ai、insiders.vscode.dev、opencode.ai、personal.connectapi.garmin.cn、personal.connectapi.garmin.com、personal.connectapi.garmin.com.evil.io…`
+> 證據：`apps.apple.com、connect.garmin.com、evil.example、evil.example.com、glama.ai、healthexport.dev、insiders.vscode.dev、opencode.ai、personal.connectapi.garmin.cn、personal.connectapi.garmin.com…`
 
 ### 🔵 低｜[權限] 會讀取環境變數（符合宣稱用途）
 
@@ -49,7 +49,7 @@
 
 > 證據：`AGENTS.md（Agent 指令（AGENTS.md 慣例））、llms.txt（給模型讀的站點說明（llms.txt））`
 
-### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 89 段 description）
+### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 91 段 description）
 
 沒有偵測到已知的注入樣式與隱藏字元。這不等於絕對安全，但常見的 tool poisoning 手法都沒有命中。
 
@@ -63,7 +63,7 @@
 
 > 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 0 天內有更新
+### ⚪ 資訊｜[維護] 最近 1 天內有更新
 
 專案仍在活躍維護中。
 

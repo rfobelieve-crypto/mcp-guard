@@ -6,16 +6,16 @@
 |---|---|
 | 稽核對象 | `upstash/context7` |
 | 專案說明 | Context7 Platform -- Up-to-date docs for AI agents |
-| 星數 / Fork | ⭐ 65791 / 3296 |
-| 最後更新 | 2026-12-02 |
+| 星數 / Fork | ⭐ 65838 / 3303 |
+| 最後更新 | 2026-12-03 |
 | 授權 | MIT License |
 | npm 套件 | `@upstash/context7`（registry 查無） |
-| 已掃描檔案 | 347 個 |
-| 檢查時間 | 2026-12-02 16:35 |
+| 已掃描檔案 | 352 個 |
+| 檢查時間 | 2026-12-03 20:52 |
 
 ## 風險摘要
 
-🟠 高 2　🟡 中 2　🔵 低 4　⚪ 資訊 8
+🟠 高 2　🟡 中 2　🔵 低 6　⚪ 資訊 7
 
 ## 詳細發現
 
@@ -47,6 +47,18 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`@inquirer/core@^12.0.3、@inquirer/type@^4.0.7、@changesets/cli@^3.0.3、eslint-config-prettier@^10.1.1`
 
+### 🔵 低｜[工具描述投毒] 描述含「優先呼叫本工具」的措辭
+
+這在正常 MCP 中很常見（引導模型選對工具），但也是投毒用來搶奪呼叫權的手法。請確認它引導的方向合理、且沒有附帶額外指令。
+
+> 證據：`packages/mcp/src/lib/server-instructions.ts｜「Context7 gives current documentation for libraries. In this text, "library" means any library, framework, SDK, runtime, 」`
+
+### 🔵 低｜[工具描述投毒] 工具描述異常冗長
+
+長描述在功能複雜的工具上很常見，但也是把指令埋在人不會滑到的位置的手法。若前面沒有其他命中，通常不必緊張。
+
+> 證據：`packages/mcp/src/lib/server-instructions.ts｜長度 1771 字`
+
 ### 🔵 低｜[權限] 會讀取環境變數（符合宣稱用途）
 
 環境變數常存放 API 金鑰。確認它只讀自己需要的那幾個。「檔案系統存取」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
@@ -59,7 +71,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`packages/admin-mcp/src/ui/console-html.ts、packages/admin-mcp/test/admin-mcp.test.ts、packages/admin-mcp/ui/demo/host.ts、packages/admin-mcp/ui/src/host.ts、packages/cli/src/__tests__/auth-utils.test.ts`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（73 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（83 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -72,10 +84,6 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 ### ⚪ 資訊｜[供應鏈] npm 上查無此套件（@upstash/context7）
 
 原始碼宣告了套件名但 registry 查不到，代表尚未發佈或用其他方式散布。
-
-### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 91 段 description）
-
-沒有偵測到已知的注入樣式與隱藏字元。這不等於絕對安全，但常見的 tool poisoning 手法都沒有命中。
 
 ### ⚪ 資訊｜[權限] 判定用途：檔案系統存取
 
@@ -91,7 +99,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-02`
+> 證據：`最後推送 2026-12-03`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -101,7 +109,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 65791｜fork 3296｜語言 TypeScript｜建立 2025-03-26｜最後推送 2026-12-02
+⭐ 65838｜fork 3303｜語言 TypeScript｜建立 2025-03-26｜最後推送 2026-12-03
 
 ---
 

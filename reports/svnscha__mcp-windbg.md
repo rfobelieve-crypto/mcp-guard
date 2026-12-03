@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `svnscha/mcp-windbg` |
 | 專案說明 | Model Context Protocol for WinDbg. |
-| 星數 / Fork | ⭐ 1685 / 174 |
-| 最後更新 | 2026-11-16 |
+| 星數 / Fork | ⭐ 1687 / 176 |
+| 最後更新 | 2026-12-03 |
 | 授權 | MIT License |
-| 已掃描檔案 | 132 個 |
-| 檢查時間 | 2026-12-02 16:39 |
+| 已掃描檔案 | 131 個 |
+| 檢查時間 | 2026-12-03 20:57 |
 
 ## 風險摘要
 
@@ -48,11 +48,11 @@
 
 > 證據：`scripts/test_signing_http.py、src/mcp_windbg/__init__.py、src/mcp_windbg/server.py、src/mcp_windbg/tests/e2e/harness.py、src/mcp_windbg/tests/e2e/runner.py`
 
-### ⚪ 資訊｜[代理指令檔] 已掃描 11 個代理指令檔
+### ⚪ 資訊｜[代理指令檔] 已掃描 10 個代理指令檔
 
 這些檔案會被 AI 客戶端自動讀進模型上下文，內容等同於一段你不會逐字讀、模型卻完全服從的提示詞。即使本次沒有命中，安裝前也值得親自看過。
 
-> 證據：`.claude/rules/documentation.md（AI 客戶端設定目錄下的指令檔）、.claude/rules/markdown.md（AI 客戶端設定目錄下的指令檔）、.github/prompts/dump-triage.prompt.md（GitHub Copilot 提示檔）、CLAUDE.md（Claude Code 專案指令（CLAUDE.md））、plugins/mcp-windbg-skills/skills/analyze-dump/SKILL.md（Agent Skill 指令（SKILL.md））、plugins/mcp-windbg-skills/skills/debug-remote/SKILL.md（Agent Skill 指令（SKILL.md））…`
+> 證據：`.github/prompts/dump-triage.prompt.md（GitHub Copilot 提示檔）、AGENTS.md（Agent 指令（AGENTS.md 慣例））、docs/AGENTS.md（Agent 指令（AGENTS.md 慣例））、plugins/mcp-windbg-skills/skills/analyze-dump/SKILL.md（Agent Skill 指令（SKILL.md））、plugins/mcp-windbg-skills/skills/debug-remote/SKILL.md（Agent Skill 指令（SKILL.md））、plugins/mcp-windbg-skills/skills/kernel-debug/SKILL.md（Agent Skill 指令（SKILL.md））…`
 
 ### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 34 段 description）
 
@@ -68,11 +68,11 @@
 
 > 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 16 天內有更新
+### ⚪ 資訊｜[維護] 最近 0 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-11-16`
+> 證據：`最後推送 2026-12-03`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -82,7 +82,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 1685｜fork 174｜語言 Python｜建立 2025-05-02｜最後推送 2026-11-16
+⭐ 1687｜fork 176｜語言 Python｜建立 2025-05-02｜最後推送 2026-12-03
 
 ---
 

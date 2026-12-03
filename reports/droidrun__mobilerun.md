@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `droidrun/mobilerun` |
 | 專案說明 | Automate your mobile devices with natural language commands - an LLM agnostic mo |
-| 星數 / Fork | ⭐ 10183 / 1107 |
-| 最後更新 | 2026-12-02 |
+| 星數 / Fork | ⭐ 10185 / 1110 |
+| 最後更新 | 2026-12-03 |
 | 授權 | MIT License |
 | 已掃描檔案 | 228 個 |
-| 檢查時間 | 2026-12-02 16:36 |
+| 檢查時間 | 2026-12-03 20:53 |
 
 ## 風險摘要
 
@@ -28,7 +28,7 @@
 
 依賴沒有釘死版本，代表未來安裝時拉到的新版可能與你稽核過的內容不同。
 
-> 證據：`async_adbutils、posthog>=6.7.6、pydantic>=2.11.10、rich>=14.1.0、InquirerPy>=0.3.4、opentelemetry-exporter-otlp-proto-http>=1.40.0…`
+> 證據：`async_adbutils、posthog>=6.7.6、pydantic>=2.11.10、rich>=14.1.0、InquirerPy>=0.3.4、opentelemetry-exporter-otlp-proto-http>=1.45.2…`
 
 ### 🔵 低｜[權限] 會讀取環境變數（符合宣稱用途）
 
@@ -72,7 +72,7 @@
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-02`
+> 證據：`最後推送 2026-12-03`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -82,7 +82,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 10183｜fork 1107｜語言 Python｜建立 2025-04-12｜最後推送 2026-12-02
+⭐ 10185｜fork 1110｜語言 Python｜建立 2025-04-12｜最後推送 2026-12-03
 
 ---
 
