@@ -7,10 +7,10 @@
 | 稽核對象 | `svnscha/mcp-windbg` |
 | 專案說明 | Model Context Protocol for WinDbg. |
 | 星數 / Fork | ⭐ 1687 / 176 |
-| 最後更新 | 2026-12-03 |
+| 最後更新 | 2026-12-04 |
 | 授權 | MIT License |
-| 已掃描檔案 | 131 個 |
-| 檢查時間 | 2026-12-03 20:57 |
+| 已掃描檔案 | 134 個 |
+| 檢查時間 | 2026-12-04 10:36 |
 
 ## 風險摘要
 
@@ -30,11 +30,11 @@
 
 > 證據：`scripts/test_signing_http.py、scripts/validate-server-schema.py、src/mcp_windbg/cdb_session.py、src/mcp_windbg/debug_session.py、src/mcp_windbg/kd_session.py`
 
-### 🟡 中｜[權限] 會連往 6 個外部主機
+### 🟡 中｜[權限] 會連往 8 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`go.microsoft.com、ifconfig.me、msdl.microsoft.com、static.modelcontextprotocol.io、svnscha.github.io、unpkg.com`
+> 證據：`app.example.com、attacker.example、go.microsoft.com、ifconfig.me、msdl.microsoft.com、static.modelcontextprotocol.io、svnscha.github.io、unpkg.com`
 
 ### 🔵 低｜[供應鏈] 有 4 個依賴未鎖定版本
 
@@ -72,7 +72,7 @@
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-03`
+> 證據：`最後推送 2026-12-04`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -82,7 +82,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 1687｜fork 176｜語言 Python｜建立 2025-05-02｜最後推送 2026-12-03
+⭐ 1687｜fork 176｜語言 Python｜建立 2025-05-02｜最後推送 2026-12-04
 
 ---
 

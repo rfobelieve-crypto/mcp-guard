@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `KnockOutEZ/wigolo` |
 | 專案說明 | The go-to web for your AI coding agent — local-first search, fetch, crawl & rese |
-| 星數 / Fork | ⭐ 5577 / 472 |
-| 最後更新 | 2026-12-03 |
+| 星數 / Fork | ⭐ 5575 / 473 |
+| 最後更新 | 2026-12-04 |
 | 授權 | Other |
 | npm 套件 | `wigolo` |
 | 已掃描檔案 | 418 個 |
-| 檢查時間 | 2026-12-03 20:55 |
+| 檢查時間 | 2026-12-04 10:34 |
 
 ## 風險摘要
 
@@ -19,11 +19,11 @@
 
 ## 詳細發現
 
-### 🟡 中｜[權限] 會連往 496 個外部主機
+### 🟡 中｜[權限] 會連往 844 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`18.react.dev、a.com、a.example、a836-citypay.nyc.gov、abcnews.com、about.instagram.com、academiccommons.columbia.edu、acme.example、advanced.gg、advanced.onlinelibrary.wiley.com…`
+> 證據：`10fastfingers.com、18.react.dev、988.com、a.com、a.example、a836-citypay.nyc.gov、aaregistry.org、abcnews.com、about.instagram.com、academia-lab.com…`
 
 ### 🔵 低｜[供應鏈] 有 38 個依賴未鎖定版本
 
@@ -73,7 +73,7 @@
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-03`
+> 證據：`最後推送 2026-12-04`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -83,7 +83,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 5577｜fork 472｜語言 TypeScript｜建立 2026-04-12｜最後推送 2026-12-03
+⭐ 5575｜fork 473｜語言 TypeScript｜建立 2026-04-12｜最後推送 2026-12-04
 
 ---
 

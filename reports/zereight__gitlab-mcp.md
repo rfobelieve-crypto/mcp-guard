@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `zereight/gitlab-mcp` |
 | 專案說明 | MCP server for GitLab: 288 tools for projects, MRs, issues, pipelines, wikis and |
-| 星數 / Fork | ⭐ 2134 / 379 |
-| 最後更新 | 2026-12-03 |
+| 星數 / Fork | ⭐ 2136 / 379 |
+| 最後更新 | 2026-12-04 |
 | 授權 | MIT License |
 | npm 套件 | `@zereight/mcp-gitlab` |
 | 已掃描檔案 | 400 個 |
-| 檢查時間 | 2026-12-03 20:56 |
+| 檢查時間 | 2026-12-04 10:35 |
 
 ## 風險摘要
 
@@ -43,7 +43,7 @@ npm/pnpm 安裝過程就會執行這段指令——你還沒使用它，程式�
 
 > 證據：`GITLAB.INTERNAL.COM、a.com、a.example、about.gitlab.com、admin.internal.example、anything.example、api.internal.com、api.securityscorecards.dev、attacker.example、attacker.example.test…`
 
-### 🔵 低｜[供應鏈] 有 30 個依賴未鎖定版本
+### 🔵 低｜[供應鏈] 有 31 個依賴未鎖定版本
 
 依賴用浮動版號，代表未來自動拉到的新版可能與你稽核過的內容不同。
 
@@ -79,7 +79,7 @@ npm/pnpm 安裝過程就會執行這段指令——你還沒使用它，程式�
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-03`
+> 證據：`最後推送 2026-12-04`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -89,7 +89,7 @@ npm/pnpm 安裝過程就會執行這段指令——你還沒使用它，程式�
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 2134｜fork 379｜語言 TypeScript｜建立 2025-02-11｜最後推送 2026-12-03
+⭐ 2136｜fork 379｜語言 TypeScript｜建立 2025-02-11｜最後推送 2026-12-04
 
 ---
 

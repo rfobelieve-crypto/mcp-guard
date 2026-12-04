@@ -7,14 +7,14 @@
 | 稽核對象 | `mindstone/mcp-servers` |
 | 專案說明 | Production-ready MCP connectors for popular SaaS tools. Works with Claude Deskto |
 | 星數 / Fork | ⭐ 15 / 4 |
-| 最後更新 | 2026-12-03 |
+| 最後更新 | 2026-12-04 |
 | 授權 | Other |
 | 已掃描檔案 | 440 個 |
-| 檢查時間 | 2026-12-03 20:59 |
+| 檢查時間 | 2026-12-04 10:38 |
 
 ## 風險摘要
 
-🟡 中 2　🔵 低 5　⚪ 資訊 6
+🟡 中 2　🔵 低 4　⚪ 資訊 6
 
 ## 詳細發現
 
@@ -29,14 +29,6 @@
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
 > 證據：`COMPUTE.googleapis.com、acme.zendesk.com、api.browserbase.com、api.elevenlabs.io、api.example.com、api.machines.dev、app.example.com、auth.example.com、callback.example.com、callbacks.example.com…`
-
-### 🔵 低｜[工具描述投毒] 描述含「優先呼叫本工具」的措辭
-
-這在正常 MCP 中很常見（引導模型選對工具），但也是投毒用來搶奪呼叫權的手法。請確認它引導的方向合理、且沒有附帶額外指令。
-
-> 證據：`connectors/browser-automation/src/tools/observation.ts｜「Get the page accessibility tree with interactive element references.
-
-THIS IS YOUR PRIMARY DISCOVERY TOOL. Always call t」`
 
 ### 🔵 低｜[工具描述投毒] 工具描述異常冗長
 
@@ -82,7 +74,7 @@ THIS IS YOUR PRIMARY DISCOVERY TOOL. Always call t」`
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-03`
+> 證據：`最後推送 2026-12-04`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -92,7 +84,7 @@ THIS IS YOUR PRIMARY DISCOVERY TOOL. Always call t」`
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 15｜fork 4｜語言 TypeScript｜建立 2026-04-08｜最後推送 2026-12-03
+⭐ 15｜fork 4｜語言 TypeScript｜建立 2026-04-08｜最後推送 2026-12-04
 
 ---
 

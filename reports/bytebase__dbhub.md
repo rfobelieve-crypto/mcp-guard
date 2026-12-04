@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `bytebase/dbhub` |
 | 專案說明 | Token conscious database MCP server for Postgres, MySQL, SQL Server, Oracle, Mar |
-| 星數 / Fork | ⭐ 4051 / 374 |
+| 星數 / Fork | ⭐ 4063 / 374 |
 | 最後更新 | 2026-12-02 |
 | 授權 | MIT License |
 | npm 套件 | `dbhub` |
 | 已掃描檔案 | 317 個 |
-| 檢查時間 | 2026-12-03 20:56 |
+| 檢查時間 | 2026-12-04 10:35 |
 
 ## 風險摘要
 
@@ -97,7 +97,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 4051｜fork 374｜語言 TypeScript｜建立 2025-03-09｜最後推送 2026-12-02
+⭐ 4063｜fork 374｜語言 TypeScript｜建立 2025-03-09｜最後推送 2026-12-02
 
 ---
 

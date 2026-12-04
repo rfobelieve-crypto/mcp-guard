@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `Ataraxy-Labs/sem` |
 | 專案說明 | Semantic version control => entity-level diffs, blame, and impact analysis on to |
-| 星數 / Fork | ⭐ 3478 / 111 |
+| 星數 / Fork | ⭐ 3480 / 111 |
 | 最後更新 | 2026-11-28 |
 | 授權 | Apache License 2.0 |
 | npm 套件 | `@ataraxy-labs/sem` |
 | 已掃描檔案 | 401 個 |
-| 檢查時間 | 2026-12-03 20:56 |
+| 檢查時間 | 2026-12-04 10:35 |
 
 ## 風險摘要
 
@@ -91,7 +91,7 @@ npm/pnpm 安裝過程就會執行這段指令——你還沒使用它，程式�
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 3478｜fork 111｜語言 Rust｜建立 2026-02-05｜最後推送 2026-11-28
+⭐ 3480｜fork 111｜語言 Rust｜建立 2026-02-05｜最後推送 2026-11-28
 
 ---
 

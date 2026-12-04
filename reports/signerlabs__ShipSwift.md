@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `signerlabs/ShipSwift` |
 | 專案說明 | Agent skills and an AI-native SwiftUI component library for iOS apps: animations |
-| 星數 / Fork | ⭐ 3289 / 187 |
+| 星數 / Fork | ⭐ 3290 / 187 |
 | 最後更新 | 2026-11-12 |
 | 授權 | MIT License |
 | 已掃描檔案 | 47 個 |
-| 檢查時間 | 2026-12-03 20:56 |
+| 檢查時間 | 2026-12-04 10:35 |
 
 ## 風險摘要
 
@@ -52,7 +52,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 3289｜fork 187｜語言 Swift｜建立 2025-12-15｜最後推送 2026-11-12
+⭐ 3290｜fork 187｜語言 Swift｜建立 2025-12-15｜最後推送 2026-11-12
 
 ---
 

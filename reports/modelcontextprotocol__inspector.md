@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `modelcontextprotocol/inspector` |
 | 專案說明 | Deterministic testing tools for MCP servers |
-| 星數 / Fork | ⭐ 11417 / 1598 |
+| 星數 / Fork | ⭐ 11424 / 1598 |
 | 最後更新 | 2026-12-01 |
 | 授權 | Other |
 | npm 套件 | `@modelcontextprotocol/inspector` |
 | 已掃描檔案 | 402 個 |
-| 檢查時間 | 2026-12-03 20:51 |
+| 檢查時間 | 2026-12-04 10:30 |
 
 ## 風險摘要
 
@@ -87,7 +87,7 @@ npm/pnpm 安裝過程就會執行這段指令——你還沒使用它，程式�
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 11417｜fork 1598｜語言 TypeScript｜建立 2024-10-03｜最後推送 2026-12-01
+⭐ 11424｜fork 1598｜語言 TypeScript｜建立 2024-10-03｜最後推送 2026-12-01
 
 ---
 
