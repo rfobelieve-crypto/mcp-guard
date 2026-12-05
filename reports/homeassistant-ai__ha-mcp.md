@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `homeassistant-ai/ha-mcp` |
 | 專案說明 | Configure and automate Home Assistant with Claude, ChatGPT, and other AI assista |
-| 星數 / Fork | ⭐ 8267 / 489 |
-| 最後更新 | 2026-12-03 |
+| 星數 / Fork | ⭐ 8274 / 491 |
+| 最後更新 | 2026-12-05 |
 | 授權 | MIT License |
 | 已掃描檔案 | 412 個 |
-| 檢查時間 | 2026-12-04 10:34 |
+| 檢查時間 | 2026-12-05 02:49 |
 
 ## 風險摘要
 
@@ -18,17 +18,17 @@
 
 ## 詳細發現
 
-### 🟠 高｜[權限] ⚠ 會執行外部指令 / 開子行程（超出宣稱用途）
-
-這個 MCP 能在你的電腦上執行系統指令。但它自述是「第三方 API 串接」，這類用途通常**不需要**這個能力。請確認這是必要功能，而不是多餘或被夾帶的權限。
-
-> 證據：`.github/dev-ha-env/hold.py、.github/issue-intake/intake.mjs、.github/slash-agent/worker.mjs、custom_components/ha_mcp_tools/embedded_server.py、scripts/bake_local_calendar.py`
-
 ### 🟠 高｜[權限] ⚠ 會讀寫本機檔案（超出宣稱用途）
 
 確認它存取的路徑範圍，避免它能讀到憑證、金鑰或私人文件。但它自述是「第三方 API 串接」，這類用途通常**不需要**這個能力。請確認這是必要功能，而不是多餘或被夾帶的權限。
 
-> 證據：`.github/dev-ha-env/hold.py、.github/dev-ha-env/stage_app_repo.py、.github/workflows/codex-review-issues.yml、.github/workflows/codex-review-prs.yml、.github/workflows/dev-ha-env.yml`
+> 證據：`.github/dev-ha-env/emulators/otbr_fake/otbr_fake.py、.github/dev-ha-env/hold.py、.github/dev-ha-env/stage_emulators_repo.py、.github/dev-ha-env/staging.py、.github/workflows/codex-review-issues.yml`
+
+### 🟠 高｜[權限] ⚠ 會執行外部指令 / 開子行程（超出宣稱用途）
+
+這個 MCP 能在你的電腦上執行系統指令。但它自述是「第三方 API 串接」，這類用途通常**不需要**這個能力。請確認這是必要功能，而不是多餘或被夾帶的權限。
+
+> 證據：`.github/dev-ha-env/hold.py、.github/dev-ha-env/run_emulators.py、.github/issue-intake/intake.mjs、.github/slash-agent/worker.mjs、custom_components/ha_mcp_tools/embedded_server.py`
 
 ### 🟠 高｜[權限] ⚠ 使用 eval / 動態執行程式碼（超出宣稱用途）
 
@@ -46,7 +46,7 @@
 
 eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻可能來自外部輸入。請確認被執行的字串不可被使用者或遠端資料操控。
 
-### 🟡 中｜[權限] 會連往 13 個外部主機
+### 🟡 中｜[權限] 會連往 15 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
@@ -62,7 +62,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 環境變數常存放 API 金鑰。確認它只讀自己需要的那幾個。「第三方 API 串接」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`.github/dev-ha-env/hold.py、.github/dev-ha-env/mcpshim.py、.github/issue-intake/gate.mjs、.github/issue-intake/intake.mjs、.github/slash-agent/main.mjs`
+> 證據：`.github/dev-ha-env/emulators/matter_device/device.mjs、.github/dev-ha-env/emulators/otbr_fake/otbr_fake.py、.github/dev-ha-env/emulators/zwave_mock/server.mjs、.github/dev-ha-env/hold.py、.github/dev-ha-env/mcpshim.py`
 
 ### ⚪ 資訊｜[代理指令檔] 已掃描 19 個代理指令檔
 
@@ -88,7 +88,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-03`
+> 證據：`最後推送 2026-12-05`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -98,7 +98,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 8267｜fork 489｜語言 Python｜建立 2025-09-14｜最後推送 2026-12-03
+⭐ 8274｜fork 491｜語言 Python｜建立 2025-09-14｜最後推送 2026-12-05
 
 ---
 

@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `agentskills/agentskills` |
 | 專案說明 | Specification and documentation for Agent Skills |
-| 星數 / Fork | ⭐ 27867 / 2116 |
+| 星數 / Fork | ⭐ 27876 / 2116 |
 | 最後更新 | 2026-11-04 |
 | 授權 | Apache License 2.0 |
 | npm 套件 | `agentskills`（registry 查無） |
 | 已掃描檔案 | 27 個 |
-| 檢查時間 | 2026-12-04 10:32 |
+| 檢查時間 | 2026-12-05 02:47 |
 
 ## 風險摘要
 
@@ -61,7 +61,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 27867｜fork 2116｜語言 Python｜建立 2025-12-16｜最後推送 2026-11-04
+⭐ 27876｜fork 2116｜語言 Python｜建立 2025-12-16｜最後推送 2026-11-04
 
 ---
 

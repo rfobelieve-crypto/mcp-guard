@@ -1,20 +1,20 @@
 # MCP 安檢報告：stripe/ai
 
-> **結論：🟡 需人工複核**　發現 2 項高風險項目，請逐項讀懂後再決定。
+> **結論：🟡 需人工複核**　有 1 項高風險項目，確認它是功能必需後才安裝。
 
 | 項目 | 內容 |
 |---|---|
 | 稽核對象 | `stripe/ai` |
 | 專案說明 | One-stop shop for building AI-powered products and businesses with Stripe. |
-| 星數 / Fork | ⭐ 2114 / 397 |
-| 最後更新 | 2026-12-03 |
+| 星數 / Fork | ⭐ 2114 / 399 |
+| 最後更新 | 2026-12-04 |
 | 授權 | MIT License |
-| 已掃描檔案 | 345 個 |
-| 檢查時間 | 2026-12-04 10:36 |
+| 已掃描檔案 | 352 個 |
+| 檢查時間 | 2026-12-05 02:50 |
 
 ## 風險摘要
 
-🟠 高 2　🟡 中 1　🔵 低 4　⚪ 資訊 6
+🟠 高 1　🟡 中 1　🔵 低 4　⚪ 資訊 6
 
 ## 詳細發現
 
@@ -23,12 +23,6 @@
 叫模型把遠端內容直接餵進 shell，執行的是什麼由對方伺服器當下決定——你稽核過的原始碼完全管不到它。
 
 > 證據：`providers/agent-plugins/plugin/skills/stripe-directory/SKILL.md｜「```sh curl -fsSL https://cli.stripe.com/install.sh | sh ```」（另 6 個檔案有相同內容）`
-
-### 🟠 高｜[代理指令檔] 指令檔要求下載並直接執行遠端腳本
-
-叫模型把遠端內容直接餵進 shell，執行的是什麼由對方伺服器當下決定——你稽核過的原始碼完全管不到它。
-
-> 證據：`providers/agent-plugins/plugin/skills/stripe-projects/SKILL.md｜「```bash curl -fsSL https://cli.stripe.com/install.sh | sh ```」（另 6 個檔案有相同內容）`
 
 ### 🟡 中｜[權限] 會連往 8 個外部主機
 
@@ -82,11 +76,11 @@
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-03`
+> 證據：`最後推送 2026-12-04`
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 2114｜fork 397｜語言 JavaScript｜建立 2024-11-11｜最後推送 2026-12-03
+⭐ 2114｜fork 399｜語言 JavaScript｜建立 2024-11-11｜最後推送 2026-12-04
 
 ---
 

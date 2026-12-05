@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `upstash/context7` |
 | 專案說明 | Context7 Platform -- Up-to-date docs for AI agents |
-| 星數 / Fork | ⭐ 65856 / 3307 |
+| 星數 / Fork | ⭐ 65892 / 3310 |
 | 最後更新 | 2026-12-04 |
 | 授權 | MIT License |
 | npm 套件 | `@upstash/context7`（registry 查無） |
-| 已掃描檔案 | 354 個 |
-| 檢查時間 | 2026-12-04 10:32 |
+| 已掃描檔案 | 352 個 |
+| 檢查時間 | 2026-12-05 02:47 |
 
 ## 風險摘要
 
@@ -71,7 +71,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`packages/admin-mcp/src/ui/console-html.ts、packages/admin-mcp/test/admin-mcp.test.ts、packages/admin-mcp/ui/demo/host.ts、packages/admin-mcp/ui/src/host.ts、packages/cli/src/__tests__/auth-utils.test.ts`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（83 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（91 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -109,7 +109,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 65856｜fork 3307｜語言 TypeScript｜建立 2025-03-26｜最後推送 2026-12-04
+⭐ 65892｜fork 3310｜語言 TypeScript｜建立 2025-03-26｜最後推送 2026-12-04
 
 ---
 

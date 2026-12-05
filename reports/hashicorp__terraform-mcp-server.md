@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `hashicorp/terraform-mcp-server` |
 | 專案說明 | The Terraform MCP Server provides seamless integration with Terraform ecosystem, |
-| 星數 / Fork | ⭐ 1565 / 204 |
+| 星數 / Fork | ⭐ 1564 / 204 |
 | 最後更新 | 2026-12-04 |
 | 授權 | Mozilla Public License 2.0 |
 | 已掃描檔案 | 400 個 |
-| 檢查時間 | 2026-12-04 10:36 |
+| 檢查時間 | 2026-12-05 02:51 |
 
 ## 風險摘要
 
@@ -62,7 +62,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 1565｜fork 204｜語言 Go｜建立 2025-04-19｜最後推送 2026-12-04
+⭐ 1564｜fork 204｜語言 Go｜建立 2025-04-19｜最後推送 2026-12-04
 
 ---
 

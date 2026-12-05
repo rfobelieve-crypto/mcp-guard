@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `supabase/mcp` |
 | 專案說明 | Connect Supabase to your AI assistants |
-| 星數 / Fork | ⭐ 3033 / 455 |
+| 星數 / Fork | ⭐ 3034 / 456 |
 | 最後更新 | 2026-12-04 |
 | 授權 | Apache License 2.0 |
-| 已掃描檔案 | 250 個 |
-| 檢查時間 | 2026-12-04 10:35 |
+| 已掃描檔案 | 255 個 |
+| 檢查時間 | 2026-12-05 02:50 |
 
 ## 風險摘要
 
@@ -18,11 +18,11 @@
 
 ## 詳細發現
 
-### 🟡 中｜[權限] 會連往 27 個外部主機
+### 🟡 中｜[權限] 會連往 31 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`actixlblmrqglneypada.supabase.co、ai-sdk.dev、api.example.com、api.supabase.com、api.supabase.green、api.supabase.green.example.com、app.acme.com、app.example.com、biomejs.dev、blog.modelcontextprotocol.io…`
+> 證據：`a.example、actixlblmrqglneypada.supabase.co、ai-sdk.dev、api.example.com、api.supabase.com、api.supabase.green、api.supabase.green.example.com、app.acme.com、app.example.com、b.example…`
 
 ### 🔵 低｜[供應鏈] 有 5 個依賴未鎖定版本
 
@@ -42,7 +42,7 @@
 
 > 證據：`scripts/dev-http.mjs、scripts/test-packed-platform-consumer.mjs`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（128 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（127 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -80,7 +80,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 3033｜fork 455｜語言 TypeScript｜建立 2024-12-20｜最後推送 2026-12-04
+⭐ 3034｜fork 456｜語言 TypeScript｜建立 2024-12-20｜最後推送 2026-12-04
 
 ---
 

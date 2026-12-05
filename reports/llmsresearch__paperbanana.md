@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `llmsresearch/paperbanana` |
 | 專案說明 | Open source implementation and extension of Google Research’s PaperBanana for au |
-| 星數 / Fork | ⭐ 2517 / 343 |
+| 星數 / Fork | ⭐ 2518 / 343 |
 | 最後更新 | 2026-09-17 |
 | 授權 | MIT License |
 | 已掃描檔案 | 255 個 |
-| 檢查時間 | 2026-12-04 10:35 |
+| 檢查時間 | 2026-12-05 02:50 |
 
 ## 風險摘要
 
@@ -82,7 +82,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 2517｜fork 343｜語言 Python｜建立 2026-02-04｜最後推送 2026-09-17
+⭐ 2518｜fork 343｜語言 Python｜建立 2026-02-04｜最後推送 2026-09-17
 
 ---
 
