@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `repowise-dev/repowise` |
 | 專案說明 | Codebase intelligence for AI and humans: code health scores, auto-generated docs |
-| 星數 / Fork | ⭐ 8508 / 1124 |
-| 最後更新 | 2026-12-04 |
+| 星數 / Fork | ⭐ 8529 / 1133 |
+| 最後更新 | 2026-12-06 |
 | 授權 | GNU Affero General Public License v3.0 |
 | npm 套件 | `repowise-root`（registry 查無） |
-| 已掃描檔案 | 465 個 |
-| 檢查時間 | 2026-12-05 02:49 |
+| 已掃描檔案 | 468 個 |
+| 檢查時間 | 2026-12-06 02:06 |
 
 ## 風險摘要
 
@@ -49,11 +49,11 @@
 
 > 證據：`packages/cli/src/repowise/cli/_helpers/markers.py、packages/cli/src/repowise/cli/agent_targets/types.py、packages/cli/src/repowise/cli/ci.py、packages/cli/src/repowise/cli/commands/augment_cmd/bash_staleness.py、packages/cli/src/repowise/cli/commands/augment_cmd/decision_capture.py`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（526 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（538 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
-### ⚪ 資訊｜[代理指令檔] 已掃描 15 個代理指令檔
+### ⚪ 資訊｜[代理指令檔] 已掃描 16 個代理指令檔
 
 這些檔案會被 AI 客戶端自動讀進模型上下文，內容等同於一段你不會逐字讀、模型卻完全服從的提示詞。即使本次沒有命中，安裝前也值得親自看過。
 
@@ -63,7 +63,7 @@
 
 原始碼宣告了套件名但 registry 查不到，代表尚未發佈或用其他方式散布。
 
-### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 2 段 description）
+### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 4 段 description）
 
 沒有偵測到已知的注入樣式與隱藏字元。這不等於絕對安全，但常見的 tool poisoning 手法都沒有命中。
 
@@ -81,7 +81,7 @@
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-04`
+> 證據：`最後推送 2026-12-06`
 
 ### ⚪ 資訊｜[身分] 官方 registry：網域驗證
 
@@ -91,7 +91,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 8508｜fork 1124｜語言 Python｜建立 2026-03-23｜最後推送 2026-12-04
+⭐ 8529｜fork 1133｜語言 Python｜建立 2026-03-23｜最後推送 2026-12-06
 
 ---
 

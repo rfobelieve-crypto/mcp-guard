@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `PrefectHQ/fastmcp` |
 | 專案說明 | 🚀 The fast, Pythonic way to build MCP servers and clients. |
-| 星數 / Fork | ⭐ 28863 / 2689 |
-| 最後更新 | 2026-12-05 |
+| 星數 / Fork | ⭐ 28867 / 2693 |
+| 最後更新 | 2026-12-06 |
 | 授權 | Apache License 2.0 |
 | 已掃描檔案 | 408 個 |
-| 檢查時間 | 2026-12-05 02:47 |
+| 檢查時間 | 2026-12-06 02:04 |
 
 ## 風險摘要
 
@@ -42,7 +42,7 @@
 
 > 證據：`.agents/skills/release/scripts/smoke.py、.github/agentic/contributor_graph/main.py、.github/agentic/flows/agentic_pr_verification.py、.github/agentic/flows/agentic_stack_runtime.py、.github/agentic/flows/agentic_triage.py`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（200 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（204 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -74,11 +74,11 @@
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-05`
+> 證據：`最後推送 2026-12-06`
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 28863｜fork 2689｜語言 Python｜建立 2024-11-30｜最後推送 2026-12-05
+⭐ 28867｜fork 2693｜語言 Python｜建立 2024-11-30｜最後推送 2026-12-06
 
 ---
 

@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `umbraco/Umbraco-CMS-MCP-Dev` |
 | 專案說明 | （無） |
-| 星數 / Fork | ⭐ 39 / 7 |
-| 最後更新 | 2026-12-04 |
+| 星數 / Fork | ⭐ 39 / 8 |
+| 最後更新 | 2026-12-05 |
 | 授權 | MIT License |
 | npm 套件 | `@umbraco-cms/mcp-dev` |
 | 已掃描檔案 | 400 個 |
-| 檢查時間 | 2026-12-05 02:52 |
+| 檢查時間 | 2026-12-06 02:10 |
 
 ## 風險摘要
 
@@ -41,7 +41,7 @@
 
 依賴用浮動版號，代表未來自動拉到的新版可能與你稽核過的內容不同。
 
-> 證據：`@modelcontextprotocol/sdk@^1.32.2、@types/uuid@^10.0.0、@types/yargs@^17.0.33、@umbraco-cms/mcp-hosted@^1.1.0、@umbraco-cms/mcp-server-sdk@^1.1.0、dotenv@^16.5.0…`
+> 證據：`@modelcontextprotocol/sdk@^1.32.2、@types/uuid@^10.0.0、@types/yargs@^17.0.33、@umbraco-cms/mcp-hosted@^1.2.0、@umbraco-cms/mcp-server-sdk@^1.2.0、dotenv@^16.5.0…`
 
 ### 🔵 低｜[權限] 會讀取環境變數（符合宣稱用途）
 
@@ -73,7 +73,7 @@
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-04`
+> 證據：`最後推送 2026-12-05`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -83,7 +83,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 39｜fork 7｜語言 TypeScript｜建立 2025-08-22｜最後推送 2026-12-04
+⭐ 39｜fork 8｜語言 TypeScript｜建立 2025-08-22｜最後推送 2026-12-05
 
 ---
 
