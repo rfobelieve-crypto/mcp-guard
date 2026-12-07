@@ -5,13 +5,13 @@
 | 項目 | 內容 |
 |---|---|
 | 稽核對象 | `davidmosiah/samsung-health-mcp` |
-| 專案說明 | Unofficial local-first MCP server for Samsung Health personal-data CSV/ZIP expor |
+| 專案說明 | Unofficial local-first MCP server for Samsung Health CSV/ZIP exports — activity, |
 | 星數 / Fork | ⭐ 23 / 5 |
 | 最後更新 | 2026-11-05 |
 | 授權 | MIT License |
 | npm 套件 | `samsung-health-mcp-unofficial` |
 | 已掃描檔案 | 91 個 |
-| 檢查時間 | 2026-12-06 02:09 |
+| 檢查時間 | 2026-12-07 02:22 |
 
 ## 風險摘要
 
@@ -69,7 +69,7 @@
 
 > 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 30 天內有更新
+### ⚪ 資訊｜[維護] 最近 31 天內有更新
 
 專案仍在活躍維護中。
 

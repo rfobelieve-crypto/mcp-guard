@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `timescale/pg-aiguide` |
 | 專案說明 | MCP server and Claude plugin for Postgres skills and documentation. Helps AI cod |
-| 星數 / Fork | ⭐ 1891 / 121 |
-| 最後更新 | 2026-12-04 |
+| 星數 / Fork | ⭐ 1892 / 121 |
+| 最後更新 | 2026-12-06 |
 | 授權 | Apache License 2.0 |
 | npm 套件 | `@tigerdata/pg-aiguide` |
 | 已掃描檔案 | 108 個 |
-| 檢查時間 | 2026-12-06 02:08 |
+| 檢查時間 | 2026-12-07 02:20 |
 
 ## 風險摘要
 
@@ -73,7 +73,7 @@
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-04`
+> 證據：`最後推送 2026-12-06`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -83,7 +83,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 1891｜fork 121｜語言 TypeScript｜建立 2025-07-23｜最後推送 2026-12-04
+⭐ 1892｜fork 121｜語言 TypeScript｜建立 2025-07-23｜最後推送 2026-12-06
 
 ---
 

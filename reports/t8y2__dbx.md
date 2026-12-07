@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `t8y2/dbx` |
 | 專案說明 | lightweight cross-platform database client for 100+ databases, including MySQL,  |
-| 星數 / Fork | ⭐ 32487 / 2979 |
-| 最後更新 | 2026-12-06 |
+| 星數 / Fork | ⭐ 32544 / 2984 |
+| 最後更新 | 2026-12-07 |
 | 授權 | Apache License 2.0 |
 | npm 套件 | `dbx` |
 | 已掃描檔案 | 498 個 |
-| 檢查時間 | 2026-12-06 02:05 |
+| 檢查時間 | 2026-12-07 02:17 |
 
 ## 風險摘要
 
@@ -47,11 +47,11 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`afdian.com、api.adoptium.net、api.cloudflare.com、api.cnb.cool、api.deepseek.com、api.github.test、archive.ubuntu.com、azure.archive.ubuntu.com、cache.example.test、dbxio.com…`
 
-### 🔵 低｜[供應鏈] 有 75 個依賴未鎖定版本
+### 🔵 低｜[供應鏈] 有 74 個依賴未鎖定版本
 
 依賴用浮動版號，代表未來自動拉到的新版可能與你稽核過的內容不同。
 
-> 證據：`@babel/runtime@^7.29.7、@codemirror/autocomplete@^6.20.2、@codemirror/commands@^6.10.3、@codemirror/lang-html@^6.4.11、@codemirror/lang-json@^6.0.2、@codemirror/lang-sql@^6.10.0…`
+> 證據：`@babel/runtime@^7.29.7、@codemirror/autocomplete@^6.20.2、@codemirror/commands@^6.10.3、@codemirror/lang-html@^6.4.11、@codemirror/lang-json@^6.0.2、@codemirror/lang-xml@^6.1.0…`
 
 ### 🔵 低｜[權限] 會執行外部指令 / 開子行程（符合宣稱用途）
 
@@ -71,7 +71,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`.github/scripts/ci-gradle.py、.github/scripts/ci-gradle.test.py、.github/scripts/ci-install-mold.test.py、.github/scripts/ci-install-system-deps.py、.github/scripts/ci-install-system-deps.test.py`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（1986 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（1926 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -99,7 +99,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-06`
+> 證據：`最後推送 2026-12-07`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -109,7 +109,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 32487｜fork 2979｜語言 Rust｜建立 2026-04-29｜最後推送 2026-12-06
+⭐ 32544｜fork 2984｜語言 Rust｜建立 2026-04-29｜最後推送 2026-12-07
 
 ---
 
