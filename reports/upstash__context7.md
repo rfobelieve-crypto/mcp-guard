@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `upstash/context7` |
 | 專案說明 | Context7 Platform -- Up-to-date docs for AI agents |
-| 星數 / Fork | ⭐ 65990 / 3322 |
-| 最後更新 | 2026-12-06 |
+| 星數 / Fork | ⭐ 66076 / 3328 |
+| 最後更新 | 2026-12-07 |
 | 授權 | MIT License |
 | npm 套件 | `@upstash/context7`（registry 查無） |
-| 已掃描檔案 | 352 個 |
-| 檢查時間 | 2026-12-07 02:17 |
+| 已掃描檔案 | 353 個 |
+| 檢查時間 | 2026-12-08 07:00 |
 
 ## 風險摘要
 
@@ -51,13 +51,15 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 這在正常 MCP 中很常見（引導模型選對工具），但也是投毒用來搶奪呼叫權的手法。請確認它引導的方向合理、且沒有附帶額外指令。
 
-> 證據：`packages/mcp/src/lib/server-instructions.ts｜「Context7 gives current documentation for libraries. In this text, "library" means any library, framework, SDK, runtime, 」`
+> 證據：`packages/mcp/src/lib/server-instructions.ts｜「${CODEX_FIRST_LINE}
+
+You MUST call Context7 BEFORE you write ANY code, configuration, or command that uses a library, an」`
 
 ### 🔵 低｜[工具描述投毒] 工具描述異常冗長
 
 長描述在功能複雜的工具上很常見，但也是把指令埋在人不會滑到的位置的手法。若前面沒有其他命中，通常不必緊張。
 
-> 證據：`packages/mcp/src/lib/server-instructions.ts｜長度 1771 字`
+> 證據：`packages/mcp/src/lib/server-instructions.ts｜長度 1543 字`
 
 ### 🔵 低｜[權限] 會讀取環境變數（符合宣稱用途）
 
@@ -71,7 +73,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`packages/admin-mcp/src/ui/console-html.ts、packages/admin-mcp/test/admin-mcp.test.ts、packages/admin-mcp/ui/demo/host.ts、packages/admin-mcp/ui/src/host.ts、packages/cli/src/__tests__/auth-utils.test.ts`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（90 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（105 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -99,7 +101,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-06`
+> 證據：`最後推送 2026-12-07`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -109,7 +111,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 65990｜fork 3322｜語言 TypeScript｜建立 2025-03-26｜最後推送 2026-12-06
+⭐ 66076｜fork 3328｜語言 TypeScript｜建立 2025-03-26｜最後推送 2026-12-07
 
 ---
 

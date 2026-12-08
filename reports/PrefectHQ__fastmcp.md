@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `PrefectHQ/fastmcp` |
 | 專案說明 | 🚀 The fast, Pythonic way to build MCP servers and clients. |
-| 星數 / Fork | ⭐ 28885 / 2699 |
-| 最後更新 | 2026-12-07 |
+| 星數 / Fork | ⭐ 28899 / 2705 |
+| 最後更新 | 2026-12-08 |
 | 授權 | Apache License 2.0 |
 | 已掃描檔案 | 408 個 |
-| 檢查時間 | 2026-12-07 02:16 |
+| 檢查時間 | 2026-12-08 07:00 |
 
 ## 風險摘要
 
@@ -18,7 +18,7 @@
 
 ## 詳細發現
 
-### 🟡 中｜[權限] 會連往 54 個外部主機
+### 🟡 中｜[權限] 會連往 55 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
@@ -42,7 +42,7 @@
 
 > 證據：`.agents/skills/release/scripts/smoke.py、.github/agentic/contributor_graph/main.py、.github/agentic/flows/agentic_pr_verification.py、.github/agentic/flows/agentic_stack_runtime.py、.github/agentic/flows/agentic_triage.py`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（212 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（180 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -74,11 +74,11 @@
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-07`
+> 證據：`最後推送 2026-12-08`
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 28885｜fork 2699｜語言 Python｜建立 2024-11-30｜最後推送 2026-12-07
+⭐ 28899｜fork 2705｜語言 Python｜建立 2024-11-30｜最後推送 2026-12-08
 
 ---
 

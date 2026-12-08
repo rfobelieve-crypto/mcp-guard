@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `DeusData/codebase-memory-mcp` |
 | 專案說明 | Local code intelligence for developers and AI agents. Connect code, docs and inf |
-| 星數 / Fork | ⭐ 49709 / 4180 |
-| 最後更新 | 2026-12-07 |
+| 星數 / Fork | ⭐ 49784 / 4163 |
+| 最後更新 | 2026-12-08 |
 | 授權 | MIT License |
 | 已掃描檔案 | 416 個 |
-| 檢查時間 | 2026-12-07 02:16 |
+| 檢查時間 | 2026-12-08 07:00 |
 
 ## 風險摘要
 
@@ -42,7 +42,7 @@
 
 > 證據：`graph-ui/src/browser-ai/BrowserChatDock.test.tsx、graph-ui/src/browser-ai/embedded-model-assets.test.ts、graph-ui/src/browser-ai/explanation-response.test.ts、graph-ui/src/browser-ai/security-download-origins.test.ts、graph-ui/src/browser-ai/security-ui-model-policy.test.ts`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（589 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（585 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -70,7 +70,7 @@
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-07`
+> 證據：`最後推送 2026-12-08`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -80,7 +80,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 49709｜fork 4180｜語言 C｜建立 2026-02-24｜最後推送 2026-12-07
+⭐ 49784｜fork 4163｜語言 C｜建立 2026-02-24｜最後推送 2026-12-08
 
 ---
 

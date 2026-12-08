@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `akutishevsky/nutrition-mcp` |
 | 專案說明 | A remote MCP server for personal nutrition tracking — log meals, track macros, a |
-| 星數 / Fork | ⭐ 111 / 37 |
-| 最後更新 | 2026-12-06 |
+| 星數 / Fork | ⭐ 114 / 38 |
+| 最後更新 | 2026-12-07 |
 | 授權 | MIT License |
 | npm 套件 | `nutrition-mcp` |
-| 已掃描檔案 | 284 個 |
-| 檢查時間 | 2026-12-07 02:21 |
+| 已掃描檔案 | 295 個 |
+| 檢查時間 | 2026-12-08 07:05 |
 
 ## 風險摘要
 
@@ -41,11 +41,11 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`-a.example、a-.example、a-b.example、a.example、accounts.google.com、analytics.google.com、api.nal.usda.gov、c.bing.com、cdn.jsdelivr.net、chatgpt.com…`
 
-### 🔵 低｜[供應鏈] 有 6 個依賴未鎖定版本
+### 🔵 低｜[供應鏈] 有 5 個依賴未鎖定版本
 
 依賴用浮動版號，代表未來自動拉到的新版可能與你稽核過的內容不同。
 
-> 證據：`@modelcontextprotocol/client@^2.4.0、@modelcontextprotocol/server@^2.4.0、@supabase/supabase-js@^2.119.0、hono@^4.13.17、prettier@^3.9.10、zod@^4.6.7`
+> 證據：`@modelcontextprotocol/client@^2.4.0、@modelcontextprotocol/server@^2.4.0、@supabase/supabase-js@^2.119.0、hono@^4.13.17、zod@^4.6.7`
 
 ### 🔵 低｜[權限] 會讀取環境變數（符合宣稱用途）
 
@@ -65,7 +65,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`CLAUDE.md（Claude Code 專案指令（CLAUDE.md））、public/llms.txt（給模型讀的站點說明（llms.txt））`
 
-### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 263 段 description）
+### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 284 段 description）
 
 沒有偵測到已知的注入樣式與隱藏字元。這不等於絕對安全，但常見的 tool poisoning 手法都沒有命中。
 
@@ -79,11 +79,11 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`API_KEY、PASSWORD、PRIVATE_KEY、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 0 天內有更新
+### ⚪ 資訊｜[維護] 最近 1 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-06`
+> 證據：`最後推送 2026-12-07`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -93,7 +93,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 111｜fork 37｜語言 TypeScript｜建立 2026-03-08｜最後推送 2026-12-06
+⭐ 114｜fork 38｜語言 TypeScript｜建立 2026-03-08｜最後推送 2026-12-07
 
 ---
 

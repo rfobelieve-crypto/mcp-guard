@@ -6,16 +6,16 @@
 |---|---|
 | 稽核對象 | `ChromeDevTools/chrome-devtools-mcp` |
 | 專案說明 | Chrome DevTools for coding agents |
-| 星數 / Fork | ⭐ 61378 / 5096 |
-| 最後更新 | 2026-12-03 |
+| 星數 / Fork | ⭐ 61885 / 5229 |
+| 最後更新 | 2026-12-07 |
 | 授權 | Apache License 2.0 |
 | npm 套件 | `chrome-devtools-mcp` |
-| 已掃描檔案 | 385 個 |
-| 檢查時間 | 2026-12-07 02:17 |
+| 已掃描檔案 | 381 個 |
+| 檢查時間 | 2026-12-08 07:00 |
 
 ## 風險摘要
 
-🟠 高 1　🟡 中 4　🔵 低 5　⚪ 資訊 7
+🟠 高 1　🟡 中 4　🔵 低 4　⚪ 資訊 7
 
 ## 詳細發現
 
@@ -43,17 +43,11 @@ npm/pnpm 安裝過程就會執行這段指令——你還沒使用它，程式�
 
 eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻可能來自外部輸入。請確認被執行的字串不可被使用者或遠端資料操控。
 
-### 🟡 中｜[權限] 會連往 52 個外部主機
+### 🟡 中｜[權限] 會連往 51 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
 > 證據：`127.0.0.1.example.com、a.com、agent-plugins.org、allowed.example、allowed.example.com、app.dev.localhost、b.com、blocked.example、blocked.example.com、cdn.example…`
-
-### 🔵 低｜[供應鏈] 有 22 個依賴未鎖定版本
-
-依賴用浮動版號，代表未來自動拉到的新版可能與你稽核過的內容不同。
-
-> 證據：`@blackwell-systems/gcf@^2.2.2、@google/genai@^3.0.0、@stylistic/eslint-plugin@^6.0.0、@toon-format/toon@^4.1.0、@types/node@^26.0.0、@types/semver@^7.7.1…`
 
 ### 🔵 低｜[權限] 會讀寫本機檔案（符合宣稱用途）
 
@@ -61,19 +55,19 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`.github/workflows/publish-to-npm-on-tag.yml、scripts/eval_gemini.ts、scripts/generate-cli.ts、scripts/generate-docs.ts、scripts/generate-third-party-notices.ts`
 
-### 🔵 低｜[權限] 會執行外部指令 / 開子行程（符合宣稱用途）
-
-這個 MCP 能在你的電腦上執行系統指令。「瀏覽器／網頁自動化」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
-
-> 證據：`scripts/clean.ts、scripts/gclient-sync.ts、scripts/generate-third-party-notices.ts、scripts/gn-gen.ts、scripts/ninja.ts`
-
 ### 🔵 低｜[權限] 會讀取環境變數（符合宣稱用途）
 
 環境變數常存放 API 金鑰。確認它只讀自己需要的那幾個。「瀏覽器／網頁自動化」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`scripts/count_tokens.ts、scripts/eval_gemini.ts、scripts/gclient-sync.ts、scripts/profile/footprint_mcp.ts、scripts/profile/profile_mcp.ts`
+> 證據：`scripts/count_tokens.ts、scripts/eval_gemini.ts、scripts/profile/footprint_mcp.ts、scripts/profile/profile_mcp.ts、scripts/setup-devtools-frontend.ts`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（78 則）
+### 🔵 低｜[權限] 會執行外部指令 / 開子行程（符合宣稱用途）
+
+這個 MCP 能在你的電腦上執行系統指令。「瀏覽器／網頁自動化」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
+
+> 證據：`scripts/generate-third-party-notices.ts、scripts/profile/footprint_mcp.ts、scripts/setup-devtools-frontend.ts、scripts/update-lighthouse.ts、scripts/verify-npm-package.js`
+
+### 🔵 低｜[維護] 未處理 issue 偏多（80 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -83,7 +77,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`AGENTS.md（Agent 指令（AGENTS.md 慣例））、skills/a11y-debugging/SKILL.md（Agent Skill 指令（SKILL.md））、skills/chrome-devtools-cli/SKILL.md（Agent Skill 指令（SKILL.md））、skills/chrome-devtools/SKILL.md（Agent Skill 指令（SKILL.md））、skills/cookie-debugging/SKILL.md（Agent Skill 指令（SKILL.md））、skills/debug-optimize-lcp/SKILL.md（Agent Skill 指令（SKILL.md））…`
 
-### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 314 段 description）
+### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 325 段 description）
 
 沒有偵測到已知的注入樣式與隱藏字元。這不等於絕對安全，但常見的 tool poisoning 手法都沒有命中。
 
@@ -97,11 +91,11 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 3 天內有更新
+### ⚪ 資訊｜[維護] 最近 1 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-03`
+> 證據：`最後推送 2026-12-07`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -111,7 +105,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 61378｜fork 5096｜語言 TypeScript｜建立 2025-09-11｜最後推送 2026-12-03
+⭐ 61885｜fork 5229｜語言 TypeScript｜建立 2025-09-11｜最後推送 2026-12-07
 
 ---
 
