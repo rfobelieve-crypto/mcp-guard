@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `idosal/git-mcp` |
 | 專案說明 | Put an end to code hallucinations! GitMCP is a free, open-source, remote MCP ser |
-| 星數 / Fork | ⭐ 8545 / 766 |
+| 星數 / Fork | ⭐ 8543 / 766 |
 | 最後更新 | 2026-05-08 |
 | 授權 | Apache License 2.0 |
 | npm 套件 | `git-mcp` |
 | 已掃描檔案 | 120 個 |
-| 檢查時間 | 2026-12-08 06:59 |
+| 檢查時間 | 2026-12-09 05:19 |
 
 ## 風險摘要
 
@@ -91,7 +91,7 @@ npm/pnpm 安裝過程就會執行這段指令——你還沒使用它，程式�
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 8545｜fork 766｜語言 TypeScript｜建立 2025-03-29｜最後推送 2026-05-08
+⭐ 8543｜fork 766｜語言 TypeScript｜建立 2025-03-29｜最後推送 2026-05-08
 
 ---
 

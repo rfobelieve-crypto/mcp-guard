@@ -10,7 +10,7 @@
 | 最後更新 | 2026-12-08 |
 | 授權 | BSD 3-Clause "New" or "Revised" License |
 | 已掃描檔案 | 473 個 |
-| 檢查時間 | 2026-12-08 07:07 |
+| 檢查時間 | 2026-12-09 05:26 |
 
 ## 風險摘要
 
@@ -28,13 +28,13 @@
 
 這個 MCP 能在你的電腦上執行系統指令。但它自述是「第三方 API 串接」，這類用途通常**不需要**這個能力。請確認這是必要功能，而不是多餘或被夾帶的權限。
 
-> 證據：`clio-agentic-search/src/clio_agentic_search/tasks.py、evals/claude_planner_eval.py、evals/codex_eval.py、evals/codex_fixtures.py、mcp-servers/adios/tests/test_lazy_import.py`
+> 證據：`clio-agentic-search/src/clio_agentic_search/tasks.py、clio-agentic-search/tests/unit/test_mvp_gaps.py、evals/claude_planner_eval.py、evals/codex_eval.py、evals/codex_fixtures.py`
 
-### 🟡 中｜[權限] 會連往 15 個外部主機
+### 🟡 中｜[權限] 會連往 16 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`arxiv.org、bugs.chromium.org、bugs.webkit.org、bugzilla.mozilla.org、developer.mozilla.org、docs.astral.sh、download.pytorch.org、export.arxiv.org、hg.mozilla.org、mozilla.org…`
+> 證據：`arxiv.org、bugs.chromium.org、bugs.webkit.org、bugzilla.mozilla.org、developer.mozilla.org、docs.astral.sh、download.pytorch.org、evil.example、export.arxiv.org、hg.mozilla.org…`
 
 ### 🔵 低｜[代理指令檔] 指令檔提及金鑰或 SSH 路徑（疑為引述或警告）
 
@@ -54,7 +54,7 @@
 
 環境變數常存放 API 金鑰。確認它只讀自己需要的那幾個。「第三方 API 串接」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`clio-agentic-search/src/clio_agentic_search/api/app.py、clio-agentic-search/src/clio_agentic_search/connectors/filesystem/connector.py、clio-agentic-search/src/clio_agentic_search/connectors/object_store/connector.py、clio-agentic-search/src/clio_agentic_search/core/namespace_config.py、clio-agentic-search/src/clio_agentic_search/core/namespace_registry.py`
+> 證據：`clio-agentic-search/src/clio_agentic_search/api/access.py、clio-agentic-search/src/clio_agentic_search/connectors/filesystem/connector.py、clio-agentic-search/src/clio_agentic_search/connectors/object_store/connector.py、clio-agentic-search/src/clio_agentic_search/core/namespace_config.py、clio-agentic-search/src/clio_agentic_search/core/namespace_registry.py`
 
 ### ⚪ 資訊｜[代理指令檔] 已掃描 36 個代理指令檔
 
@@ -62,7 +62,7 @@
 
 > 證據：`AGENTS.md（Agent 指令（AGENTS.md 慣例））、CLAUDE.md（Claude Code 專案指令（CLAUDE.md））、plugins/clio-dataset-report/skills/dataset-report/SKILL.md（Agent Skill 指令（SKILL.md））、plugins/clio-slicer/skills/slicing/SKILL.md（Agent Skill 指令（SKILL.md））、skills/clio-analysis-skills/skills/chart-select/SKILL.md（Agent Skill 指令（SKILL.md））、skills/clio-analysis-skills/skills/data-clean/SKILL.md（Agent Skill 指令（SKILL.md））…`
 
-### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 154 段 description）
+### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 134 段 description）
 
 沒有偵測到已知的注入樣式與隱藏字元。這不等於絕對安全，但常見的 tool poisoning 手法都沒有命中。
 
@@ -76,7 +76,7 @@
 
 > 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 0 天內有更新
+### ⚪ 資訊｜[維護] 最近 1 天內有更新
 
 專案仍在活躍維護中。
 

@@ -7,11 +7,11 @@
 | 稽核對象 | `jtalk22/slack-mcp-server` |
 | 專案說明 | Put your agent inside your Slack. Zero bots, zero admin queues, no Business+ upg |
 | 星數 / Fork | ⭐ 33 / 24 |
-| 最後更新 | 2026-12-04 |
+| 最後更新 | 2026-12-08 |
 | 授權 | MIT License |
 | npm 套件 | `@jtalk22/slack-mcp` |
-| 已掃描檔案 | 200 個 |
-| 檢查時間 | 2026-12-08 07:07 |
+| 已掃描檔案 | 218 個 |
+| 檢查時間 | 2026-12-09 05:25 |
 
 ## 風險摘要
 
@@ -41,7 +41,7 @@
 
 環境變數常存放 API 金鑰。確認它只讀自己需要的那幾個。「開發框架／工具鏈」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`lib/first-run.js、lib/lifeboat.js、lib/message-provenance.js、lib/skills.js、lib/slack-client.js`
+> 證據：`lib/first-run.js、lib/lifeboat.js、lib/message-provenance.js、lib/oauth-refresh.js、lib/skills.js`
 
 ### 🔵 低｜[權限] 會執行外部指令 / 開子行程（符合宣稱用途）
 
@@ -55,7 +55,7 @@
 
 > 證據：`.claude/CLAUDE.md（Claude Code 專案指令（CLAUDE.md））、.claude/REPO.md（AI 客戶端設定目錄下的指令檔）、skills/slack-catch-up/SKILL.md（Agent Skill 指令（SKILL.md））、skills/slack-send-safely/SKILL.md（Agent Skill 指令（SKILL.md））、skills/slack-workflow-profiles/SKILL.md（Agent Skill 指令（SKILL.md））`
 
-### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 156 段 description）
+### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 180 段 description）
 
 沒有偵測到已知的注入樣式與隱藏字元。這不等於絕對安全，但常見的 tool poisoning 手法都沒有命中。
 
@@ -69,11 +69,11 @@
 
 > 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 4 天內有更新
+### ⚪ 資訊｜[維護] 最近 1 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-04`
+> 證據：`最後推送 2026-12-08`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -83,7 +83,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 33｜fork 24｜語言 JavaScript｜建立 2026-01-03｜最後推送 2026-12-04
+⭐ 33｜fork 24｜語言 JavaScript｜建立 2026-01-03｜最後推送 2026-12-08
 
 ---
 

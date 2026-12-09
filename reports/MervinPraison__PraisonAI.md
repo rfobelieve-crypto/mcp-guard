@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `MervinPraison/PraisonAI` |
 | 專案說明 | Private AI agents for highly regulated teams, and for anyone who wants AI on the |
-| 星數 / Fork | ⭐ 9871 / 1647 |
-| 最後更新 | 2026-12-07 |
+| 星數 / Fork | ⭐ 9878 / 1652 |
+| 最後更新 | 2026-12-08 |
 | 授權 | MIT License |
 | 已掃描檔案 | 442 個 |
-| 檢查時間 | 2026-12-08 07:01 |
+| 檢查時間 | 2026-12-09 05:21 |
 
 ## 風險摘要
 
@@ -58,7 +58,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`.github/scripts/claude-owner-selftest.py、.github/scripts/outsider-review.js、.github/scripts/release-gate.js、examples/catalog/run_all_catalog_examples.py、examples/doctor/ci_integration.py`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（145 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（124 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -86,7 +86,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-07`
+> 證據：`最後推送 2026-12-08`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -96,7 +96,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 9871｜fork 1647｜語言 Python｜建立 2024-03-19｜最後推送 2026-12-07
+⭐ 9878｜fork 1652｜語言 Python｜建立 2024-03-19｜最後推送 2026-12-08
 
 ---
 

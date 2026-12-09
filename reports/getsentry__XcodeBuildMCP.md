@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `getsentry/XcodeBuildMCP` |
 | 專案說明 | A Model Context Protocol (MCP) server and CLI that provides tools for agent use  |
-| 星數 / Fork | ⭐ 6631 / 332 |
+| 星數 / Fork | ⭐ 6635 / 333 |
 | 最後更新 | 2026-12-07 |
 | 授權 | MIT License |
 | npm 套件 | `mobilebuildmcp` |
 | 已掃描檔案 | 400 個 |
-| 檢查時間 | 2026-12-08 07:01 |
+| 檢查時間 | 2026-12-09 05:21 |
 
 ## 風險摘要
 
@@ -81,7 +81,7 @@ npm/pnpm 安裝過程就會執行這段指令——你還沒使用它，程式�
 
 > 證據：`API_KEY、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 1 天內有更新
+### ⚪ 資訊｜[維護] 最近 2 天內有更新
 
 專案仍在活躍維護中。
 
@@ -95,7 +95,7 @@ npm/pnpm 安裝過程就會執行這段指令——你還沒使用它，程式�
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 6631｜fork 332｜語言 TypeScript｜建立 2025-03-09｜最後推送 2026-12-07
+⭐ 6635｜fork 333｜語言 TypeScript｜建立 2025-03-09｜最後推送 2026-12-07
 
 ---
 

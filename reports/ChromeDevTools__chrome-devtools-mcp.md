@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `ChromeDevTools/chrome-devtools-mcp` |
 | 專案說明 | Chrome DevTools for coding agents |
-| 星數 / Fork | ⭐ 61885 / 5229 |
-| 最後更新 | 2026-12-07 |
+| 星數 / Fork | ⭐ 62363 / 5261 |
+| 最後更新 | 2026-12-08 |
 | 授權 | Apache License 2.0 |
 | npm 套件 | `chrome-devtools-mcp` |
 | 已掃描檔案 | 381 個 |
-| 檢查時間 | 2026-12-08 07:00 |
+| 檢查時間 | 2026-12-09 05:20 |
 
 ## 風險摘要
 
@@ -67,7 +67,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`scripts/generate-third-party-notices.ts、scripts/profile/footprint_mcp.ts、scripts/setup-devtools-frontend.ts、scripts/update-lighthouse.ts、scripts/verify-npm-package.js`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（80 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（78 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -95,7 +95,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-07`
+> 證據：`最後推送 2026-12-08`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -105,7 +105,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 61885｜fork 5229｜語言 TypeScript｜建立 2025-09-11｜最後推送 2026-12-07
+⭐ 62363｜fork 5261｜語言 TypeScript｜建立 2025-09-11｜最後推送 2026-12-08
 
 ---
 

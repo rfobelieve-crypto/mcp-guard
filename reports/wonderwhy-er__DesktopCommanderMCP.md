@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `wonderwhy-er/DesktopCommanderMCP` |
 | 專案說明 | This is MCP server for Claude that gives it terminal control, file system search |
-| 星數 / Fork | ⭐ 10570 / 1326 |
+| 星數 / Fork | ⭐ 10579 / 1330 |
 | 最後更新 | 2026-12-04 |
 | 授權 | MIT License |
 | npm 套件 | `@wonderwhy-er/desktop-commander` |
 | 已掃描檔案 | 400 個 |
-| 檢查時間 | 2026-12-08 06:59 |
+| 檢查時間 | 2026-12-09 05:19 |
 
 ## 風險摘要
 
@@ -95,7 +95,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`API_KEY、PASSWORD、PRIVATE_KEY、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 3 天內有更新
+### ⚪ 資訊｜[維護] 最近 4 天內有更新
 
 專案仍在活躍維護中。
 
@@ -109,7 +109,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 10570｜fork 1326｜語言 JavaScript｜建立 2024-12-04｜最後推送 2026-12-04
+⭐ 10579｜fork 1330｜語言 JavaScript｜建立 2024-12-04｜最後推送 2026-12-04
 
 ---
 

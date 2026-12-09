@@ -7,11 +7,11 @@
 | 稽核對象 | `timescale/pg-aiguide` |
 | 專案說明 | MCP server and Claude plugin for Postgres skills and documentation. Helps AI cod |
 | 星數 / Fork | ⭐ 1892 / 122 |
-| 最後更新 | 2026-12-07 |
+| 最後更新 | 2026-12-09 |
 | 授權 | Apache License 2.0 |
 | npm 套件 | `@tigerdata/pg-aiguide` |
-| 已掃描檔案 | 108 個 |
-| 檢查時間 | 2026-12-08 07:04 |
+| 已掃描檔案 | 130 個 |
+| 檢查時間 | 2026-12-09 05:23 |
 
 ## 風險摘要
 
@@ -19,11 +19,11 @@
 
 ## 詳細發現
 
-### 🟡 中｜[權限] 會連往 16 個外部主機
+### 🟡 中｜[權限] 會連往 17 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`agentskills.io、biomejs.dev、docs.npmjs.com、docs.renovatebot.com、enterprise.tigerdata.com、ghcr.io、hub.docker.com、mcp.tigerdata.com、openrouter.ai、postgis.net…`
+> 證據：`agentskills.io、biomejs.dev、docs.npmjs.com、docs.renovatebot.com、e.com、enterprise.tigerdata.com、ghcr.io、hub.docker.com、mcp.tigerdata.com、openrouter.ai…`
 
 ### 🔵 低｜[供應鏈] 有 15 個依賴未鎖定版本
 
@@ -35,19 +35,19 @@
 
 環境變數常存放 API 金鑰。確認它只讀自己需要的那幾個。「程式碼／版控工具」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`ingest/constants.py、ingest/postgres_docs.py、ingest/tiger_docs.py、ingest/utils/db.py、migrations/1756387543053-initial.js`
+> 證據：`ingest/constants.py、ingest/postgres_docs.py、ingest/tests/test_table_swap.py、ingest/tiger_docs.py、ingest/utils/db.py`
 
 ### 🔵 低｜[權限] 會執行外部指令 / 開子行程（符合宣稱用途）
 
 這個 MCP 能在你的電腦上執行系統指令。「程式碼／版控工具」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`ingest/postgres_docs.py、scripts/smoke-npm-migrations.ts、scripts/smoke-npm-package.ts、src/prompts/index.test.ts`
+> 證據：`ingest/postgres_docs.py、ingest/tests/test_plan_ingest.py、scripts/smoke-npm-migrations.ts、scripts/smoke-npm-package.ts、src/prompts/index.test.ts`
 
 ### 🔵 低｜[權限] 會讀寫本機檔案（符合宣稱用途）
 
 確認它存取的路徑範圍，避免它能讀到憑證、金鑰或私人文件。「程式碼／版控工具」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`ingest/postgres_docs.py、ingest/tiger_docs.py`
+> 證據：`ingest/postgres_docs.py、ingest/tests/test_fences.py、ingest/tiger_docs.py`
 
 ### ⚪ 資訊｜[代理指令檔] 已掃描 13 個代理指令檔
 
@@ -55,7 +55,7 @@
 
 > 證據：`CLAUDE.md（Claude Code 專案指令（CLAUDE.md））、rules/postgres-best-practices.mdc（Cursor 規則檔（.mdc））、skills/design-postgis-tables/SKILL.md（Agent Skill 指令（SKILL.md））、skills/design-postgres-tables/SKILL.md（Agent Skill 指令（SKILL.md））、skills/find-hypertable-candidates/SKILL.md（Agent Skill 指令（SKILL.md））、skills/migrate-postgres-tables-to-hypertables/SKILL.md（Agent Skill 指令（SKILL.md））…`
 
-### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 22 段 description）
+### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 25 段 description）
 
 沒有偵測到已知的注入樣式與隱藏字元。這不等於絕對安全，但常見的 tool poisoning 手法都沒有命中。
 
@@ -73,7 +73,7 @@
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-07`
+> 證據：`最後推送 2026-12-09`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -83,7 +83,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 1892｜fork 122｜語言 TypeScript｜建立 2025-07-23｜最後推送 2026-12-07
+⭐ 1892｜fork 122｜語言 Python｜建立 2025-07-23｜最後推送 2026-12-09
 
 ---
 

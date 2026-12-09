@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `t8y2/dbx` |
 | 專案說明 | lightweight cross-platform database client for 100+ databases, including MySQL,  |
-| 星數 / Fork | ⭐ 32663 / 2998 |
-| 最後更新 | 2026-12-08 |
+| 星數 / Fork | ⭐ 32743 / 3006 |
+| 最後更新 | 2026-12-09 |
 | 授權 | Apache License 2.0 |
 | npm 套件 | `dbx` |
 | 已掃描檔案 | 498 個 |
-| 檢查時間 | 2026-12-08 07:00 |
+| 檢查時間 | 2026-12-09 05:21 |
 
 ## 風險摘要
 
@@ -41,11 +41,11 @@ npm/pnpm 安裝過程就會執行這段指令——你還沒使用它，程式�
 
 eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻可能來自外部輸入。請確認被執行的字串不可被使用者或遠端資料操控。
 
-### 🟡 中｜[權限] 會連往 34 個外部主機
+### 🟡 中｜[權限] 會連往 38 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`afdian.com、api.adoptium.net、api.cloudflare.com、api.cnb.cool、api.deepseek.com、api.github.test、archive.ubuntu.com、azure.archive.ubuntu.com、cache.example.test、dbxio.com…`
+> 證據：`afdian.com、api.adoptium.net、api.cloudflare.com、api.cnb.cool、api.deepseek.com、api.example.com、api.github.test、archive.ubuntu.com、azure.archive.ubuntu.com、cache.example.test…`
 
 ### 🔵 低｜[供應鏈] 有 74 個依賴未鎖定版本
 
@@ -71,7 +71,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`.github/scripts/ci-gradle.py、.github/scripts/ci-gradle.test.py、.github/scripts/ci-install-mold.test.py、.github/scripts/ci-install-system-deps.py、.github/scripts/ci-install-system-deps.test.py`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（2022 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（2010 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -99,7 +99,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-08`
+> 證據：`最後推送 2026-12-09`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -109,7 +109,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 32663｜fork 2998｜語言 Rust｜建立 2026-04-29｜最後推送 2026-12-08
+⭐ 32743｜fork 3006｜語言 Rust｜建立 2026-04-29｜最後推送 2026-12-09
 
 ---
 

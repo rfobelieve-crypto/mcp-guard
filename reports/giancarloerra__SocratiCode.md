@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `giancarloerra/SocratiCode` |
 | 專案說明 | Enterprise-grade (40m+ LOC) codebase intelligence, zero-setup, local & private P |
-| 星數 / Fork | ⭐ 3397 / 427 |
+| 星數 / Fork | ⭐ 3397 / 428 |
 | 最後更新 | 2026-12-06 |
 | 授權 | GNU Affero General Public License v3.0 |
 | npm 套件 | `socraticode` |
 | 已掃描檔案 | 288 個 |
-| 檢查時間 | 2026-12-08 07:03 |
+| 檢查時間 | 2026-12-09 05:23 |
 
 ## 風險摘要
 
@@ -73,7 +73,7 @@
 
 > 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 2 天內有更新
+### ⚪ 資訊｜[維護] 最近 3 天內有更新
 
 專案仍在活躍維護中。
 
@@ -81,7 +81,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 3397｜fork 427｜語言 TypeScript｜建立 2026-02-26｜最後推送 2026-12-06
+⭐ 3397｜fork 428｜語言 TypeScript｜建立 2026-02-26｜最後推送 2026-12-06
 
 ---
 
