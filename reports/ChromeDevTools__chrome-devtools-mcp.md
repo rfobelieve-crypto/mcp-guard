@@ -6,16 +6,16 @@
 |---|---|
 | 稽核對象 | `ChromeDevTools/chrome-devtools-mcp` |
 | 專案說明 | Chrome DevTools for coding agents |
-| 星數 / Fork | ⭐ 62363 / 5261 |
-| 最後更新 | 2026-12-08 |
+| 星數 / Fork | ⭐ 63191 / 5310 |
+| 最後更新 | 2026-12-10 |
 | 授權 | Apache License 2.0 |
 | npm 套件 | `chrome-devtools-mcp` |
-| 已掃描檔案 | 381 個 |
-| 檢查時間 | 2026-12-09 05:20 |
+| 已掃描檔案 | 391 個 |
+| 檢查時間 | 2026-12-10 09:13 |
 
 ## 風險摘要
 
-🟠 高 1　🟡 中 4　🔵 低 4　⚪ 資訊 7
+🟠 高 1　🟡 中 4　🔵 低 3　⚪ 資訊 7
 
 ## 詳細發現
 
@@ -43,7 +43,7 @@ npm/pnpm 安裝過程就會執行這段指令——你還沒使用它，程式�
 
 eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻可能來自外部輸入。請確認被執行的字串不可被使用者或遠端資料操控。
 
-### 🟡 中｜[權限] 會連往 51 個外部主機
+### 🟡 中｜[權限] 會連往 53 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
@@ -65,11 +65,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 這個 MCP 能在你的電腦上執行系統指令。「瀏覽器／網頁自動化」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`scripts/generate-third-party-notices.ts、scripts/profile/footprint_mcp.ts、scripts/setup-devtools-frontend.ts、scripts/update-lighthouse.ts、scripts/verify-npm-package.js`
-
-### 🔵 低｜[維護] 未處理 issue 偏多（78 則）
-
-可能代表維護者回應不及，遇到問題時求助無門。
+> 證據：`scripts/generate-third-party-notices.ts、scripts/profile/footprint_mcp.ts、scripts/release/git.ts、scripts/release/github.ts、scripts/setup-devtools-frontend.ts`
 
 ### ⚪ 資訊｜[代理指令檔] 已掃描 9 個代理指令檔
 
@@ -91,11 +87,11 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 1 天內有更新
+### ⚪ 資訊｜[維護] 最近 0 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-08`
+> 證據：`最後推送 2026-12-10`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -105,7 +101,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 62363｜fork 5261｜語言 TypeScript｜建立 2025-09-11｜最後推送 2026-12-08
+⭐ 63191｜fork 5310｜語言 TypeScript｜建立 2025-09-11｜最後推送 2026-12-10
 
 ---
 

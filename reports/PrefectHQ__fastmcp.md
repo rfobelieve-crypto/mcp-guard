@@ -6,15 +6,16 @@
 |---|---|
 | 稽核對象 | `PrefectHQ/fastmcp` |
 | 專案說明 | 🚀 The fast, Pythonic way to build MCP servers and clients. |
-| 星數 / Fork | ⭐ 28911 / 2711 |
-| 最後更新 | 2026-12-09 |
+| 星數 / Fork | ⭐ 28928 / 2715 |
+| 最後更新 | 2026-12-10 |
 | 授權 | Apache License 2.0 |
-| 已掃描檔案 | 408 個 |
-| 檢查時間 | 2026-12-09 05:20 |
+| npm 套件 | `fastmcp-workspace`（registry 查無） |
+| 已掃描檔案 | 414 個 |
+| 檢查時間 | 2026-12-10 09:13 |
 
 ## 風險摘要
 
-🟡 中 1　🔵 低 5　⚪ 資訊 6
+🟡 中 1　🔵 低 5　⚪ 資訊 7
 
 ## 詳細發現
 
@@ -28,7 +29,7 @@
 
 這個 MCP 能在你的電腦上執行系統指令。「開發框架／工具鏈」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`.agents/skills/release/scripts/changelog_entry.py、.agents/skills/release/scripts/smoke.py、.github/agentic/flows/agentic_freshness.py、.github/agentic/flows/agentic_people.py、.github/agentic/flows/agentic_pr_verification.py`
+> 證據：`.agents/skills/release/scripts/advisory_check.py、.agents/skills/release/scripts/changelog_entry.py、.agents/skills/release/scripts/smoke.py、.github/agentic/flows/agentic_freshness.py、.github/agentic/flows/agentic_people.py`
 
 ### 🔵 低｜[權限] 會讀寫本機檔案（符合宣稱用途）
 
@@ -50,11 +51,15 @@
 
 這個專案沒有出現在 modelcontextprotocol.io 的官方註冊表中。很多好用的 MCP 都還沒登錄，這本身不是問題；但也代表沒有任何第三方驗證過「發布者是誰」，你得自己確認來源。
 
-### ⚪ 資訊｜[代理指令檔] 已掃描 17 個代理指令檔
+### ⚪ 資訊｜[代理指令檔] 已掃描 19 個代理指令檔
 
 這些檔案會被 AI 客戶端自動讀進模型上下文，內容等同於一段你不會逐字讀、模型卻完全服從的提示詞。即使本次沒有命中，安裝前也值得親自看過。
 
 > 證據：`.agents/skills/adversarial-review/SKILL.md（Agent Skill 指令（SKILL.md））、.agents/skills/docs/SKILL.md（Agent Skill 指令（SKILL.md））、.agents/skills/fix-issue/SKILL.md（Agent Skill 指令（SKILL.md））、.agents/skills/python-tests/SKILL.md（Agent Skill 指令（SKILL.md））、.agents/skills/release/SKILL.md（Agent Skill 指令（SKILL.md））、.agents/skills/review-issue/SKILL.md（Agent Skill 指令（SKILL.md））…`
+
+### ⚪ 資訊｜[供應鏈] npm 上查無此套件（fastmcp-workspace）
+
+原始碼宣告了套件名但 registry 查不到，代表尚未發佈或用其他方式散布。
 
 ### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 31 段 description）
 
@@ -74,11 +79,11 @@
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-09`
+> 證據：`最後推送 2026-12-10`
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 28911｜fork 2711｜語言 Python｜建立 2024-11-30｜最後推送 2026-12-09
+⭐ 28928｜fork 2715｜語言 Python｜建立 2024-11-30｜最後推送 2026-12-10
 
 ---
 

@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `akutishevsky/nutrition-mcp` |
 | 專案說明 | A remote MCP server for personal nutrition tracking — log meals, track macros, a |
-| 星數 / Fork | ⭐ 114 / 38 |
+| 星數 / Fork | ⭐ 115 / 38 |
 | 最後更新 | 2026-12-07 |
 | 授權 | MIT License |
 | npm 套件 | `nutrition-mcp` |
 | 已掃描檔案 | 295 個 |
-| 檢查時間 | 2026-12-09 05:24 |
+| 檢查時間 | 2026-12-10 09:18 |
 
 ## 風險摘要
 
@@ -79,7 +79,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`API_KEY、PASSWORD、PRIVATE_KEY、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 2 天內有更新
+### ⚪ 資訊｜[維護] 最近 3 天內有更新
 
 專案仍在活躍維護中。
 
@@ -93,7 +93,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 114｜fork 38｜語言 TypeScript｜建立 2026-03-08｜最後推送 2026-12-07
+⭐ 115｜fork 38｜語言 TypeScript｜建立 2026-03-08｜最後推送 2026-12-07
 
 ---
 

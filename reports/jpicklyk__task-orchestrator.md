@@ -6,29 +6,23 @@
 |---|---|
 | 稽核對象 | `jpicklyk/task-orchestrator` |
 | 專案說明 | Server-enforced workflow discipline for AI agents. An MCP server providing persi |
-| 星數 / Fork | ⭐ 215 / 25 |
-| 最後更新 | 2026-12-09 |
+| 星數 / Fork | ⭐ 215 / 26 |
+| 最後更新 | 2026-12-10 |
 | 授權 | MIT License |
-| 已掃描檔案 | 445 個 |
-| 檢查時間 | 2026-12-09 05:25 |
+| 已掃描檔案 | 433 個 |
+| 檢查時間 | 2026-12-10 09:19 |
 
 ## 風險摘要
 
-🟡 中 1　🔵 低 3　⚪ 資訊 7
+🔵 低 4　⚪ 資訊 7
 
 ## 詳細發現
-
-### 🟡 中｜[權限] 會連往 5 個外部主機
-
-確認這些連線是功能必需的，而不是把你的資料送到第三方。
-
-> 證據：`api.fedex.example、api.ups.example、evil.example、example.test、to.example`
 
 ### 🔵 低｜[權限] 會讀寫本機檔案（符合宣稱用途）
 
 確認它存取的路徑範圍，避免它能讀到憑證、金鑰或私人文件。「開發框架／工具鏈」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`.claude/skills/implement/references/patch-anchored.py、.claude/skills/implement/references/test_patch_anchored.py、claude-plugins/task-orchestrator-mod/src/band/index.ts、claude-plugins/task-orchestrator-mod/src/graph-pane/index.ts、claude-plugins/task-orchestrator-mod/tests/graph-pane.test.ts`
+> 證據：`.claude/skills/implement/references/patch-anchored.py、.claude/skills/implement/references/test_patch_anchored.py、claude-plugins/task-orchestrator/evals/director/checks.test.mjs、claude-plugins/task-orchestrator/evals/director/gh-stub.test.mjs、claude-plugins/task-orchestrator/evals/director/graded-action.test.mjs`
 
 ### 🔵 低｜[權限] 會讀取環境變數（符合宣稱用途）
 
@@ -42,13 +36,19 @@
 
 > 證據：`.claude/skills/implement/references/test_patch_anchored.py、claude-plugins/task-orchestrator/evals/director/checks.test.mjs、claude-plugins/task-orchestrator/evals/director/gh-stub.test.mjs、claude-plugins/task-orchestrator/evals/director/graded-action.test.mjs、claude-plugins/task-orchestrator/evals/director/run-evals.mjs`
 
-### ⚪ 資訊｜[代理指令檔] 已掃描 85 個代理指令檔
+### 🔵 低｜[權限] 會連往 2 個外部主機
+
+確認這些連線是功能必需的，而不是把你的資料送到第三方。
+
+> 證據：`api.fedex.example、api.ups.example`
+
+### ⚪ 資訊｜[代理指令檔] 已掃描 84 個代理指令檔
 
 這些檔案會被 AI 客戶端自動讀進模型上下文，內容等同於一段你不會逐字讀、模型卻完全服從的提示詞。即使本次沒有命中，安裝前也值得親自看過。
 
 > 證據：`.claude/commands/check_schema_version.md（AI 客戶端設定目錄下的指令檔）、.claude/commands/deploy_to_docker.md（AI 客戶端設定目錄下的指令檔）、.claude/skills/add-component/SKILL.md（Agent Skill 指令（SKILL.md））、.claude/skills/api-compat-review/SKILL.md（Agent Skill 指令（SKILL.md））、.claude/skills/contract-change-sweep/SKILL.md（Agent Skill 指令（SKILL.md））、.claude/skills/implement/SKILL.md（Agent Skill 指令（SKILL.md））…`
 
-### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 10 段 description）
+### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 6 段 description）
 
 沒有偵測到已知的注入樣式與隱藏字元。這不等於絕對安全，但常見的 tool poisoning 手法都沒有命中。
 
@@ -66,7 +66,7 @@
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-09`
+> 證據：`最後推送 2026-12-10`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -76,7 +76,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 215｜fork 25｜語言 Kotlin｜建立 2025-05-22｜最後推送 2026-12-09
+⭐ 215｜fork 26｜語言 Kotlin｜建立 2025-05-22｜最後推送 2026-12-10
 
 ---
 

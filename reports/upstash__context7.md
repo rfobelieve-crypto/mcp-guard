@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `upstash/context7` |
 | 專案說明 | Context7 Platform -- Up-to-date docs for AI agents |
-| 星數 / Fork | ⭐ 66139 / 3330 |
-| 最後更新 | 2026-12-09 |
+| 星數 / Fork | ⭐ 66197 / 3336 |
+| 最後更新 | 2026-12-10 |
 | 授權 | MIT License |
 | npm 套件 | `@upstash/context7`（registry 查無） |
-| 已掃描檔案 | 358 個 |
-| 檢查時間 | 2026-12-09 05:20 |
+| 已掃描檔案 | 360 個 |
+| 檢查時間 | 2026-12-10 09:13 |
 
 ## 風險摘要
 
@@ -35,7 +35,7 @@
 
 eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻可能來自外部輸入。請確認被執行的字串不可被使用者或遠端資料操控。
 
-### 🟡 中｜[權限] 會連往 57 個外部主機
+### 🟡 中｜[權限] 會連往 58 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
@@ -73,7 +73,7 @@ You MUST call Context7 BEFORE you write ANY code, configuration, or command that
 
 > 證據：`packages/admin-mcp/src/ui/console-html.ts、packages/admin-mcp/test/admin-mcp.test.ts、packages/admin-mcp/ui/demo/host.ts、packages/admin-mcp/ui/src/host.ts、packages/cli/src/__tests__/auth-utils.test.ts`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（116 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（92 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -101,7 +101,7 @@ You MUST call Context7 BEFORE you write ANY code, configuration, or command that
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-09`
+> 證據：`最後推送 2026-12-10`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -111,7 +111,7 @@ You MUST call Context7 BEFORE you write ANY code, configuration, or command that
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 66139｜fork 3330｜語言 TypeScript｜建立 2025-03-26｜最後推送 2026-12-09
+⭐ 66197｜fork 3336｜語言 TypeScript｜建立 2025-03-26｜最後推送 2026-12-10
 
 ---
 

@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `callstack/agent-device` |
 | 專案說明 | Open source device layer for AI coding agents: a CLI, MCP server, and typed Node |
-| 星數 / Fork | ⭐ 5672 / 446 |
-| 最後更新 | 2026-12-09 |
+| 星數 / Fork | ⭐ 5685 / 448 |
+| 最後更新 | 2026-12-10 |
 | 授權 | MIT License |
 | npm 套件 | `agent-device` |
 | 已掃描檔案 | 446 個 |
-| 檢查時間 | 2026-12-09 05:22 |
+| 檢查時間 | 2026-12-10 09:15 |
 
 ## 風險摘要
 
@@ -49,7 +49,7 @@
 
 > 證據：`.github/actions/boot-ios-test-simulator/action.yml、.github/actions/setup-fixture-app/trusted-artifact.mjs、.github/actions/smoke-ios-run/action.yml、docs/evidence/ios-other-paths-latency-2026-10-19.json、examples/sdk/ai-sdk-tools.ts`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（177 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（175 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -81,11 +81,11 @@
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-09`
+> 證據：`最後推送 2026-12-10`
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 5672｜fork 446｜語言 TypeScript｜建立 2026-01-30｜最後推送 2026-12-09
+⭐ 5685｜fork 448｜語言 TypeScript｜建立 2026-01-30｜最後推送 2026-12-10
 
 ---
 

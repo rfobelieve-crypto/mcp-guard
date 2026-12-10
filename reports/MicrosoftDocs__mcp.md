@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `MicrosoftDocs/mcp` |
 | 專案說明 | Official Microsoft Learn MCP Server and CLI tool – powering LLMs and AI agents w |
-| 星數 / Fork | ⭐ 2037 / 297 |
+| 星數 / Fork | ⭐ 2038 / 298 |
 | 最後更新 | 2026-12-08 |
 | 授權 | Creative Commons Attribution 4.0 International |
 | 已掃描檔案 | 45 個 |
-| 檢查時間 | 2026-12-09 05:23 |
+| 檢查時間 | 2026-12-10 09:17 |
 
 ## 風險摘要
 
@@ -50,7 +50,7 @@
 
 > 證據：`TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 0 天內有更新
+### ⚪ 資訊｜[維護] 最近 2 天內有更新
 
 專案仍在活躍維護中。
 
@@ -64,7 +64,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 2037｜fork 297｜語言 TypeScript｜建立 2025-06-09｜最後推送 2026-12-08
+⭐ 2038｜fork 298｜語言 TypeScript｜建立 2025-06-09｜最後推送 2026-12-08
 
 ---
 

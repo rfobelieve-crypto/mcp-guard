@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `droidrun/mobilerun` |
 | 專案說明 | Automate your mobile devices with natural language commands - an LLM agnostic mo |
-| 星數 / Fork | ⭐ 10233 / 1117 |
+| 星數 / Fork | ⭐ 10243 / 1120 |
 | 最後更新 | 2026-12-08 |
 | 授權 | MIT License |
 | 已掃描檔案 | 228 個 |
-| 檢查時間 | 2026-12-09 05:21 |
+| 檢查時間 | 2026-12-10 09:14 |
 
 ## 風險摘要
 
@@ -68,7 +68,7 @@
 
 > 證據：`API_KEY、PASSWORD、PRIVATE_KEY、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 1 天內有更新
+### ⚪ 資訊｜[維護] 最近 2 天內有更新
 
 專案仍在活躍維護中。
 
@@ -82,7 +82,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 10233｜fork 1117｜語言 Python｜建立 2025-04-12｜最後推送 2026-12-08
+⭐ 10243｜fork 1120｜語言 Python｜建立 2025-04-12｜最後推送 2026-12-08
 
 ---
 
