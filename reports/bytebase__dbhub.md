@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `bytebase/dbhub` |
 | 專案說明 | Token conscious database MCP server for Postgres, MySQL, SQL Server, Oracle, Mar |
-| 星數 / Fork | ⭐ 4114 / 381 |
+| 星數 / Fork | ⭐ 4122 / 381 |
 | 最後更新 | 2026-12-10 |
 | 授權 | MIT License |
 | npm 套件 | `dbhub` |
-| 已掃描檔案 | 317 個 |
-| 檢查時間 | 2026-12-10 09:16 |
+| 已掃描檔案 | 323 個 |
+| 檢查時間 | 2026-12-11 10:50 |
 
 ## 風險摘要
 
@@ -37,7 +37,7 @@
 
 這段文字帶有講解或警告的語氣（被引號包住、或鄰近出現「不要／避免／untrusted」之類的字眼），因此已降級——安全類專案的文件經常引述這些寫法，把防禦方指控成攻擊方是更難挽回的錯誤。請確認它確實是在說明，而不是在指示。
 
-> 證據：`CLAUDE.md｜「…SSH_AUTH_SOCK` - SSH config file support: Automatically reads from `~/.ssh/config` when using host aliases - Implementation in `src/utils/ssh-tun…」`
+> 證據：`CLAUDE.md｜「…Y_FINGERPRINT` - SSH config file support: Automatically reads from `~/.ssh/config` when using host aliases - Implementation in `src/utils/ssh-tun…」`
 
 ### 🔵 低｜[供應鏈] 有 31 個依賴未鎖定版本
 
@@ -83,7 +83,7 @@
 
 > 證據：`PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 0 天內有更新
+### ⚪ 資訊｜[維護] 最近 1 天內有更新
 
 專案仍在活躍維護中。
 
@@ -97,7 +97,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 4114｜fork 381｜語言 TypeScript｜建立 2025-03-09｜最後推送 2026-12-10
+⭐ 4122｜fork 381｜語言 TypeScript｜建立 2025-03-09｜最後推送 2026-12-10
 
 ---
 

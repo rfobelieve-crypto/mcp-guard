@@ -6,16 +6,16 @@
 |---|---|
 | 稽核對象 | `ChromeDevTools/chrome-devtools-mcp` |
 | 專案說明 | Chrome DevTools for coding agents |
-| 星數 / Fork | ⭐ 63191 / 5310 |
-| 最後更新 | 2026-12-10 |
+| 星數 / Fork | ⭐ 63345 / 5320 |
+| 最後更新 | 2026-12-11 |
 | 授權 | Apache License 2.0 |
 | npm 套件 | `chrome-devtools-mcp` |
-| 已掃描檔案 | 391 個 |
-| 檢查時間 | 2026-12-10 09:13 |
+| 已掃描檔案 | 380 個 |
+| 檢查時間 | 2026-12-11 10:47 |
 
 ## 風險摘要
 
-🟠 高 1　🟡 中 4　🔵 低 3　⚪ 資訊 7
+🟠 高 1　🟡 中 3　🔵 低 3　⚪ 資訊 7
 
 ## 詳細發現
 
@@ -33,17 +33,11 @@
 
 > 證據：`skills/inspect-in-devtools/SKILL.md｜「…server with a newer `--channel` (for example, `--channel=canary`). 3. Do not tell the user that the page is ready for review in DevTools. 4. If a background wat…」`
 
-### 🟡 中｜[供應鏈] 安裝時會自動執行腳本：prepare
-
-npm/pnpm 安裝過程就會執行這段指令——你還沒使用它，程式碼已經跑過一次了。這是供應鏈投毒最常見的落點，務必逐字讀懂它在做什麼。
-
-> 證據：`"prepare": "node scripts/prepare.ts"`
-
 ### 🟡 中｜[權限] 使用動態執行（eval）需額外留意
 
 eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻可能來自外部輸入。請確認被執行的字串不可被使用者或遠端資料操控。
 
-### 🟡 中｜[權限] 會連往 53 個外部主機
+### 🟡 中｜[權限] 會連往 47 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
@@ -73,7 +67,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`AGENTS.md（Agent 指令（AGENTS.md 慣例））、skills/a11y-debugging/SKILL.md（Agent Skill 指令（SKILL.md））、skills/chrome-devtools-cli/SKILL.md（Agent Skill 指令（SKILL.md））、skills/chrome-devtools/SKILL.md（Agent Skill 指令（SKILL.md））、skills/cookie-debugging/SKILL.md（Agent Skill 指令（SKILL.md））、skills/debug-optimize-lcp/SKILL.md（Agent Skill 指令（SKILL.md））…`
 
-### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 325 段 description）
+### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 99 段 description）
 
 沒有偵測到已知的注入樣式與隱藏字元。這不等於絕對安全，但常見的 tool poisoning 手法都沒有命中。
 
@@ -91,7 +85,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-10`
+> 證據：`最後推送 2026-12-11`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -101,7 +95,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 63191｜fork 5310｜語言 TypeScript｜建立 2025-09-11｜最後推送 2026-12-10
+⭐ 63345｜fork 5320｜語言 TypeScript｜建立 2025-09-11｜最後推送 2026-12-11
 
 ---
 

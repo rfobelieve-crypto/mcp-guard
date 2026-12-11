@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `PrefectHQ/fastmcp` |
 | 專案說明 | 🚀 The fast, Pythonic way to build MCP servers and clients. |
-| 星數 / Fork | ⭐ 28928 / 2715 |
-| 最後更新 | 2026-12-10 |
+| 星數 / Fork | ⭐ 28944 / 2719 |
+| 最後更新 | 2026-12-11 |
 | 授權 | Apache License 2.0 |
 | npm 套件 | `fastmcp-workspace`（registry 查無） |
-| 已掃描檔案 | 414 個 |
-| 檢查時間 | 2026-12-10 09:13 |
+| 已掃描檔案 | 416 個 |
+| 檢查時間 | 2026-12-11 10:47 |
 
 ## 風險摘要
 
@@ -19,7 +19,7 @@
 
 ## 詳細發現
 
-### 🟡 中｜[權限] 會連往 51 個外部主機
+### 🟡 中｜[權限] 會連往 53 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
@@ -29,13 +29,13 @@
 
 這個 MCP 能在你的電腦上執行系統指令。「開發框架／工具鏈」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`.agents/skills/release/scripts/advisory_check.py、.agents/skills/release/scripts/changelog_entry.py、.agents/skills/release/scripts/smoke.py、.github/agentic/flows/agentic_freshness.py、.github/agentic/flows/agentic_people.py`
+> 證據：`.agents/skills/release/scripts/advisory_check.py、.agents/skills/release/scripts/changelog_entry.py、.agents/skills/release/scripts/compat_diff.py、.agents/skills/release/scripts/smoke.py、.github/agentic/flows/agentic_freshness.py`
 
 ### 🔵 低｜[權限] 會讀寫本機檔案（符合宣稱用途）
 
 確認它存取的路徑範圍，避免它能讀到憑證、金鑰或私人文件。「開發框架／工具鏈」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`.agents/skills/release/scripts/smoke.py、.github/agentic/flows/agentic_github.py、.github/agentic/flows/agentic_outcome.py、.github/agentic/flows/agentic_pr_verification.py、.github/agentic/flows/agentic_stack_runtime.py`
+> 證據：`.agents/skills/release/scripts/smoke.py、.github/agentic/code-plans/audit.json、.github/agentic/code-plans/digest.json、.github/agentic/flows/agentic_code_nodes.py、.github/agentic/flows/agentic_github.py`
 
 ### 🔵 低｜[權限] 會讀取環境變數（符合宣稱用途）
 
@@ -43,7 +43,7 @@
 
 > 證據：`.agents/skills/release/scripts/smoke.py、.github/agentic/contributor_graph/main.py、.github/agentic/flows/agentic_pr_verification.py、.github/agentic/flows/agentic_stack_runtime.py、.github/agentic/flows/agentic_triage.py`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（184 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（177 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -79,11 +79,11 @@
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-10`
+> 證據：`最後推送 2026-12-11`
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 28928｜fork 2715｜語言 Python｜建立 2024-11-30｜最後推送 2026-12-10
+⭐ 28944｜fork 2719｜語言 Python｜建立 2024-11-30｜最後推送 2026-12-11
 
 ---
 

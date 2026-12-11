@@ -8,21 +8,21 @@
 | 專案說明 | Structured market intelligence for Indian financial events, macro context, and s |
 | 星數 / Fork | ⭐ 23 / 1 |
 | 最後更新 | 2026-12-10 |
-| 授權 | 無 |
+| 授權 | Other |
 | 已掃描檔案 | 57 個 |
-| 檢查時間 | 2026-12-10 09:19 |
+| 檢查時間 | 2026-12-11 10:52 |
 
 ## 風險摘要
 
-🟡 中 1　🔵 低 3　⚪ 資訊 7
+🟡 中 1　🔵 低 2　⚪ 資訊 7
 
 ## 詳細發現
 
-### 🟡 中｜[權限] 會連往 5 個外部主機
+### 🟡 中｜[權限] 會連往 4 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`aion-analytics.org、aionanalytics.in、api.aionanalytics.in、www.apache.org、www.nseindia.com`
+> 證據：`aion-analytics.org、aionanalytics.in、api.aionanalytics.in、www.nseindia.com`
 
 ### 🔵 低｜[權限] 會讀取環境變數（符合宣稱用途）
 
@@ -35,10 +35,6 @@
 確認它存取的路徑範圍，避免它能讀到憑證、金鑰或私人文件。「程式碼／版控工具」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
 > 證據：`packages/aion-newsimpact/setup.py、packages/aion-sectormap/scripts/update_map.py、packages/aion-sectormap/src/aion_sectormap/mapper.py、packages/aion-sectormap/tests/test_mapper.py、packages/aion-volweight/setup.py`
-
-### 🔵 低｜[身分] 沒有授權條款（License）
-
-沒有 LICENSE 檔，法律上你其實沒有被授權使用或散布。
 
 ### ⚪ 資訊｜[代理指令檔] 已掃描 3 個代理指令檔
 
@@ -60,7 +56,7 @@
 
 > 證據：`API_KEY`
 
-### ⚪ 資訊｜[維護] 最近 0 天內有更新
+### ⚪ 資訊｜[維護] 最近 1 天內有更新
 
 專案仍在活躍維護中。
 

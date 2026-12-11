@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `codespar/mcp-dev-latam` |
 | 專案說明 | Open-source MCP servers for Latin American commerce — Pix, NF-e, banking, fiscal |
-| 星數 / Fork | ⭐ 278 / 53 |
+| 星數 / Fork | ⭐ 279 / 53 |
 | 最後更新 | 2026-11-13 |
 | 授權 | MIT License |
 | npm 套件 | `mcp-dev-latam`（registry 查無） |
 | 已掃描檔案 | 460 個 |
-| 檢查時間 | 2026-12-10 09:18 |
+| 檢查時間 | 2026-12-11 10:51 |
 
 ## 風險摘要
 
@@ -59,7 +59,7 @@
 
 > 證據：`API_KEY、PASSWORD、PRIVATE_KEY、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 27 天內有更新
+### ⚪ 資訊｜[維護] 最近 28 天內有更新
 
 專案仍在活躍維護中。
 
@@ -73,7 +73,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 278｜fork 53｜語言 TypeScript｜建立 2026-03-30｜最後推送 2026-11-13
+⭐ 279｜fork 53｜語言 TypeScript｜建立 2026-03-30｜最後推送 2026-11-13
 
 ---
 

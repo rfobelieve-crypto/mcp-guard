@@ -5,13 +5,13 @@
 | 項目 | 內容 |
 |---|---|
 | 稽核對象 | `repowise-dev/repowise` |
-| 專案說明 | Codebase intelligence for AI and humans: code health scores, auto-generated docs |
-| 星數 / Fork | ⭐ 8574 / 1167 |
-| 最後更新 | 2026-12-10 |
+| 專案說明 | Open source index for coding agents. Up to 99% fewer files opened, plus the call |
+| 星數 / Fork | ⭐ 8584 / 1179 |
+| 最後更新 | 2026-12-11 |
 | 授權 | GNU Affero General Public License v3.0 |
 | npm 套件 | `repowise-root`（registry 查無） |
 | 已掃描檔案 | 470 個 |
-| 檢查時間 | 2026-12-10 09:15 |
+| 檢查時間 | 2026-12-11 10:49 |
 
 ## 風險摘要
 
@@ -49,7 +49,7 @@
 
 > 證據：`packages/cli/src/repowise/cli/_helpers/markers.py、packages/cli/src/repowise/cli/agent_targets/types.py、packages/cli/src/repowise/cli/ci.py、packages/cli/src/repowise/cli/commands/augment_cmd/bash_staleness.py、packages/cli/src/repowise/cli/commands/augment_cmd/decision_capture.py`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（457 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（441 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -81,7 +81,7 @@
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-10`
+> 證據：`最後推送 2026-12-11`
 
 ### ⚪ 資訊｜[身分] 官方 registry：網域驗證
 
@@ -91,7 +91,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 8574｜fork 1167｜語言 Python｜建立 2026-03-23｜最後推送 2026-12-10
+⭐ 8584｜fork 1179｜語言 Python｜建立 2026-03-23｜最後推送 2026-12-11
 
 ---
 

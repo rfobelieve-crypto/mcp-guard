@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `callstack/agent-device` |
 | 專案說明 | Open source device layer for AI coding agents: a CLI, MCP server, and typed Node |
-| 星數 / Fork | ⭐ 5685 / 448 |
-| 最後更新 | 2026-12-10 |
+| 星數 / Fork | ⭐ 5698 / 451 |
+| 最後更新 | 2026-12-11 |
 | 授權 | MIT License |
 | npm 套件 | `agent-device` |
-| 已掃描檔案 | 446 個 |
-| 檢查時間 | 2026-12-10 09:15 |
+| 已掃描檔案 | 452 個 |
+| 檢查時間 | 2026-12-11 10:49 |
 
 ## 風險摘要
 
@@ -23,33 +23,33 @@
 
 確認它存取的路徑範圍，避免它能讀到憑證、金鑰或私人文件。但它自述是「第三方 API 串接」，這類用途通常**不需要**這個能力。請確認這是必要功能，而不是多餘或被夾帶的權限。
 
-> 證據：`.github/actions/boot-ios-test-simulator/action.yml、docs/evidence/ios-other-paths-latency-2026-10-19.json、examples/sdk/ai-sdk-tools.ts、examples/sdk/client-session.ts、examples/test-app/security/image-size-security.test.mjs`
+> 證據：`.github/actions/boot-ios-test-simulator/action.yml、docs/evidence/ios-other-paths-latency-2026-10-19.json、examples/sdk/client-session.ts、examples/test-app/security/image-size-security.test.mjs、packages/apple-runner/src/__tests__/digest-file.ts`
 
 ### 🟠 高｜[權限] ⚠ 會執行外部指令 / 開子行程（超出宣稱用途）
 
 這個 MCP 能在你的電腦上執行系統指令。但它自述是「第三方 API 串接」，這類用途通常**不需要**這個能力。請確認這是必要功能，而不是多餘或被夾帶的權限。
 
-> 證據：`.github/workflows/xctest-nightly.yml、docs/evidence/ios-other-paths-latency-2026-10-19.json、examples/test-app/foldable/duo-pose-semantic.mjs、examples/test-app/security/image-size-security.test.mjs、linux/atspi-dump.py`
+> 證據：`.github/workflows/xctest-nightly.yml、docs/evidence/ios-other-paths-latency-2026-10-19.json、examples/test-app/foldable/duo-pose-semantic.mjs、examples/test-app/security/image-size-security.test.mjs、oxlint.config.ts`
 
-### 🟡 中｜[權限] 會連往 11 個外部主機
+### 🟡 中｜[權限] 會連往 9 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`agent-device.dev、discourse.gnome.org、docs.renovatebot.com、en.wikipedia.org、get.maestro.mobile.dev、glama.ai、metro.example.dev、news.ycombinator.com、vercel.com、www.callstack.com…`
+> 證據：`agent-device.dev、docs.renovatebot.com、en.wikipedia.org、get.maestro.mobile.dev、glama.ai、news.ycombinator.com、vercel.com、www.callstack.com、www.reddit.com`
 
 ### 🔵 低｜[供應鏈] 有 23 個依賴未鎖定版本
 
 依賴用浮動版號，代表未來自動拉到的新版可能與你稽核過的內容不同。
 
-> 證據：`@arethetypeswrong/cli@^0.18.5、@chenglou/freerange@^0.0.4、@limrun/api@^0.69.1、@nkzw/eslint-plugin@^2.0.0、@nkzw/oxlint-config@^1.3.0、@types/json-schema@^7.0.15…`
+> 證據：`@arethetypeswrong/cli@^0.18.5、@chenglou/freerange@^0.0.4、@limrun/api@^0.69.1、@nkzw/eslint-plugin@^2.0.0、@nkzw/oxlint-config@^1.3.0、@types/node@^22.20.1…`
 
 ### 🔵 低｜[權限] 會讀取環境變數（符合宣稱用途）
 
 環境變數常存放 API 金鑰。確認它只讀自己需要的那幾個。「第三方 API 串接」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`.github/actions/boot-ios-test-simulator/action.yml、.github/actions/setup-fixture-app/trusted-artifact.mjs、.github/actions/smoke-ios-run/action.yml、docs/evidence/ios-other-paths-latency-2026-10-19.json、examples/sdk/ai-sdk-tools.ts`
+> 證據：`.github/actions/boot-ios-test-simulator/action.yml、.github/actions/setup-fixture-app/trusted-artifact.mjs、.github/actions/smoke-ios-run/action.yml、docs/evidence/ios-other-paths-latency-2026-10-19.json、examples/test-app/foldable/duo-pose-semantic.mjs`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（175 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（184 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -75,17 +75,17 @@
 
 安裝前先確認這些金鑰的權限範圍，盡量給最小權限、可隨時撤銷的憑證。
 
-> 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
+> 證據：`PASSWORD、SECRET、TOKEN`
 
 ### ⚪ 資訊｜[維護] 最近 0 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-10`
+> 證據：`最後推送 2026-12-11`
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 5685｜fork 448｜語言 TypeScript｜建立 2026-01-30｜最後推送 2026-12-10
+⭐ 5698｜fork 451｜語言 TypeScript｜建立 2026-01-30｜最後推送 2026-12-11
 
 ---
 

@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `IvanMurzak/Unity-MCP` |
 | 專案說明 | AI Skills, MCP Tools, and CLI for Unity Engine. Full AI develop and test loop. U |
-| 星數 / Fork | ⭐ 4821 / 431 |
-| 最後更新 | 2026-12-03 |
+| 星數 / Fork | ⭐ 4828 / 431 |
+| 最後更新 | 2026-12-10 |
 | 授權 | Apache License 2.0 |
 | 已掃描檔案 | 427 個 |
-| 檢查時間 | 2026-12-10 09:16 |
+| 檢查時間 | 2026-12-11 10:50 |
 
 ## 風險摘要
 
@@ -52,7 +52,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`.github/scripts/chain_feed.py、.github/scripts/docs-only.mjs、.github/scripts/docs-only.test.mjs、.github/workflows/test_cli.yml、cli/src/lib/types.ts`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（65 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（66 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -76,11 +76,11 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 7 天內有更新
+### ⚪ 資訊｜[維護] 最近 1 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-03`
+> 證據：`最後推送 2026-12-10`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -90,7 +90,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 4821｜fork 431｜語言 C#｜建立 2025-04-02｜最後推送 2026-12-03
+⭐ 4828｜fork 431｜語言 C#｜建立 2025-04-02｜最後推送 2026-12-10
 
 ---
 

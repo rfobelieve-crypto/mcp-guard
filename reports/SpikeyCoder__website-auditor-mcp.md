@@ -7,11 +7,11 @@
 | 稽核對象 | `SpikeyCoder/website-auditor-mcp` |
 | 專案說明 | （無） |
 | 星數 / Fork | ⭐ 1 / 0 |
-| 最後更新 | 2026-12-09 |
+| 最後更新 | 2026-12-11 |
 | 授權 | MIT License |
 | npm 套件 | `website-auditor-mcp` |
 | 已掃描檔案 | 176 個 |
-| 檢查時間 | 2026-12-10 09:19 |
+| 檢查時間 | 2026-12-11 10:53 |
 
 ## 風險摘要
 
@@ -19,7 +19,7 @@
 
 ## 詳細發現
 
-### 🟡 中｜[權限] 會連往 46 個外部主機
+### 🟡 中｜[權限] 會連往 47 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
@@ -29,13 +29,13 @@
 
 依賴用浮動版號，代表未來自動拉到的新版可能與你稽核過的內容不同。
 
-> 證據：`@modelcontextprotocol/sdk@^1.32.1、zod@^3.25.0、@types/node@^22.10.0、tsx@^4.19.2、typescript@^5.7.2、vitest@^4.1.11`
+> 證據：`@modelcontextprotocol/sdk@^1.32.1、zod@^4.6.7、@types/node@^22.10.0、tsx@^4.19.2、typescript@^5.7.2、vitest@^4.1.11`
 
 ### 🔵 低｜[權限] 會讀寫本機檔案（符合宣稱用途）
 
 確認它存取的路徑範圍，避免它能讀到憑證、金鑰或私人文件。「瀏覽器／網頁自動化」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`scripts/pack-codex-plugin.sh、scripts/release.sh、src/tools/outputSchemas.ts`
+> 證據：`scripts/pack-codex-plugin.sh、scripts/release-lib.sh、scripts/release.sh、src/tools/outputSchemas.ts`
 
 ### 🔵 低｜[權限] 會讀取環境變數（符合宣稱用途）
 
@@ -69,11 +69,11 @@
 
 > 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 1 天內有更新
+### ⚪ 資訊｜[維護] 最近 0 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-09`
+> 證據：`最後推送 2026-12-11`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -83,7 +83,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 1｜fork 0｜語言 TypeScript｜建立 2026-07-01｜最後推送 2026-12-09
+⭐ 1｜fork 0｜語言 TypeScript｜建立 2026-07-01｜最後推送 2026-12-11
 
 ---
 

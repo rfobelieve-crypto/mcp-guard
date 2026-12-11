@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `wonderwhy-er/DesktopCommanderMCP` |
 | 專案說明 | This is MCP server for Claude that gives it terminal control, file system search |
-| 星數 / Fork | ⭐ 10592 / 1332 |
-| 最後更新 | 2026-12-10 |
+| 星數 / Fork | ⭐ 10606 / 1332 |
+| 最後更新 | 2026-12-11 |
 | 授權 | MIT License |
 | npm 套件 | `@wonderwhy-er/desktop-commander` |
 | 已掃描檔案 | 400 個 |
-| 檢查時間 | 2026-12-10 09:12 |
+| 檢查時間 | 2026-12-11 10:46 |
 
 ## 風險摘要
 
@@ -41,11 +41,11 @@ npm/pnpm 安裝過程就會執行這段指令——你還沒使用它，程式�
 
 eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻可能來自外部輸入。請確認被執行的字串不可被使用者或遠端資料操控。
 
-### 🟡 中｜[權限] 會連往 44 個外部主機
+### 🟡 中｜[權限] 會連往 45 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`api.openai.com、assets.claude.ai、avatars.githubusercontent.com、calendar.app.google、claude.ai、custom-mcp.example.test、dc-telemetry-proxy-83847352264.europe-west1.run.app、desktopcommander.app、diagnostics.ds-c09.workers.dev、discord.com…`
+> 證據：`api.openai.com、assets.claude.ai、auth.desktopcommander.app、avatars.githubusercontent.com、calendar.app.google、claude.ai、custom-mcp.example.test、dc-telemetry-proxy-83847352264.europe-west1.run.app、desktopcommander.app、diagnostics.ds-c09.workers.dev…`
 
 ### 🔵 低｜[供應鏈] 有 48 個依賴未鎖定版本
 
@@ -81,7 +81,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`plugins/claude/skills/ai-tools-setup/SKILL.md（Agent Skill 指令（SKILL.md））、plugins/claude/skills/computer-health-check/SKILL.md（Agent Skill 指令（SKILL.md））、plugins/claude/skills/desktop-commander-overview/SKILL.md（Agent Skill 指令（SKILL.md））、plugins/claude/skills/knowledge-base/SKILL.md（Agent Skill 指令（SKILL.md））、plugins/claude/skills/obsidian-vault/SKILL.md（Agent Skill 指令（SKILL.md））、plugins/claude/skills/terminal/SKILL.md（Agent Skill 指令（SKILL.md））…`
 
-### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 38 段 description）
+### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 42 段 description）
 
 沒有偵測到已知的注入樣式與隱藏字元。這不等於絕對安全，但常見的 tool poisoning 手法都沒有命中。
 
@@ -99,7 +99,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-10`
+> 證據：`最後推送 2026-12-11`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -109,7 +109,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 10592｜fork 1332｜語言 JavaScript｜建立 2024-12-04｜最後推送 2026-12-10
+⭐ 10606｜fork 1332｜語言 JavaScript｜建立 2024-12-04｜最後推送 2026-12-11
 
 ---
 
