@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `davidmosiah/google-health-mcp` |
 | 專案說明 | Local-first MCP server for Google Health API v4 (Fitbit + Pixel Watch) — Claude/ |
-| 星數 / Fork | ⭐ 91 / 16 |
+| 星數 / Fork | ⭐ 92 / 16 |
 | 最後更新 | 2026-12-06 |
 | 授權 | MIT License |
 | npm 套件 | `google-health-mcp-unofficial` |
 | 已掃描檔案 | 146 個 |
-| 檢查時間 | 2026-12-11 10:52 |
+| 檢查時間 | 2026-12-12 10:58 |
 
 ## 風險摘要
 
@@ -69,7 +69,7 @@
 
 > 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 5 天內有更新
+### ⚪ 資訊｜[維護] 最近 6 天內有更新
 
 專案仍在活躍維護中。
 
@@ -83,7 +83,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 91｜fork 16｜語言 TypeScript｜建立 2026-05-07｜最後推送 2026-12-06
+⭐ 92｜fork 16｜語言 TypeScript｜建立 2026-05-07｜最後推送 2026-12-06
 
 ---
 

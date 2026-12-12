@@ -5,12 +5,12 @@
 | 項目 | 內容 |
 |---|---|
 | 稽核對象 | `droidrun/mobilerun` |
-| 專案說明 | Automate your mobile devices with natural language commands - an LLM agnostic mo |
-| 星數 / Fork | ⭐ 10256 / 1121 |
+| 專案說明 | Open-source mobile automation framework for Android and iOS. Use Python, the CLI |
+| 星數 / Fork | ⭐ 10263 / 1122 |
 | 最後更新 | 2026-12-11 |
 | 授權 | MIT License |
-| 已掃描檔案 | 228 個 |
-| 檢查時間 | 2026-12-11 10:48 |
+| 已掃描檔案 | 400 個 |
+| 檢查時間 | 2026-12-12 10:54 |
 
 ## 風險摘要
 
@@ -18,47 +18,47 @@
 
 ## 詳細發現
 
-### 🟡 中｜[權限] 會連往 43 個外部主機
+### 🟡 中｜[權限] 會連往 12 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`accounts.google.com、accounts.x.ai、another-attacker.invalid、api.anthropic.com、api.deepseek.com、api.example.com、api.minimax.io、api.minimaxi.chat、api.minimaxi.com、api.mobilerun.ai…`
+> 證據：`api.mobilerun.ai、api.test、cloud.example.invalid、cloud.mobilerun.ai、docs.claude.com、docs.mobilerun.ai、eu.i.posthog.com、example.invalid、example.test、phone.test…`
 
-### 🔵 低｜[供應鏈] 有 9 個依賴未鎖定版本
+### 🔵 低｜[供應鏈] 有 17 個依賴未鎖定版本
 
 依賴沒有釘死版本，代表未來安裝時拉到的新版可能與你稽核過的內容不同。
 
-> 證據：`async_adbutils、posthog>=6.7.6、pydantic>=2.11.10、rich>=14.1.0、InquirerPy>=0.3.4、opentelemetry-exporter-otlp-proto-http>=1.45.2…`
-
-### 🔵 低｜[權限] 會讀取環境變數（符合宣稱用途）
-
-環境變數常存放 API 金鑰。確認它只讀自己需要的那幾個。「開發框架／工具鏈」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
-
-> 證據：`mobilerun/agent/droid/droid_agent.py、mobilerun/agent/fast_agent/fast_agent.py、mobilerun/agent/manager/manager_agent.py、mobilerun/agent/utils/android_device.py、mobilerun/agent/utils/llm_picker.py`
-
-### 🔵 低｜[權限] 會讀寫本機檔案（符合宣稱用途）
-
-確認它存取的路徑範圍，避免它能讀到憑證、金鑰或私人文件。「開發框架／工具鏈」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
-
-> 證據：`mobilerun/agent/trajectory/writer.py、mobilerun/agent/utils/chat_utils.py、mobilerun/agent/utils/oauth/login_timeout.py、mobilerun/agent/utils/tracing_setup.py、mobilerun/agent/utils/trajectory.py`
+> 證據：`pydantic>=2.11.10、pydantic-settings>=2.16.0、platformdirs>=4、Jinja2>=3.1.6、prompt-toolkit>=3、typing-extensions>=4…`
 
 ### 🔵 低｜[權限] 會執行外部指令 / 開子行程（符合宣稱用途）
 
-這個 MCP 能在你的電腦上執行系統指令。「開發框架／工具鏈」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
+這個 MCP 能在你的電腦上執行系統指令。「桌面／終端控制」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`tests/test_bounded_finalization.py`
+> 證據：`hatch_build.py、mobilerun/cli/base/completion.py、tests/support/apk.py、tests/unit/addons/test_plugins.py、tests/unit/architecture/test_feature_removability.py`
+
+### 🔵 低｜[權限] 會讀寫本機檔案（符合宣稱用途）
+
+確認它存取的路徑範圍，避免它能讀到憑證、金鑰或私人文件。「桌面／終端控制」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
+
+> 證據：`mobilerun/cli/auth/login.py、mobilerun/cli/base/completion.py、mobilerun/cli/devices/utils/connection/adb.py、mobilerun/cli/task.py、mobilerun/clients/cloud/transport/presigned_transfer.py`
+
+### 🔵 低｜[權限] 會讀取環境變數（符合宣稱用途）
+
+環境變數常存放 API 金鑰。確認它只讀自己需要的那幾個。「桌面／終端控制」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
+
+> 證據：`mobilerun/cli/base/completion.py、mobilerun/cli/base/render.py、mobilerun/cli/devices/utils/connection/adb.py、mobilerun/cli/devices/utils/connection/default.py、mobilerun/config/file.py`
 
 ### ⚪ 資訊｜[代理指令檔] 已掃描 1 個代理指令檔
 
 這些檔案會被 AI 客戶端自動讀進模型上下文，內容等同於一段你不會逐字讀、模型卻完全服從的提示詞。即使本次沒有命中，安裝前也值得親自看過。
 
-> 證據：`SKILL.md（Agent Skill 指令（SKILL.md））`
+> 證據：`AGENTS.md（Agent 指令（AGENTS.md 慣例））`
 
-### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 14 段 description）
+### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 2 段 description）
 
 沒有偵測到已知的注入樣式與隱藏字元。這不等於絕對安全，但常見的 tool poisoning 手法都沒有命中。
 
-### ⚪ 資訊｜[權限] 判定用途：開發框架／工具鏈
+### ⚪ 資訊｜[權限] 判定用途：桌面／終端控制
 
 以下權限均以此用途為基準判斷是否合理。這類工具預期會用到：讀取環境變數、執行外部指令、讀寫本機檔案、連線外部主機。
 
@@ -66,9 +66,9 @@
 
 安裝前先確認這些金鑰的權限範圍，盡量給最小權限、可隨時撤銷的憑證。
 
-> 證據：`API_KEY、PASSWORD、PRIVATE_KEY、SECRET、TOKEN`
+> 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 0 天內有更新
+### ⚪ 資訊｜[維護] 最近 1 天內有更新
 
 專案仍在活躍維護中。
 
@@ -82,7 +82,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 10256｜fork 1121｜語言 Python｜建立 2025-04-12｜最後推送 2026-12-11
+⭐ 10263｜fork 1122｜語言 Python｜建立 2025-04-12｜最後推送 2026-12-11
 
 ---
 

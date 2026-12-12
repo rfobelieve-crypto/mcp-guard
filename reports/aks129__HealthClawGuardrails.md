@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `aks129/HealthClawGuardrails` |
 | 專案說明 | Open-source guardrails between AI agents and FHIR clinical data — PHI redaction, |
-| 星數 / Fork | ⭐ 35 / 13 |
+| 星數 / Fork | ⭐ 36 / 13 |
 | 最後更新 | 2026-12-11 |
 | 授權 | MIT License |
 | npm 套件 | `healthclaw-guardrails-mcp`（registry 查無） |
 | 已掃描檔案 | 415 個 |
-| 檢查時間 | 2026-12-11 10:52 |
+| 檢查時間 | 2026-12-12 10:58 |
 
 ## 風險摘要
 
@@ -83,7 +83,7 @@ bidi 覆寫字元會讓「你在畫面上讀到的程式碼」與「編譯器實
 
 > 證據：`API_KEY、PASSWORD、PRIVATE_KEY、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 0 天內有更新
+### ⚪ 資訊｜[維護] 最近 1 天內有更新
 
 專案仍在活躍維護中。
 
@@ -97,7 +97,7 @@ bidi 覆寫字元會讓「你在畫面上讀到的程式碼」與「編譯器實
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 35｜fork 13｜語言 Python｜建立 2025-03-31｜最後推送 2026-12-11
+⭐ 36｜fork 13｜語言 Python｜建立 2025-03-31｜最後推送 2026-12-11
 
 ---
 

@@ -11,7 +11,7 @@
 | 授權 | Apache License 2.0 |
 | npm 套件 | `@n24q02m/notion` |
 | 已掃描檔案 | 141 個 |
-| 檢查時間 | 2026-12-11 10:53 |
+| 檢查時間 | 2026-12-12 10:59 |
 
 ## 風險摘要
 
@@ -41,7 +41,7 @@
 
 依賴用浮動版號，代表未來自動拉到的新版可能與你稽核過的內容不同。
 
-> 證據：`@modelcontextprotocol/node@^2.1.2、@modelcontextprotocol/server@^2.4.0、@n24q02m/hull@^0.15.0、@notionhq/client@^5.32.0、zod@^4.6.7、@biomejs/biome@^2.6.10…`
+> 證據：`@modelcontextprotocol/node@^2.1.2、@modelcontextprotocol/server@^2.4.0、@n24q02m/hull@^0.15.0、@notionhq/client@^5.34.0、zod@^4.6.7、@biomejs/biome@^2.6.10…`
 
 ### 🔵 低｜[權限] 會讀寫本機檔案（符合宣稱用途）
 

@@ -7,22 +7,22 @@
 | 稽核對象 | `hashicorp/terraform-mcp-server` |
 | 專案說明 | The Terraform MCP Server provides seamless integration with Terraform ecosystem, |
 | 星數 / Fork | ⭐ 1565 / 204 |
-| 最後更新 | 2026-12-10 |
+| 最後更新 | 2026-12-11 |
 | 授權 | Mozilla Public License 2.0 |
 | 已掃描檔案 | 400 個 |
-| 檢查時間 | 2026-12-11 10:51 |
+| 檢查時間 | 2026-12-12 10:57 |
 
 ## 風險摘要
 
-🟡 中 1　🔵 低 1　⚪ 資訊 7
+🟡 中 1　🔵 低 2　⚪ 資訊 7
 
 ## 詳細發現
 
-### 🟡 中｜[權限] 會連往 28 個外部主機
+### 🟡 中｜[權限] 會連往 30 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`a.com、allowed.com、any-site.com、api.internal.example、app.staging.terraform.io、app.terraform.io、app.terraform.io.evil.example、archivist.example、archivist.example.com、attacker.example.com…`
+> 證據：`App.Terraform.io、a.com、allowed.com、any-site.com、api.internal.example、app.staging.terraform.io、app.terraform.io、app.terraform.io.evil.example、archivist.example、archivist.example.com…`
 
 ### 🔵 低｜[權限] 會讀取環境變數（符合宣稱用途）
 
@@ -30,11 +30,17 @@
 
 > 證據：`.github/workflows/changelog.yml`
 
+### 🔵 低｜[權限] 會讀寫本機檔案（符合宣稱用途）
+
+確認它存取的路徑範圍，避免它能讀到憑證、金鑰或私人文件。「桌面／終端控制」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
+
+> 證據：`pkg/client/hcpt_breaker.go、pkg/client/hcpt_breaker_test.go`
+
 ### ⚪ 資訊｜[代理指令檔] 沒有代理指令檔
 
 這個專案沒有 SKILL.md／AGENTS.md／CLAUDE.md／.cursorrules 之類會被 AI 客戶端自動讀進上下文的指令檔，因此不存在這個攻擊面。
 
-### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 252 段 description）
+### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 251 段 description）
 
 沒有偵測到已知的注入樣式與隱藏字元。這不等於絕對安全，但常見的 tool poisoning 手法都沒有命中。
 
@@ -52,7 +58,7 @@
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-10`
+> 證據：`最後推送 2026-12-11`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -62,7 +68,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 1565｜fork 204｜語言 Go｜建立 2025-04-19｜最後推送 2026-12-10
+⭐ 1565｜fork 204｜語言 Go｜建立 2025-04-19｜最後推送 2026-12-11
 
 ---
 

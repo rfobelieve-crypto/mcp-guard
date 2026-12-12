@@ -5,18 +5,24 @@
 | 項目 | 內容 |
 |---|---|
 | 稽核對象 | `grahammccain/chart-library-mcp` |
-| 專案說明 | MCP server for Chart Library — visual chart pattern search engine. Find similar  |
+| 專案說明 | Chart Library MCP server: read-only US stock market memory and company research. |
 | 星數 / Fork | ⭐ 24 / 2 |
-| 最後更新 | 2026-09-10 |
+| 最後更新 | 2026-12-12 |
 | 授權 | MIT License |
-| 已掃描檔案 | 22 個 |
-| 檢查時間 | 2026-12-11 10:52 |
+| 已掃描檔案 | 23 個 |
+| 檢查時間 | 2026-12-12 10:58 |
 
 ## 風險摘要
 
-🔵 低 3　⚪ 資訊 7
+🟡 中 1　🔵 低 2　⚪ 資訊 7
 
 ## 詳細發現
+
+### 🟡 中｜[權限] 會連往 4 個外部主機
+
+確認這些連線是功能必需的，而不是把你的資料送到第三方。
+
+> 證據：`chartlibrary.io、example.test、registry.modelcontextprotocol.io、static.modelcontextprotocol.io`
 
 ### 🔵 低｜[供應鏈] 有 3 個依賴未鎖定版本
 
@@ -30,17 +36,11 @@
 
 > 證據：`examples/basic_api.py、examples/cohort_aware_trader.py、examples/crewai_agent.py、examples/langchain_agent.py、examples/openai_agents.py`
 
-### 🔵 低｜[權限] 會連往 3 個外部主機
-
-確認這些連線是功能必需的，而不是把你的資料送到第三方。
-
-> 證據：`chartlibrary.io、registry.modelcontextprotocol.io、static.modelcontextprotocol.io`
-
 ### ⚪ 資訊｜[代理指令檔] 沒有代理指令檔
 
 這個專案沒有 SKILL.md／AGENTS.md／CLAUDE.md／.cursorrules 之類會被 AI 客戶端自動讀進上下文的指令檔，因此不存在這個攻擊面。
 
-### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 27 段 description）
+### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 28 段 description）
 
 沒有偵測到已知的注入樣式與隱藏字元。這不等於絕對安全，但常見的 tool poisoning 手法都沒有命中。
 
@@ -54,11 +54,11 @@
 
 > 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 92 天內有更新
+### ⚪ 資訊｜[維護] 最近 0 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-09-10`
+> 證據：`最後推送 2026-12-12`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -68,7 +68,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 24｜fork 2｜語言 Python｜建立 2026-03-25｜最後推送 2026-09-10
+⭐ 24｜fork 2｜語言 Python｜建立 2026-03-25｜最後推送 2026-12-12
 
 ---
 
