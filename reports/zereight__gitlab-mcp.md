@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `zereight/gitlab-mcp` |
 | 專案說明 | MCP server for GitLab: 288 tools for projects, MRs, issues, pipelines, wikis and |
-| 星數 / Fork | ⭐ 2150 / 378 |
+| 星數 / Fork | ⭐ 2151 / 378 |
 | 最後更新 | 2026-12-12 |
 | 授權 | MIT License |
 | npm 套件 | `@zereight/mcp-gitlab` |
 | 已掃描檔案 | 400 個 |
-| 檢查時間 | 2026-12-12 10:57 |
+| 檢查時間 | 2026-12-13 09:03 |
 
 ## 風險摘要
 
@@ -29,7 +29,7 @@
 
 這個 MCP 能在你的電腦上執行系統指令。但它自述是「第三方 API 串接」，這類用途通常**不需要**這個能力。請確認這是必要功能，而不是多餘或被夾帶的權限。
 
-> 證據：`oauth.ts、scripts/merge-changelog-fragments.test.ts、scripts/release.test.ts、test/api-url-credentials.test.ts、test/callback-proxy-redirect-policy.test.ts`
+> 證據：`oauth.ts、scripts/merge-changelog-fragments.test.ts、scripts/release.test.ts、test/api-url-credentials.test.ts、test/branch-commit-tools.test.ts`
 
 ### 🟡 中｜[供應鏈] 安裝時會自動執行腳本：prepare
 
@@ -89,7 +89,7 @@ npm/pnpm 安裝過程就會執行這段指令——你還沒使用它，程式�
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 2150｜fork 378｜語言 TypeScript｜建立 2025-02-11｜最後推送 2026-12-12
+⭐ 2151｜fork 378｜語言 TypeScript｜建立 2025-02-11｜最後推送 2026-12-12
 
 ---
 

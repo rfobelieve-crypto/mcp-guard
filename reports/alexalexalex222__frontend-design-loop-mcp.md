@@ -7,10 +7,10 @@
 | 稽核對象 | `alexalexalex222/frontend-design-loop-mcp` |
 | 專案說明 | Design-first MCP for frontend improvement, screenshot-grounded refinement, and p |
 | 星數 / Fork | ⭐ 2 / 1 |
-| 最後更新 | 2026-10-06 |
+| 最後更新 | 2026-12-13 |
 | 授權 | MIT License |
-| 已掃描檔案 | 112 個 |
-| 檢查時間 | 2026-12-12 10:59 |
+| 已掃描檔案 | 174 個 |
+| 檢查時間 | 2026-12-13 09:05 |
 
 ## 風險摘要
 
@@ -20,7 +20,7 @@
 
 ### 🟠 高｜[權限] ⚠ 使用 eval / 動態執行程式碼（超出宣稱用途）
 
-動態執行字串會讓靜態稽核失效，需確認來源不可被外部輸入操控。但它自述是「程式碼／版控工具」，這類用途通常**不需要**這個能力。請確認這是必要功能，而不是多餘或被夾帶的權限。
+動態執行字串會讓靜態稽核失效，需確認來源不可被外部輸入操控。但它自述是「瀏覽器／網頁自動化」，這類用途通常**不需要**這個能力。請確認這是必要功能，而不是多餘或被夾帶的權限。
 
 > 證據：`tests/test_mcp_code_server_selection.py`
 
@@ -34,35 +34,35 @@
 
 eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻可能來自外部輸入。請確認被執行的字串不可被使用者或遠端資料操控。
 
-### 🟡 中｜[權限] 會連往 13 個外部主機
+### 🟡 中｜[權限] 會連往 22 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`aiplatform.googleapis.com、example-one.invalid、example-two.invalid、feross.org、generativelanguage.googleapis.com、nextjs.org、opencollective.com、openrouter.ai、paulmillr.com、static.modelcontextprotocol.io…`
+> 證據：`127.0.0.1.example.com、aiplatform.googleapis.com、api.anthropic.com、api.openai.com、chatgpt.com、code.claude.com、example-one.invalid、example-two.invalid、example.invalid、feross.org…`
 
-### 🔵 低｜[供應鏈] 有 14 個依賴未鎖定版本
+### 🔵 低｜[供應鏈] 有 7 個依賴未鎖定版本
 
 依賴沒有釘死版本，代表未來安裝時拉到的新版可能與你稽核過的內容不同。
 
-> 證據：`typer>=0.9.0、rich>=13.0.0、mcp>=1.25.0、pydantic>=2.0.0、pyyaml>=6.0、httpx>=0.25.0…`
+> 證據：`rich>=13.0.0、mcp>=1.25.0,<2、pydantic>=2.0.0、pyyaml>=6.0、httpx>=0.25.0、playwright>=1.40.0…`
 
 ### 🔵 低｜[權限] 會讀寫本機檔案（符合宣稱用途）
 
-確認它存取的路徑範圍，避免它能讀到憑證、金鑰或私人文件。「程式碼／版控工具」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
+確認它存取的路徑範圍，避免它能讀到憑證、金鑰或私人文件。「瀏覽器／網頁自動化」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`scripts/check_registry_ready.py、scripts/preflight_check.py、src/frontend_design_loop_core/config.py、src/frontend_design_loop_core/mcp_code_server.py、src/frontend_design_loop_core/utils.py`
-
-### 🔵 低｜[權限] 會執行外部指令 / 開子行程（符合宣稱用途）
-
-這個 MCP 能在你的電腦上執行系統指令。「程式碼／版控工具」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
-
-> 證據：`scripts/smoke_mcp_stdio.py、scripts/smoke_native_cli_vision.py、src/design_toolkit/tools/gates.py、src/design_toolkit/tools/preview.py、src/design_toolkit/utils.py`
+> 證據：`benchmarks/studio/blind.py、benchmarks/studio/build.py、scripts/check_registry_ready.py、scripts/verify_installed_package.py、src/design_toolkit/tools/context.py`
 
 ### 🔵 低｜[權限] 會讀取環境變數（符合宣稱用途）
 
-環境變數常存放 API 金鑰。確認它只讀自己需要的那幾個。「程式碼／版控工具」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
+環境變數常存放 API 金鑰。確認它只讀自己需要的那幾個。「瀏覽器／網頁自動化」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`scripts/smoke_mcp_stdio.py、src/design_toolkit/server.py、src/design_toolkit/tools/preview.py、src/frontend_design_loop_core/config.py、src/frontend_design_loop_core/mcp_code_server.py`
+> 證據：`benchmarks/studio/north_window.py、scripts/smoke_mcp_stdio.py、scripts/verify_installed_package.py、src/design_toolkit/server.py、src/design_toolkit/tools/preview.py`
+
+### 🔵 低｜[權限] 會執行外部指令 / 開子行程（符合宣稱用途）
+
+這個 MCP 能在你的電腦上執行系統指令。「瀏覽器／網頁自動化」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
+
+> 證據：`scripts/smoke_mcp_stdio.py、scripts/smoke_native_cli_vision.py、scripts/verify_installed_package.py、src/design_toolkit/tools/preview.py、src/frontend_design_loop_core/command_runtime.py`
 
 ### ⚪ 資訊｜[代理指令檔] 已掃描 1 個代理指令檔
 
@@ -70,11 +70,11 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`docs/skills/frontend-design-loop-mcp/SKILL.md（Agent Skill 指令（SKILL.md））`
 
-### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 15 段 description）
+### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 18 段 description）
 
 沒有偵測到已知的注入樣式與隱藏字元。這不等於絕對安全，但常見的 tool poisoning 手法都沒有命中。
 
-### ⚪ 資訊｜[權限] 判定用途：程式碼／版控工具
+### ⚪ 資訊｜[權限] 判定用途：瀏覽器／網頁自動化
 
 以下權限均以此用途為基準判斷是否合理。這類工具預期會用到：讀取環境變數、執行外部指令、讀寫本機檔案、連線外部主機。
 
@@ -84,11 +84,11 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 67 天內有更新
+### ⚪ 資訊｜[維護] 最近 0 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-10-06`
+> 證據：`最後推送 2026-12-13`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -98,7 +98,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 2｜fork 1｜語言 Python｜建立 2026-03-08｜最後推送 2026-10-06
+⭐ 2｜fork 1｜語言 Python｜建立 2026-03-08｜最後推送 2026-12-13
 
 ---
 

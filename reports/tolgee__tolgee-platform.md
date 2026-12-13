@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `tolgee/tolgee-platform` |
 | 專案說明 | Developer & translator friendly web-based localization platform |
-| 星數 / Fork | ⭐ 4172 / 381 |
-| 最後更新 | 2026-12-12 |
+| 星數 / Fork | ⭐ 4172 / 382 |
+| 最後更新 | 2026-12-13 |
 | 授權 | Other |
 | npm 套件 | `@tolgee/server`（registry 查無） |
 | 已掃描檔案 | 409 個 |
-| 檢查時間 | 2026-12-12 10:55 |
+| 檢查時間 | 2026-12-13 09:01 |
 
 ## 風險摘要
 
@@ -25,11 +25,11 @@
 
 > 證據：`e2e/cypress/common/flakyReport.ts、e2e/cypress/compounds/userSettings/E2AccountSecurity.ts、e2e/cypress/compounds/userSettings/E2AddPasskeyDialog.ts、e2e/cypress/e2e/security/passkeys.cy.ts`
 
-### 🟡 中｜[權限] 會連往 18 個外部主機
+### 🟡 中｜[權限] 會連往 19 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`accounts.google.com、cdn.jsdelivr.net、cdndev.tolg.ee、dummy-url.com、e2e-site.test、extension.test、grafana.com、hibernate.atlassian.net、host.docker.internal、mock.test…`
+> 證據：`accounts.google.com、agent.example、cdn.jsdelivr.net、cdndev.tolg.ee、dummy-url.com、e2e-site.test、extension.test、grafana.com、hibernate.atlassian.net、host.docker.internal…`
 
 ### 🔵 低｜[供應鏈] 有 5 個依賴未鎖定版本
 
@@ -43,7 +43,7 @@
 
 > 證據：`backend/app/build.gradle、backend/data/build.gradle、backend/testing/build.gradle、build.gradle、e2e/cypress/common/flakyReport.ts`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（244 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（243 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -75,7 +75,7 @@
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-12`
+> 證據：`最後推送 2026-12-13`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -85,7 +85,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 4172｜fork 381｜語言 TypeScript｜建立 2020-10-13｜最後推送 2026-12-12
+⭐ 4172｜fork 382｜語言 TypeScript｜建立 2020-10-13｜最後推送 2026-12-13
 
 ---
 

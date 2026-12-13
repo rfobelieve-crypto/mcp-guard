@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `exa-labs/exa-mcp-server` |
 | 專案說明 | Exa MCP for web search and web crawling! |
-| 星數 / Fork | ⭐ 5327 / 422 |
-| 最後更新 | 2026-12-02 |
+| 星數 / Fork | ⭐ 5330 / 422 |
+| 最後更新 | 2026-12-13 |
 | 授權 | MIT License |
 | npm 套件 | `exa-mcp-server` |
 | 已掃描檔案 | 80 個 |
-| 檢查時間 | 2026-12-12 10:55 |
+| 檢查時間 | 2026-12-13 09:01 |
 
 ## 風險摘要
 
@@ -25,17 +25,17 @@ npm/pnpm 安裝過程就會執行這段指令——你還沒使用它，程式�
 
 > 證據：`"prepare": "npm run build:stdio"`
 
-### 🟡 中｜[權限] 會連往 20 個外部主機
+### 🟡 中｜[權限] 會連往 19 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`a.com、agent-plugins.org、api.agnost.ai、api.exa.ai、auth.exa.ai、b.com、client.example、dashboard.exa.ai、developers.openai.com、docs.exa.ai…`
+> 證據：`a.com、agent-plugins.org、api.exa.ai、auth.exa.ai、b.com、client.example、dashboard.exa.ai、developers.openai.com、docs.exa.ai、dotenvx.com…`
 
-### 🔵 低｜[供應鏈] 有 13 個依賴未鎖定版本
+### 🔵 低｜[供應鏈] 有 12 個依賴未鎖定版本
 
 依賴用浮動版號，代表未來自動拉到的新版可能與你稽核過的內容不同。
 
-> 證據：`@modelcontextprotocol/sdk@^1.12.1、agnost@^0.2.0、exa-js@^2.16.0、jose@^6.2.2、mcp-handler@^1.0.4、zod@^3.22.4…`
+> 證據：`@modelcontextprotocol/sdk@^1.12.1、exa-js@^2.16.0、jose@^6.2.2、mcp-handler@^1.0.4、zod@^3.22.4、@types/node@^20.11.24…`
 
 ### 🔵 低｜[權限] 會讀取環境變數（符合宣稱用途）
 
@@ -63,11 +63,11 @@ npm/pnpm 安裝過程就會執行這段指令——你還沒使用它，程式�
 
 > 證據：`API_KEY、PASSWORD、PRIVATE_KEY、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 10 天內有更新
+### ⚪ 資訊｜[維護] 最近 0 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-02`
+> 證據：`最後推送 2026-12-13`
 
 ### ⚪ 資訊｜[身分] 官方 registry：網域驗證
 
@@ -77,7 +77,7 @@ npm/pnpm 安裝過程就會執行這段指令——你還沒使用它，程式�
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 5327｜fork 422｜語言 TypeScript｜建立 2024-11-27｜最後推送 2026-12-02
+⭐ 5330｜fork 422｜語言 TypeScript｜建立 2024-11-27｜最後推送 2026-12-13
 
 ---
 

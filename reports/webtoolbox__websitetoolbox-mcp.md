@@ -7,11 +7,11 @@
 | 稽核對象 | `webtoolbox/websitetoolbox-mcp` |
 | 專案說明 | MCP server for Website Toolbox forum — exposes Categories, Topics, Posts, Users, |
 | 星數 / Fork | ⭐ 1 / 0 |
-| 最後更新 | 2026-06-30 |
+| 最後更新 | 2026-12-12 |
 | 授權 | 無 |
 | npm 套件 | `websitetoolbox-mcp` |
 | 已掃描檔案 | 12 個 |
-| 檢查時間 | 2026-12-12 10:59 |
+| 檢查時間 | 2026-12-13 09:05 |
 
 ## 風險摘要
 
@@ -45,7 +45,7 @@
 
 這個專案沒有 SKILL.md／AGENTS.md／CLAUDE.md／.cursorrules 之類會被 AI 客戶端自動讀進上下文的指令檔，因此不存在這個攻擊面。
 
-### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 48 段 description）
+### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 55 段 description）
 
 沒有偵測到已知的注入樣式與隱藏字元。這不等於絕對安全，但常見的 tool poisoning 手法都沒有命中。
 
@@ -59,11 +59,11 @@
 
 > 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 165 天內有更新
+### ⚪ 資訊｜[維護] 最近 1 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-06-30`
+> 證據：`最後推送 2026-12-12`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -73,7 +73,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 1｜fork 0｜語言 JavaScript｜建立 2026-06-26｜最後推送 2026-06-30
+⭐ 1｜fork 0｜語言 TypeScript｜建立 2026-06-26｜最後推送 2026-12-12
 
 ---
 

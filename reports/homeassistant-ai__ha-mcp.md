@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `homeassistant-ai/ha-mcp` |
 | 專案說明 | Configure and automate Home Assistant with Claude, ChatGPT, and other AI assista |
-| 星數 / Fork | ⭐ 8404 / 498 |
-| 最後更新 | 2026-12-11 |
+| 星數 / Fork | ⭐ 8420 / 500 |
+| 最後更新 | 2026-12-13 |
 | 授權 | MIT License |
 | 已掃描檔案 | 412 個 |
-| 檢查時間 | 2026-12-12 10:55 |
+| 檢查時間 | 2026-12-13 09:01 |
 
 ## 風險摘要
 
@@ -28,7 +28,7 @@
 
 這個 MCP 能在你的電腦上執行系統指令。但它自述是「第三方 API 串接」，這類用途通常**不需要**這個能力。請確認這是必要功能，而不是多餘或被夾帶的權限。
 
-> 證據：`.github/dev-ha-env/hold.py、.github/dev-ha-env/run_emulators.py、.github/issue-intake/intake.mjs、.github/slash-agent/worker.mjs、custom_components/ha_mcp_tools/embedded_server.py`
+> 證據：`.github/dev-ha-env/hold.py、.github/dev-ha-env/run_emulators.py、.github/issue-intake/intake.mjs、.github/slash-agent/worker.mjs、custom_components/ha_mcp_tools/bundled_server.py`
 
 ### 🟠 高｜[權限] ⚠ 使用 eval / 動態執行程式碼（超出宣稱用途）
 
@@ -84,11 +84,11 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`API_KEY、PASSWORD、PRIVATE_KEY、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 1 天內有更新
+### ⚪ 資訊｜[維護] 最近 0 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-11`
+> 證據：`最後推送 2026-12-13`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -98,7 +98,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 8404｜fork 498｜語言 Python｜建立 2025-09-14｜最後推送 2026-12-11
+⭐ 8420｜fork 500｜語言 Python｜建立 2025-09-14｜最後推送 2026-12-13
 
 ---
 
