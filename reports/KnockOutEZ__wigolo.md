@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `KnockOutEZ/wigolo` |
 | 專案說明 | The go-to web for your AI coding agent — local-first search, fetch, crawl & rese |
-| 星數 / Fork | ⭐ 5611 / 484 |
-| 最後更新 | 2026-12-13 |
+| 星數 / Fork | ⭐ 5624 / 484 |
+| 最後更新 | 2026-12-14 |
 | 授權 | Other |
 | npm 套件 | `wigolo` |
-| 已掃描檔案 | 418 個 |
-| 檢查時間 | 2026-12-13 09:02 |
+| 已掃描檔案 | 420 個 |
+| 檢查時間 | 2026-12-14 09:24 |
 
 ## 風險摘要
 
@@ -19,13 +19,13 @@
 
 ## 詳細發現
 
-### 🟡 中｜[權限] 會連往 986 個外部主機
+### 🟡 中｜[權限] 會連往 1053 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`10fastfingers.com、18.react.dev、988.com、a.com、a.example、a836-citypay.nyc.gov、aaregistry.org、abcnews.com、about.instagram.com、academia-lab.com…`
+> 證據：`10fastfingers.com、18.react.dev、988.com、a.com、a836-citypay.nyc.gov、aaregistry.org、abcnews.com、about.instagram.com、academia-lab.com、academiccommons.columbia.edu…`
 
-### 🔵 低｜[供應鏈] 有 38 個依賴未鎖定版本
+### 🔵 低｜[供應鏈] 有 36 個依賴未鎖定版本
 
 依賴用浮動版號，代表未來自動拉到的新版可能與你稽核過的內容不同。
 
@@ -49,7 +49,7 @@
 
 > 證據：`benchmarks/referee/measure-size.ts、benchmarks/referee/runner.ts、benchmarks/referee/runtime.ts、benchmarks/referee/surface.ts、mcpb/server/index.cjs`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（56 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（58 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -59,7 +59,7 @@
 
 > 證據：`SKILL.md（Agent Skill 指令（SKILL.md））、llms.txt（給模型讀的站點說明（llms.txt））、site/AGENTS.md（Agent 指令（AGENTS.md 慣例））、skills/wigolo-agent/SKILL.md（Agent Skill 指令（SKILL.md））、skills/wigolo-cache/SKILL.md（Agent Skill 指令（SKILL.md））、skills/wigolo-crawl/SKILL.md（Agent Skill 指令（SKILL.md））…`
 
-### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 71 段 description）
+### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 66 段 description）
 
 沒有偵測到已知的注入樣式與隱藏字元。這不等於絕對安全，但常見的 tool poisoning 手法都沒有命中。
 
@@ -77,7 +77,7 @@
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-13`
+> 證據：`最後推送 2026-12-14`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -87,7 +87,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 5611｜fork 484｜語言 TypeScript｜建立 2026-04-12｜最後推送 2026-12-13
+⭐ 5624｜fork 484｜語言 TypeScript｜建立 2026-04-12｜最後推送 2026-12-14
 
 ---
 

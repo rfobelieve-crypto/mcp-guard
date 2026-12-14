@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `tolgee/tolgee-platform` |
 | 專案說明 | Developer & translator friendly web-based localization platform |
-| 星數 / Fork | ⭐ 4172 / 382 |
-| 最後更新 | 2026-12-13 |
+| 星數 / Fork | ⭐ 4172 / 383 |
+| 最後更新 | 2026-12-14 |
 | 授權 | Other |
 | npm 套件 | `@tolgee/server`（registry 查無） |
 | 已掃描檔案 | 409 個 |
-| 檢查時間 | 2026-12-13 09:01 |
+| 檢查時間 | 2026-12-14 09:24 |
 
 ## 風險摘要
 
@@ -23,7 +23,7 @@
 
 確認它存取的路徑範圍，避免它能讀到憑證、金鑰或私人文件。但它自述是「第三方 API 串接」，這類用途通常**不需要**這個能力。請確認這是必要功能，而不是多餘或被夾帶的權限。
 
-> 證據：`e2e/cypress/common/flakyReport.ts、e2e/cypress/compounds/userSettings/E2AccountSecurity.ts、e2e/cypress/compounds/userSettings/E2AddPasskeyDialog.ts、e2e/cypress/e2e/security/passkeys.cy.ts`
+> 證據：`e2e/cypress/common/flakyReport.ts、e2e/cypress/compounds/userSettings/E2AccountSecurity.ts、e2e/cypress/compounds/userSettings/E2AddPasskeyDialog.ts、e2e/cypress/e2e/security/oauth2Consent.cy.ts、e2e/cypress/e2e/security/passkeys.cy.ts`
 
 ### 🟡 中｜[權限] 會連往 19 個外部主機
 
@@ -43,7 +43,7 @@
 
 > 證據：`backend/app/build.gradle、backend/data/build.gradle、backend/testing/build.gradle、build.gradle、e2e/cypress/common/flakyReport.ts`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（243 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（246 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -75,7 +75,7 @@
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-13`
+> 證據：`最後推送 2026-12-14`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -85,7 +85,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 4172｜fork 382｜語言 TypeScript｜建立 2020-10-13｜最後推送 2026-12-13
+⭐ 4172｜fork 383｜語言 TypeScript｜建立 2020-10-13｜最後推送 2026-12-14
 
 ---
 
