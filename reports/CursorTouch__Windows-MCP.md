@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `CursorTouch/Windows-MCP` |
 | 專案說明 | MCP Server for Computer Use in Windows |
-| 星數 / Fork | ⭐ 12889 / 1385 |
+| 星數 / Fork | ⭐ 12946 / 1387 |
 | 最後更新 | 2026-12-14 |
 | 授權 | MIT License |
 | 已掃描檔案 | 271 個 |
-| 檢查時間 | 2026-12-14 09:21 |
+| 檢查時間 | 2026-12-15 15:16 |
 
 ## 風險摘要
 
@@ -48,7 +48,7 @@
 
 > 證據：`src/windows_mcp/__main__.py、src/windows_mcp/config.py、src/windows_mcp/desktop/control_overlay_art.py、src/windows_mcp/desktop/flash_overlay.py、src/windows_mcp/desktop/screenshot.py`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（56 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（57 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -72,7 +72,7 @@
 
 > 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 0 天內有更新
+### ⚪ 資訊｜[維護] 最近 1 天內有更新
 
 專案仍在活躍維護中。
 
@@ -86,7 +86,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 12889｜fork 1385｜語言 Python｜建立 2025-05-13｜最後推送 2026-12-14
+⭐ 12946｜fork 1387｜語言 Python｜建立 2025-05-13｜最後推送 2026-12-14
 
 ---
 

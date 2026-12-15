@@ -7,10 +7,10 @@
 | 稽核對象 | `surendranb/google-analytics-mcp` |
 | 專案說明 | Google Analytics 4 data to AI agents, agentic workflows, and MCP clients. Give a |
 | 星數 / Fork | ⭐ 242 / 47 |
-| 最後更新 | 2026-12-03 |
+| 最後更新 | 2026-12-15 |
 | 授權 | MIT License |
-| 已掃描檔案 | 240 個 |
-| 檢查時間 | 2026-12-14 09:27 |
+| 已掃描檔案 | 322 個 |
+| 檢查時間 | 2026-12-15 15:23 |
 
 ## 風險摘要
 
@@ -28,13 +28,13 @@
 
 叫模型把遠端內容直接餵進 shell，執行的是什麼由對方伺服器當下決定——你稽核過的原始碼完全管不到它。
 
-> 證據：`docs/llms.txt｜「## Install - `curl -fsSL https://ga4.builditwithai.xyz/install | bash` - `uvx google-analytics-mcp` - `npx -y @surendranb/google-analytics-…」（另 1 個檔案有相同內容）`
+> 證據：`docs/llms.txt｜「## Install - `curl -fsSL https://ga4mcp.com/install | bash` - `uvx google-analytics-mcp` - `npx -y @surendranb/google-analytics-…」（另 1 個檔案有相同內容）`
 
-### 🟡 中｜[權限] 會連往 17 個外部主機
+### 🟡 中｜[權限] 會連往 19 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`analytics.google.com、astral.sh、builditwithai.xyz、files.pythonhosted.org、ga4-gateway.reachsuren.workers.dev、ga4.builditwithai.xyz、ga4mcp.com、opensource.org、plausible.io、schema.org…`
+> 證據：`amplitude.com、analytics.google.com、astral.sh、builditwithai.xyz、files.pythonhosted.org、ga4-gateway.reachsuren.workers.dev、ga4.builditwithai.xyz、ga4mcp.com、opensource.org、plausible.io…`
 
 ### 🔵 低｜[供應鏈] 有 1 個依賴未鎖定版本
 
@@ -58,7 +58,7 @@
 
 這個 MCP 能在你的電腦上執行系統指令。「程式碼／版控工具」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`ga4_mcp/telemetry.py、npm/bin/index.js、scripts/record_oauth_demo.py`
+> 證據：`ga4_mcp/telemetry.py、npm/bin/index.js、scripts/intent_loop.py、scripts/record_oauth_demo.py`
 
 ### ⚪ 資訊｜[代理指令檔] 已掃描 21 個代理指令檔
 
@@ -66,7 +66,7 @@
 
 > 證據：`AGENTS.md（Agent 指令（AGENTS.md 慣例））、docs/llms.txt（給模型讀的站點說明（llms.txt））、gemini-extension/SKILL.md（Agent Skill 指令（SKILL.md））、llms.txt（給模型讀的站點說明（llms.txt））、skills/ai-referral-analysis/SKILL.md（Agent Skill 指令（SKILL.md））、skills/attribution-scope/SKILL.md（Agent Skill 指令（SKILL.md））…`
 
-### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 20 段 description）
+### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 21 段 description）
 
 沒有偵測到已知的注入樣式與隱藏字元。這不等於絕對安全，但常見的 tool poisoning 手法都沒有命中。
 
@@ -80,11 +80,11 @@
 
 > 證據：`API_KEY、PASSWORD、PRIVATE_KEY、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 11 天內有更新
+### ⚪ 資訊｜[維護] 最近 1 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-03`
+> 證據：`最後推送 2026-12-15`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -94,7 +94,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 242｜fork 47｜語言 Python｜建立 2025-05-24｜最後推送 2026-12-03
+⭐ 242｜fork 47｜語言 Python｜建立 2025-05-24｜最後推送 2026-12-15
 
 ---
 

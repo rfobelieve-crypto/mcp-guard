@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `vmoranv/jshookmcp` |
 | 專案說明 | A search-first, profile-aware reverse-engineering workspace for AI agents — 735  |
-| 星數 / Fork | ⭐ 2156 / 468 |
+| 星數 / Fork | ⭐ 2161 / 470 |
 | 最後更新 | 2026-12-14 |
 | 授權 | GNU Affero General Public License v3.0 |
 | npm 套件 | `@jshookmcp/jshook` |
 | 已掃描檔案 | 400 個 |
-| 檢查時間 | 2026-12-14 09:25 |
+| 檢查時間 | 2026-12-15 15:21 |
 
 ## 風險摘要
 
@@ -65,7 +65,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`docs/public/llms.txt（給模型讀的站點說明（llms.txt））、skills/best-practices/SKILL.md（Agent Skill 指令（SKILL.md））、skills/binary-to-js/SKILL.md（Agent Skill 指令（SKILL.md））、skills/capture-then-sign/SKILL.md（Agent Skill 指令（SKILL.md））、skills/configuration/SKILL.md（Agent Skill 指令（SKILL.md））、skills/deobfuscate-pipeline/SKILL.md（Agent Skill 指令（SKILL.md））…`
 
-### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 64 段 description）
+### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 67 段 description）
 
 沒有偵測到已知的注入樣式與隱藏字元。這不等於絕對安全，但常見的 tool poisoning 手法都沒有命中。
 
@@ -79,7 +79,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 0 天內有更新
+### ⚪ 資訊｜[維護] 最近 1 天內有更新
 
 專案仍在活躍維護中。
 
@@ -93,7 +93,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 2156｜fork 468｜語言 TypeScript｜建立 2026-02-21｜最後推送 2026-12-14
+⭐ 2161｜fork 470｜語言 TypeScript｜建立 2026-02-21｜最後推送 2026-12-14
 
 ---
 

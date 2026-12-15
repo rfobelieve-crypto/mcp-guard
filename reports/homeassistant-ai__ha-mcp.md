@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `homeassistant-ai/ha-mcp` |
 | 專案說明 | Configure and automate Home Assistant with Claude, ChatGPT, and other AI assista |
-| 星數 / Fork | ⭐ 8435 / 502 |
-| 最後更新 | 2026-12-14 |
+| 星數 / Fork | ⭐ 8446 / 504 |
+| 最後更新 | 2026-12-15 |
 | 授權 | MIT License |
 | 已掃描檔案 | 412 個 |
-| 檢查時間 | 2026-12-14 09:24 |
+| 檢查時間 | 2026-12-15 15:19 |
 
 ## 風險摘要
 
@@ -28,13 +28,13 @@
 
 這個 MCP 能在你的電腦上執行系統指令。但它自述是「第三方 API 串接」，這類用途通常**不需要**這個能力。請確認這是必要功能，而不是多餘或被夾帶的權限。
 
-> 證據：`.github/dev-ha-env/hold.py、.github/dev-ha-env/run_emulators.py、.github/issue-intake/intake.mjs、.github/slash-agent/worker.mjs、custom_components/ha_mcp_tools/bundled_server.py`
+> 證據：`.github/dev-ha-env/hold.py、.github/dev-ha-env/run_emulators.py、.github/issue-intake/intake.mjs、.github/slash-agent/worker.mjs`
 
 ### 🟠 高｜[權限] ⚠ 使用 eval / 動態執行程式碼（超出宣稱用途）
 
 動態執行字串會讓靜態稽核失效，需確認來源不可被外部輸入操控。但它自述是「第三方 API 串接」，這類用途通常**不需要**這個能力。請確認這是必要功能，而不是多餘或被夾帶的權限。
 
-> 證據：`custom_components/ha_mcp_tools/frontend_build.py`
+> 證據：`custom_components/ha_mcp_tools/card_runtime.py、custom_components/ha_mcp_tools/frontend_build.py`
 
 ### 🟡 中｜[供應鏈] 使用非標準的建置後端
 
@@ -88,7 +88,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-14`
+> 證據：`最後推送 2026-12-15`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -98,7 +98,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 8435｜fork 502｜語言 Python｜建立 2025-09-14｜最後推送 2026-12-14
+⭐ 8446｜fork 504｜語言 Python｜建立 2025-09-14｜最後推送 2026-12-15
 
 ---
 

@@ -5,12 +5,12 @@
 | 項目 | 內容 |
 |---|---|
 | 稽核對象 | `MervinPraison/PraisonAI` |
-| 專案說明 | Private AI agents for highly regulated teams, and for anyone who wants AI on the |
-| 星數 / Fork | ⭐ 10446 / 1951 |
-| 最後更新 | 2026-12-14 |
+| 專案說明 | Open-source Python framework for AI agent teams. Run them in Telegram, Discord,  |
+| 星數 / Fork | ⭐ 10490 / 1890 |
+| 最後更新 | 2026-12-15 |
 | 授權 | MIT License |
 | 已掃描檔案 | 445 個 |
-| 檢查時間 | 2026-12-14 09:23 |
+| 檢查時間 | 2026-12-15 15:18 |
 
 ## 風險摘要
 
@@ -58,15 +58,15 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`.github/scripts/claude-owner-selftest.py、.github/scripts/outsider-review.js、.github/scripts/release-gate.js、examples/catalog/run_all_catalog_examples.py、examples/doctor/ci_integration.py`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（202 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（198 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
-### ⚪ 資訊｜[代理指令檔] 已掃描 10 個代理指令檔
+### ⚪ 資訊｜[代理指令檔] 已掃描 11 個代理指令檔
 
 這些檔案會被 AI 客戶端自動讀進模型上下文，內容等同於一段你不會逐字讀、模型卻完全服從的提示詞。即使本次沒有命中，安裝前也值得親自看過。
 
-> 證據：`AGENTS.md（Agent 指令（AGENTS.md 慣例））、examples/skills/pdf-processing/SKILL.md（Agent Skill 指令（SKILL.md））、src/praisonai-agents/.cursorrules（Cursor 規則）、src/praisonai-agents/AGENTS.md（Agent 指令（AGENTS.md 慣例））、src/praisonai-agents/tests/.windsurfrules（Windsurf 規則）、src/praisonai-rust/AGENTS.md（Agent 指令（AGENTS.md 慣例））…`
+> 證據：`AGENTS.md（Agent 指令（AGENTS.md 慣例））、examples/cookbooks/release_brief/skills/release-brief/SKILL.md（Agent Skill 指令（SKILL.md））、examples/skills/pdf-processing/SKILL.md（Agent Skill 指令（SKILL.md））、src/praisonai-agents/.cursorrules（Cursor 規則）、src/praisonai-agents/AGENTS.md（Agent 指令（AGENTS.md 慣例））、src/praisonai-agents/tests/.windsurfrules（Windsurf 規則）…`
 
 ### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 34 段 description）
 
@@ -86,7 +86,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-14`
+> 證據：`最後推送 2026-12-15`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -96,7 +96,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 10446｜fork 1951｜語言 Python｜建立 2024-03-19｜最後推送 2026-12-14
+⭐ 10490｜fork 1890｜語言 Python｜建立 2024-03-19｜最後推送 2026-12-15
 
 ---
 
