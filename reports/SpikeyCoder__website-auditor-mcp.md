@@ -7,11 +7,11 @@
 | 稽核對象 | `SpikeyCoder/website-auditor-mcp` |
 | 專案說明 | （無） |
 | 星數 / Fork | ⭐ 1 / 0 |
-| 最後更新 | 2026-12-11 |
+| 最後更新 | 2026-12-16 |
 | 授權 | MIT License |
 | npm 套件 | `website-auditor-mcp` |
-| 已掃描檔案 | 176 個 |
-| 檢查時間 | 2026-12-15 15:24 |
+| 已掃描檔案 | 186 個 |
+| 檢查時間 | 2026-12-16 09:32 |
 
 ## 風險摘要
 
@@ -19,11 +19,11 @@
 
 ## 詳細發現
 
-### 🟡 中｜[權限] 會連往 47 個外部主機
+### 🟡 中｜[權限] 會連往 49 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`Acme.com、WWW.Example.com、a.test、acme.com、acme.example、api.example、api.example.com、api.example.test、api.test、api.website-auditor.io…`
+> 證據：`Acme.com、WWW.Example.com、a.test、acme.com、acme.example、agents-mcp.website-auditor.io、antigravity.google、api.example、api.example.com、api.example.test…`
 
 ### 🔵 低｜[供應鏈] 有 6 個依賴未鎖定版本
 
@@ -49,11 +49,11 @@
 
 > 證據：`tests/checkHosted.test.ts、tests/codexPluginPack.test.ts、tests/codexPluginVersion.test.ts、tests/docs/theHostedDeployRunsInTheMcpFolder.test.ts、tests/docs/theSwitchOverDocsSayOneThing.test.ts`
 
-### ⚪ 資訊｜[代理指令檔] 已掃描 11 個代理指令檔
+### ⚪ 資訊｜[代理指令檔] 已掃描 16 個代理指令檔
 
 這些檔案會被 AI 客戶端自動讀進模型上下文，內容等同於一段你不會逐字讀、模型卻完全服從的提示詞。即使本次沒有命中，安裝前也值得親自看過。
 
-> 證據：`CLAUDE.md（Claude Code 專案指令（CLAUDE.md））、codex-plugin/skills/audit-my-site/SKILL.md（Agent Skill 指令（SKILL.md））、codex-plugin/skills/build-growth-plan/SKILL.md（Agent Skill 指令（SKILL.md））、codex-plugin/skills/check-ai-visibility/SKILL.md（Agent Skill 指令（SKILL.md））、codex-plugin/skills/compare-to-competitor/SKILL.md（Agent Skill 指令（SKILL.md））、codex-plugin/skills/see-sample-report/SKILL.md（Agent Skill 指令（SKILL.md））…`
+> 證據：`CLAUDE.md（Claude Code 專案指令（CLAUDE.md））、antigravity-plugin/skills/audit-my-site/SKILL.md（Agent Skill 指令（SKILL.md））、antigravity-plugin/skills/build-growth-plan/SKILL.md（Agent Skill 指令（SKILL.md））、antigravity-plugin/skills/check-ai-visibility/SKILL.md（Agent Skill 指令（SKILL.md））、antigravity-plugin/skills/compare-to-competitor/SKILL.md（Agent Skill 指令（SKILL.md））、antigravity-plugin/skills/see-sample-report/SKILL.md（Agent Skill 指令（SKILL.md））…`
 
 ### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 33 段 description）
 
@@ -69,11 +69,11 @@
 
 > 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 4 天內有更新
+### ⚪ 資訊｜[維護] 最近 0 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-11`
+> 證據：`最後推送 2026-12-16`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -83,7 +83,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 1｜fork 0｜語言 TypeScript｜建立 2026-07-01｜最後推送 2026-12-11
+⭐ 1｜fork 0｜語言 TypeScript｜建立 2026-07-01｜最後推送 2026-12-16
 
 ---
 

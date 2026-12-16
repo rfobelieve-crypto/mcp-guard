@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `MervinPraison/PraisonAI` |
 | 專案說明 | Open-source Python framework for AI agent teams. Run them in Telegram, Discord,  |
-| 星數 / Fork | ⭐ 10490 / 1890 |
-| 最後更新 | 2026-12-15 |
+| 星數 / Fork | ⭐ 10512 / 1893 |
+| 最後更新 | 2026-12-16 |
 | 授權 | MIT License |
 | 已掃描檔案 | 445 個 |
-| 檢查時間 | 2026-12-15 15:18 |
+| 檢查時間 | 2026-12-16 09:27 |
 
 ## 風險摘要
 
@@ -20,7 +20,7 @@
 
 ### 🟠 高｜[權限] ⚠ 使用 eval / 動態執行程式碼（超出宣稱用途）
 
-動態執行字串會讓靜態稽核失效，需確認來源不可被外部輸入操控。但它自述是「開發框架／工具鏈」，這類用途通常**不需要**這個能力。請確認這是必要功能，而不是多餘或被夾帶的權限。
+動態執行字串會讓靜態稽核失效，需確認來源不可被外部輸入操控。但它自述是「瀏覽器／網頁自動化」，這類用途通常**不需要**這個能力。請確認這是必要功能，而不是多餘或被夾帶的權限。
 
 > 證據：`.github/scripts/claude-owner-selftest.py、examples/js/tools/basic-tools.ts、examples/js/tools/custom-tool.ts、examples/python/agents/math-agent.py`
 
@@ -42,23 +42,23 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### 🔵 低｜[權限] 會讀取環境變數（符合宣稱用途）
 
-環境變數常存放 API 金鑰。確認它只讀自己需要的那幾個。「開發框架／工具鏈」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
+環境變數常存放 API 金鑰。確認它只讀自己需要的那幾個。「瀏覽器／網頁自動化」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
 > 證據：`.github/actions/claude-code-action/action.yml、.github/scripts/bot-pr-review-chain-selftest.js、.github/scripts/bot-pr-review-chain.js、.github/scripts/claude-owner-selftest.py、.github/scripts/outsider-review.js`
 
 ### 🔵 低｜[權限] 會讀寫本機檔案（符合宣稱用途）
 
-確認它存取的路徑範圍，避免它能讀到憑證、金鑰或私人文件。「開發框架／工具鏈」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
+確認它存取的路徑範圍，避免它能讀到憑證、金鑰或私人文件。「瀏覽器／網頁自動化」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
 > 證據：`.github/praisonai-issue-triage.yaml、.github/scripts/claude-owner-selftest.py、.github/scripts/release-gate.js、.github/workflows/benchmark-suite.yml、.github/workflows/benchmark.yml`
 
 ### 🔵 低｜[權限] 會執行外部指令 / 開子行程（符合宣稱用途）
 
-這個 MCP 能在你的電腦上執行系統指令。「開發框架／工具鏈」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
+這個 MCP 能在你的電腦上執行系統指令。「瀏覽器／網頁自動化」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
 > 證據：`.github/scripts/claude-owner-selftest.py、.github/scripts/outsider-review.js、.github/scripts/release-gate.js、examples/catalog/run_all_catalog_examples.py、examples/doctor/ci_integration.py`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（198 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（217 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -72,7 +72,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 沒有偵測到已知的注入樣式與隱藏字元。這不等於絕對安全，但常見的 tool poisoning 手法都沒有命中。
 
-### ⚪ 資訊｜[權限] 判定用途：開發框架／工具鏈
+### ⚪ 資訊｜[權限] 判定用途：瀏覽器／網頁自動化
 
 以下權限均以此用途為基準判斷是否合理。這類工具預期會用到：讀取環境變數、執行外部指令、讀寫本機檔案、連線外部主機。
 
@@ -86,7 +86,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-15`
+> 證據：`最後推送 2026-12-16`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -96,7 +96,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 10490｜fork 1890｜語言 Python｜建立 2024-03-19｜最後推送 2026-12-15
+⭐ 10512｜fork 1893｜語言 Python｜建立 2024-03-19｜最後推送 2026-12-16
 
 ---
 

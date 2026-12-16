@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `basicmachines-co/basic-memory` |
 | 專案說明 | AI conversations that actually remember. Never re-explain your project to your A |
-| 星數 / Fork | ⭐ 4950 / 409 |
+| 星數 / Fork | ⭐ 4965 / 410 |
 | 最後更新 | 2026-12-15 |
 | 授權 | GNU Affero General Public License v3.0 |
 | 已掃描檔案 | 442 個 |
-| 檢查時間 | 2026-12-15 15:20 |
+| 檢查時間 | 2026-12-16 09:29 |
 
 ## 風險摘要
 
@@ -92,7 +92,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 4950｜fork 409｜語言 Python｜建立 2024-12-02｜最後推送 2026-12-15
+⭐ 4965｜fork 410｜語言 Python｜建立 2024-12-02｜最後推送 2026-12-15
 
 ---
 

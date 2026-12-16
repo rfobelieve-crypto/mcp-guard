@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `mobile-next/mobile-mcp` |
 | 專案說明 | Mobile MCP: let AI agents drive your iOS and Android apps. MCP server for simula |
-| 星數 / Fork | ⭐ 11361 / 1005 |
-| 最後更新 | 2026-12-14 |
+| 星數 / Fork | ⭐ 11374 / 1006 |
+| 最後更新 | 2026-12-15 |
 | 授權 | Apache License 2.0 |
 | npm 套件 | `@mobilenext/mobile-mcp` |
 | 已掃描檔案 | 85 個 |
-| 檢查時間 | 2026-12-15 15:19 |
+| 檢查時間 | 2026-12-16 09:28 |
 
 ## 風險摘要
 
@@ -55,7 +55,7 @@ npm/pnpm 安裝過程就會執行這段指令——你還沒使用它，程式�
 
 > 證據：`scripts/pack-mcpb.sh、scripts/verify-streamable-http.mjs、src/android.ts、src/index.ts、src/ios.ts`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（73 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（76 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -83,7 +83,7 @@ npm/pnpm 安裝過程就會執行這段指令——你還沒使用它，程式�
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-14`
+> 證據：`最後推送 2026-12-15`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -93,7 +93,7 @@ npm/pnpm 安裝過程就會執行這段指令——你還沒使用它，程式�
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 11361｜fork 1005｜語言 TypeScript｜建立 2025-03-28｜最後推送 2026-12-14
+⭐ 11374｜fork 1006｜語言 TypeScript｜建立 2025-03-28｜最後推送 2026-12-15
 
 ---
 

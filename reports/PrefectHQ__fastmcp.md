@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `PrefectHQ/fastmcp` |
 | 專案說明 | 🚀 The fast, Pythonic way to build MCP servers and clients. |
-| 星數 / Fork | ⭐ 28996 / 2743 |
-| 最後更新 | 2026-12-15 |
+| 星數 / Fork | ⭐ 29014 / 2747 |
+| 最後更新 | 2026-12-16 |
 | 授權 | Apache License 2.0 |
 | npm 套件 | `fastmcp-workspace`（registry 查無） |
 | 已掃描檔案 | 416 個 |
-| 檢查時間 | 2026-12-15 15:17 |
+| 檢查時間 | 2026-12-16 09:27 |
 
 ## 風險摘要
 
@@ -29,7 +29,7 @@
 
 eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻可能來自外部輸入。請確認被執行的字串不可被使用者或遠端資料操控。
 
-### 🟡 中｜[權限] 會連往 58 個外部主機
+### 🟡 中｜[權限] 會連往 59 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
@@ -53,7 +53,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`.agents/skills/release/scripts/smoke.py、.github/agentic/contributor_graph/main.py、.github/agentic/flows/agentic_backlog_pass.py、.github/agentic/flows/agentic_pr_verification.py、.github/agentic/flows/agentic_stack_runtime.py`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（156 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（141 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -89,11 +89,11 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-15`
+> 證據：`最後推送 2026-12-16`
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 28996｜fork 2743｜語言 Python｜建立 2024-11-30｜最後推送 2026-12-15
+⭐ 29014｜fork 2747｜語言 Python｜建立 2024-11-30｜最後推送 2026-12-16
 
 ---
 

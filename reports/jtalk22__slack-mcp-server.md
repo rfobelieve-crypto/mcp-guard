@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `jtalk22/slack-mcp-server` |
 | 專案說明 | Put your agent inside your Slack. Zero bots, zero admin queues, no Business+ upg |
-| 星數 / Fork | ⭐ 33 / 24 |
+| 星數 / Fork | ⭐ 33 / 25 |
 | 最後更新 | 2026-12-12 |
 | 授權 | MIT License |
 | npm 套件 | `@jtalk22/slack-mcp` |
 | 已掃描檔案 | 224 個 |
-| 檢查時間 | 2026-12-15 15:24 |
+| 檢查時間 | 2026-12-16 09:32 |
 
 ## 風險摘要
 
@@ -83,7 +83,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 33｜fork 24｜語言 JavaScript｜建立 2026-01-03｜最後推送 2026-12-12
+⭐ 33｜fork 25｜語言 JavaScript｜建立 2026-01-03｜最後推送 2026-12-12
 
 ---
 

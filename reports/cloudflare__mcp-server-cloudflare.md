@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `cloudflare/mcp-server-cloudflare` |
 | 專案說明 | Product specific Cloudflare MCP servers |
-| 星數 / Fork | ⭐ 4539 / 599 |
+| 星數 / Fork | ⭐ 4542 / 598 |
 | 最後更新 | 2026-10-22 |
 | 授權 | Apache License 2.0 |
 | npm 套件 | `@cloudflare/mcp-server-cloudflare` |
 | 已掃描檔案 | 373 個 |
-| 檢查時間 | 2026-12-15 15:19 |
+| 檢查時間 | 2026-12-16 09:28 |
 
 ## 風險摘要
 
@@ -65,7 +65,7 @@
 
 > 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 54 天內有更新
+### ⚪ 資訊｜[維護] 最近 55 天內有更新
 
 專案仍在活躍維護中。
 
@@ -79,7 +79,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 4539｜fork 599｜語言 TypeScript｜建立 2024-11-27｜最後推送 2026-10-22
+⭐ 4542｜fork 598｜語言 TypeScript｜建立 2024-11-27｜最後推送 2026-10-22
 
 ---
 

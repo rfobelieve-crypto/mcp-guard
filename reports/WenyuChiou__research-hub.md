@@ -7,10 +7,10 @@
 | 稽核對象 | `WenyuChiou/research-hub` |
 | 專案說明 | Local-first AI research workstation connecting Claude, Codex, Gemini & Antigravi |
 | 星數 / Fork | ⭐ 75 / 18 |
-| 最後更新 | 2026-12-14 |
+| 最後更新 | 2026-12-16 |
 | 授權 | MIT License |
-| 已掃描檔案 | 415 個 |
-| 檢查時間 | 2026-12-15 15:24 |
+| 已掃描檔案 | 416 個 |
+| 檢查時間 | 2026-12-16 09:33 |
 
 ## 風險摘要
 
@@ -28,11 +28,11 @@
 
 eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻可能來自外部輸入。請確認被執行的字串不可被使用者或遠端資料操控。
 
-### 🟡 中｜[權限] 會連往 40 個外部主機
+### 🟡 中｜[權限] 會連往 37 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`a9.com、api.adsabs.harvard.edu、api.biorxiv.org、api.crossref.org、api.figshare.com、api.ies.ed.gov、api.openalex.org、api.semanticscholar.org、api.unpaywall.org、api.zotero.org…`
+> 證據：`a9.com、api.biorxiv.org、api.crossref.org、api.figshare.com、api.ies.ed.gov、api.openalex.org、api.semanticscholar.org、api.unpaywall.org、api.zotero.org、arxiv.org…`
 
 ### 🔵 低｜[供應鏈] 有 9 個依賴未鎖定版本
 
@@ -58,13 +58,13 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`scripts/check_ci_checkout.py、scripts/check_profile_bundle_compatibility.py、scripts/check_summary_consumer_recovery.py、scripts/check_summary_fault_boundaries.py、scripts/classify_ci_changes.py`
 
-### ⚪ 資訊｜[代理指令檔] 已掃描 29 個代理指令檔
+### ⚪ 資訊｜[代理指令檔] 已掃描 31 個代理指令檔
 
 這些檔案會被 AI 客戶端自動讀進模型上下文，內容等同於一段你不會逐字讀、模型卻完全服從的提示詞。即使本次沒有命中，安裝前也值得親自看過。
 
 > 證據：`AGENTS.md（Agent 指令（AGENTS.md 慣例））、CLAUDE.md（Claude Code 專案指令（CLAUDE.md））、SKILL.md（Agent Skill 指令（SKILL.md））、skills/gap-to-topic/SKILL.md（Agent Skill 指令（SKILL.md））、skills/literature-triage-matrix/SKILL.md（Agent Skill 指令（SKILL.md））、skills/notebooklm-brief-verifier/SKILL.md（Agent Skill 指令（SKILL.md））…`
 
-### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 69 段 description）
+### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 70 段 description）
 
 沒有偵測到已知的注入樣式與隱藏字元。這不等於絕對安全，但常見的 tool poisoning 手法都沒有命中。
 
@@ -78,11 +78,11 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 1 天內有更新
+### ⚪ 資訊｜[維護] 最近 0 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-14`
+> 證據：`最後推送 2026-12-16`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -92,7 +92,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 75｜fork 18｜語言 Python｜建立 2026-04-06｜最後推送 2026-12-14
+⭐ 75｜fork 18｜語言 Python｜建立 2026-04-06｜最後推送 2026-12-16
 
 ---
 

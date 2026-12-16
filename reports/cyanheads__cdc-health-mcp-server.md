@@ -11,7 +11,7 @@
 | 授權 | Apache License 2.0 |
 | npm 套件 | `@cyanheads/cdc-health-mcp-server` |
 | 已掃描檔案 | 220 個 |
-| 檢查時間 | 2026-12-15 15:23 |
+| 檢查時間 | 2026-12-16 09:31 |
 
 ## 風險摘要
 
