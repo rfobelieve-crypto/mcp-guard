@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `clueso-ai/clueso-mcp` |
 | 專案說明 | Make videos and docs with ChatGPT, Claude, and Gemini — Clueso's MCP. Remote Str |
-| 星數 / Fork | ⭐ 13 / 2 |
+| 星數 / Fork | ⭐ 14 / 2 |
 | 最後更新 | 2026-08-21 |
 | 授權 | MIT License |
 | 已掃描檔案 | 7 個 |
-| 檢查時間 | 2026-12-16 09:32 |
+| 檢查時間 | 2026-12-17 01:48 |
 
 ## 風險摘要
 
@@ -56,7 +56,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 13｜fork 2｜語言 Python｜建立 2026-06-27｜最後推送 2026-08-21
+⭐ 14｜fork 2｜語言 Python｜建立 2026-06-27｜最後推送 2026-08-21
 
 ---
 

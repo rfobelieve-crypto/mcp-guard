@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `ChromeDevTools/chrome-devtools-mcp` |
 | 專案說明 | Chrome DevTools for coding agents |
-| 星數 / Fork | ⭐ 63769 / 5033 |
+| 星數 / Fork | ⭐ 63811 / 4709 |
 | 最後更新 | 2026-12-15 |
 | 授權 | BSD 3-Clause "New" or "Revised" License |
 | npm 套件 | `chrome-devtools-mcp` |
 | 已掃描檔案 | 380 個 |
-| 檢查時間 | 2026-12-16 09:27 |
+| 檢查時間 | 2026-12-17 01:43 |
 
 ## 風險摘要
 
@@ -95,7 +95,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 63769｜fork 5033｜語言 TypeScript｜建立 2025-09-11｜最後推送 2026-12-15
+⭐ 63811｜fork 4709｜語言 TypeScript｜建立 2025-09-11｜最後推送 2026-12-15
 
 ---
 

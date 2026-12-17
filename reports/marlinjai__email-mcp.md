@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `marlinjai/email-mcp` |
 | 專案說明 | Unified MCP server for email access across Gmail, Outlook, iCloud, and IMAP |
-| 星數 / Fork | ⭐ 28 / 20 |
-| 最後更新 | 2026-12-15 |
+| 星數 / Fork | ⭐ 29 / 20 |
+| 最後更新 | 2026-12-16 |
 | 授權 | MIT License |
 | npm 套件 | `@marlinjai/email-mcp` |
-| 已掃描檔案 | 89 個 |
-| 檢查時間 | 2026-12-16 09:32 |
+| 已掃描檔案 | 108 個 |
+| 檢查時間 | 2026-12-17 01:48 |
 
 ## 風險摘要
 
@@ -31,11 +31,11 @@
 
 > 證據：`src/auth/credential-store.ts、src/setup/wizard.ts`
 
-### 🟡 中｜[權限] 會連往 23 個外部主機
+### 🟡 中｜[權限] 會連往 24 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`account.live.com、accounts.google.com、api.npmjs.org、appleid.apple.com、buymeacoffee.com、developers.buymeacoffee.com、email.lumitra.co、feross.org、gmail.googleapis.com、graph.microsoft.com…`
+> 證據：`account.live.com、accounts.google.com、api.npmjs.org、appleid.apple.com、buymeacoffee.com、developers.buymeacoffee.com、docs.lumitra.co、email.lumitra.co、feross.org、gmail.googleapis.com…`
 
 ### 🔵 低｜[供應鏈] 有 16 個依賴未鎖定版本
 
@@ -47,7 +47,7 @@
 
 環境變數常存放 API 金鑰。確認它只讀自己需要的那幾個。「第三方 API 串接」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`scripts/funding.mjs、src/auth/credential-store.ts、src/oauth-config.ts、src/providers/gmail/auth.ts、src/setup/wizard.ts`
+> 證據：`scripts/docs/tool-reference.ts、scripts/funding.mjs、src/auth/credential-store.ts、src/oauth-config.ts、src/providers/gmail/auth.ts`
 
 ### ⚪ 資訊｜[代理指令檔] 已掃描 1 個代理指令檔
 
@@ -55,7 +55,7 @@
 
 > 證據：`.claude/commands/clean-email.md（AI 客戶端設定目錄下的指令檔）`
 
-### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 36 段 description）
+### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 44 段 description）
 
 沒有偵測到已知的注入樣式與隱藏字元。這不等於絕對安全，但常見的 tool poisoning 手法都沒有命中。
 
@@ -73,7 +73,7 @@
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-15`
+> 證據：`最後推送 2026-12-16`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -83,7 +83,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 28｜fork 20｜語言 TypeScript｜建立 2026-02-16｜最後推送 2026-12-15
+⭐ 29｜fork 20｜語言 TypeScript｜建立 2026-02-16｜最後推送 2026-12-16
 
 ---
 

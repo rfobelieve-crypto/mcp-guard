@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `MervinPraison/PraisonAI` |
 | 專案說明 | Open-source Python framework for AI agent teams. Run them in Telegram, Discord,  |
-| 星數 / Fork | ⭐ 10512 / 1893 |
+| 星數 / Fork | ⭐ 10522 / 1728 |
 | 最後更新 | 2026-12-16 |
 | 授權 | MIT License |
-| 已掃描檔案 | 445 個 |
-| 檢查時間 | 2026-12-16 09:27 |
+| 已掃描檔案 | 446 個 |
+| 檢查時間 | 2026-12-17 01:44 |
 
 ## 風險摘要
 
@@ -34,11 +34,11 @@
 
 eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻可能來自外部輸入。請確認被執行的字串不可被使用者或遠端資料操控。
 
-### 🟡 中｜[權限] 會連往 32 個外部主機
+### 🟡 中｜[權限] 會連往 33 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`accounts.google.com、api.anthropic.com、api.cloudflare.com、api.example.com、api.groq.com、api.openai.com、astral.sh、auth.example.com、blog.google、cockroachlabs.cloud…`
+> 證據：`accounts.google.com、aka.ms、api.anthropic.com、api.cloudflare.com、api.example.com、api.groq.com、api.openai.com、astral.sh、auth.example.com、blog.google…`
 
 ### 🔵 低｜[權限] 會讀取環境變數（符合宣稱用途）
 
@@ -58,7 +58,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`.github/scripts/claude-owner-selftest.py、.github/scripts/outsider-review.js、.github/scripts/release-gate.js、examples/catalog/run_all_catalog_examples.py、examples/doctor/ci_integration.py`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（217 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（209 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -68,7 +68,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`AGENTS.md（Agent 指令（AGENTS.md 慣例））、examples/cookbooks/release_brief/skills/release-brief/SKILL.md（Agent Skill 指令（SKILL.md））、examples/skills/pdf-processing/SKILL.md（Agent Skill 指令（SKILL.md））、src/praisonai-agents/.cursorrules（Cursor 規則）、src/praisonai-agents/AGENTS.md（Agent 指令（AGENTS.md 慣例））、src/praisonai-agents/tests/.windsurfrules（Windsurf 規則）…`
 
-### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 34 段 description）
+### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 35 段 description）
 
 沒有偵測到已知的注入樣式與隱藏字元。這不等於絕對安全，但常見的 tool poisoning 手法都沒有命中。
 
@@ -96,7 +96,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 10512｜fork 1893｜語言 Python｜建立 2024-03-19｜最後推送 2026-12-16
+⭐ 10522｜fork 1728｜語言 Python｜建立 2024-03-19｜最後推送 2026-12-16
 
 ---
 

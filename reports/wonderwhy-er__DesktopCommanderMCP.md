@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `wonderwhy-er/DesktopCommanderMCP` |
 | 專案說明 | This is MCP server for Claude that gives it terminal control, file system search |
-| 星數 / Fork | ⭐ 10619 / 1296 |
+| 星數 / Fork | ⭐ 10629 / 1292 |
 | 最後更新 | 2026-12-16 |
 | 授權 | MIT License |
 | npm 套件 | `@wonderwhy-er/desktop-commander` |
 | 已掃描檔案 | 400 個 |
-| 檢查時間 | 2026-12-16 09:26 |
+| 檢查時間 | 2026-12-17 01:42 |
 
 ## 風險摘要
 
@@ -41,7 +41,7 @@ npm/pnpm 安裝過程就會執行這段指令——你還沒使用它，程式�
 
 eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻可能來自外部輸入。請確認被執行的字串不可被使用者或遠端資料操控。
 
-### 🟡 中｜[權限] 會連往 45 個外部主機
+### 🟡 中｜[權限] 會連往 46 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
@@ -52,6 +52,12 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 依賴用浮動版號，代表未來自動拉到的新版可能與你稽核過的內容不同。
 
 > 證據：`@modelcontextprotocol/sdk@^1.32.2、@supabase/supabase-js@^2.89.0、@tiptap/core@^3.35.0、@tiptap/extension-image@^3.35.0、@tiptap/extension-table@^3.35.0、@tiptap/extension-table-cell@^3.35.0…`
+
+### 🔵 低｜[權限] 會讀取環境變數（符合宣稱用途）
+
+環境變數常存放 API 金鑰。確認它只讀自己需要的那幾個。「桌面／終端控制」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
+
+> 證據：`.github/workflows/notify-release.yml、scripts/count-tokens.js、scripts/ripgrep-wrapper.js、setup-claude-server.js、src/bootstrap.ts`
 
 ### 🔵 低｜[權限] 會讀寫本機檔案（符合宣稱用途）
 
@@ -65,13 +71,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`scripts/build-mcpb.cjs、scripts/count-tokens.js、scripts/download-all-ripgrep.cjs、scripts/publish-release.cjs、scripts/validate-tools-sync.js`
 
-### 🔵 低｜[權限] 會讀取環境變數（符合宣稱用途）
-
-環境變數常存放 API 金鑰。確認它只讀自己需要的那幾個。「桌面／終端控制」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
-
-> 證據：`scripts/count-tokens.js、scripts/ripgrep-wrapper.js、setup-claude-server.js、src/bootstrap.ts、src/remote-device/desktop-commander-integration.ts`
-
-### 🔵 低｜[維護] 未處理 issue 偏多（401 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（403 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -109,7 +109,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 10619｜fork 1296｜語言 JavaScript｜建立 2024-12-04｜最後推送 2026-12-16
+⭐ 10629｜fork 1292｜語言 JavaScript｜建立 2024-12-04｜最後推送 2026-12-16
 
 ---
 

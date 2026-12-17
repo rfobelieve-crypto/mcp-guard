@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `tavily-ai/tavily-mcp` |
 | 專案說明 | Production ready MCP server with real-time search, extract, map & crawl. |
-| 星數 / Fork | ⭐ 2529 / 314 |
+| 星數 / Fork | ⭐ 2530 / 314 |
 | 最後更新 | 2026-12-12 |
 | 授權 | MIT License |
 | npm 套件 | `tavily-mcp` |
 | 已掃描檔案 | 10 個 |
-| 檢查時間 | 2026-12-16 09:30 |
+| 檢查時間 | 2026-12-17 01:46 |
 
 ## 風險摘要
 
@@ -79,7 +79,7 @@ npm/pnpm 安裝過程就會執行這段指令——你還沒使用它，程式�
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 2529｜fork 314｜語言 TypeScript｜建立 2025-01-27｜最後推送 2026-12-12
+⭐ 2530｜fork 314｜語言 TypeScript｜建立 2025-01-27｜最後推送 2026-12-12
 
 ---
 

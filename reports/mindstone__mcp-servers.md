@@ -7,10 +7,10 @@
 | 稽核對象 | `mindstone/mcp-servers` |
 | 專案說明 | Production-ready MCP connectors for popular SaaS tools. Works with Claude Deskto |
 | 星數 / Fork | ⭐ 15 / 4 |
-| 最後更新 | 2026-12-16 |
+| 最後更新 | 2026-12-17 |
 | 授權 | Other |
 | 已掃描檔案 | 440 個 |
-| 檢查時間 | 2026-12-16 09:31 |
+| 檢查時間 | 2026-12-17 01:48 |
 
 ## 風險摘要
 
@@ -52,7 +52,7 @@
 
 這個 MCP 能在你的電腦上執行系統指令。「瀏覽器／網頁自動化」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`connectors/apple-shortcuts/__tests__/timeout.test.ts、connectors/apple-shortcuts/src/index.ts、connectors/browser-automation/src/browser-client.ts、connectors/browser-automation/test/browser-client.test.ts、connectors/browser-automation/test/error-handling.test.ts`
+> 證據：`connectors/apple-shortcuts/__tests__/timeout.test.ts、connectors/apple-shortcuts/src/index.ts、connectors/browser-automation/src/browser-client.ts、connectors/browser-automation/test/browser-client.test.ts、connectors/browser-automation/test/cli-routes.test.ts`
 
 ### ⚪ 資訊｜[代理指令檔] 已掃描 3 個代理指令檔
 
@@ -74,7 +74,7 @@
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-16`
+> 證據：`最後推送 2026-12-17`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -84,7 +84,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 15｜fork 4｜語言 TypeScript｜建立 2026-04-08｜最後推送 2026-12-16
+⭐ 15｜fork 4｜語言 TypeScript｜建立 2026-04-08｜最後推送 2026-12-17
 
 ---
 

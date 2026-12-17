@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `D4Vinci/Scrapling` |
 | 專案說明 | 🕷️ The BEST Web Scraping framework that handles everything from a single request |
-| 星數 / Fork | ⭐ 109609 / 11559 |
+| 星數 / Fork | ⭐ 109672 / 11562 |
 | 最後更新 | 2026-12-13 |
 | 授權 | BSD 3-Clause "New" or "Revised" License |
 | 已掃描檔案 | 404 個 |
-| 檢查時間 | 2026-12-16 09:27 |
+| 檢查時間 | 2026-12-17 01:43 |
 
 ## 風險摘要
 
@@ -70,7 +70,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 109609｜fork 11559｜語言 Python｜建立 2024-10-13｜最後推送 2026-12-13
+⭐ 109672｜fork 11562｜語言 Python｜建立 2024-10-13｜最後推送 2026-12-13
 
 ---
 

@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `HeyPuter/puter` |
 | 專案說明 | 🌐 The Internet Computer! Free, Open-Source, and Self-Hostable. |
-| 星數 / Fork | ⭐ 44387 / 4171 |
+| 星數 / Fork | ⭐ 44390 / 4171 |
 | 最後更新 | 2026-12-16 |
 | 授權 | GNU Affero General Public License v3.0 |
 | npm 套件 | `puter.com` |
 | 已掃描檔案 | 409 個 |
-| 檢查時間 | 2026-12-16 09:27 |
+| 檢查時間 | 2026-12-17 01:43 |
 
 ## 風險摘要
 
@@ -45,7 +45,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`Puter.example、SUB.app.puter.localhost、a.notes.example.test、a.sheets.example.test、a.test、an-app.puter.site、anything.test、api.anthropic.com、api.deepseek.com、api.elevenlabs.io…`
+> 證據：`Puter.example、SUB.app.puter.localhost、a.notes.example.test、a.sheets.example.test、a.test、ace-app.test、an-app.puter.site、anything.test、api.anthropic.com、api.deepseek.com…`
 
 ### 🔵 低｜[供應鏈] 有 35 個依賴未鎖定版本
 
@@ -105,7 +105,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 44387｜fork 4171｜語言 TypeScript｜建立 2024-03-03｜最後推送 2026-12-16
+⭐ 44390｜fork 4171｜語言 TypeScript｜建立 2024-03-03｜最後推送 2026-12-16
 
 ---
 

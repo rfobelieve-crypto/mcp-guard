@@ -11,7 +11,7 @@
 | 授權 | GNU Affero General Public License v3.0 |
 | npm 套件 | `@arcadia-finance/mcp-server` |
 | 已掃描檔案 | 137 個 |
-| 檢查時間 | 2026-12-16 09:31 |
+| 檢查時間 | 2026-12-17 01:47 |
 
 ## 風險摘要
 

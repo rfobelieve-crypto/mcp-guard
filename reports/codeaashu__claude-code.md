@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `codeaashu/claude-code` |
 | 專案說明 | Claude Code is an agentic coding tool that lives in your terminal, understands y |
-| 星數 / Fork | ⭐ 3476 / 3638 |
+| 星數 / Fork | ⭐ 3478 / 3638 |
 | 最後更新 | 2026-10-14 |
 | 授權 | Other |
 | npm 套件 | `@anthropic-ai/claude-code` |
 | 已掃描檔案 | 401 個 |
-| 檢查時間 | 2026-12-16 09:29 |
+| 檢查時間 | 2026-12-17 01:45 |
 
 ## 風險摘要
 
@@ -89,7 +89,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 3476｜fork 3638｜語言 TypeScript｜建立 2026-03-31｜最後推送 2026-10-14
+⭐ 3478｜fork 3638｜語言 TypeScript｜建立 2026-03-31｜最後推送 2026-10-14
 
 ---
 

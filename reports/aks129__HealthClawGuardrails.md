@@ -11,7 +11,7 @@
 | 授權 | MIT License |
 | npm 套件 | `healthclaw-guardrails-mcp`（registry 查無） |
 | 已掃描檔案 | 415 個 |
-| 檢查時間 | 2026-12-16 09:31 |
+| 檢查時間 | 2026-12-17 01:47 |
 
 ## 風險摘要
 

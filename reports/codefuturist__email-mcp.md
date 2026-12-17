@@ -11,7 +11,7 @@
 | 授權 | GNU Lesser General Public License v3.0 |
 | npm 套件 | `@codefuturist/email-mcp` |
 | 已掃描檔案 | 250 個 |
-| 檢查時間 | 2026-12-16 09:32 |
+| 檢查時間 | 2026-12-17 01:48 |
 
 ## 風險摘要
 

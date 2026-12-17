@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `KnockOutEZ/wigolo` |
 | 專案說明 | The go-to web for your AI coding agent — local-first search, fetch, crawl & rese |
-| 星數 / Fork | ⭐ 5666 / 488 |
+| 星數 / Fork | ⭐ 5693 / 489 |
 | 最後更新 | 2026-12-16 |
 | 授權 | Other |
 | npm 套件 | `wigolo` |
 | 已掃描檔案 | 420 個 |
-| 檢查時間 | 2026-12-16 09:28 |
+| 檢查時間 | 2026-12-17 01:45 |
 
 ## 風險摘要
 
@@ -87,7 +87,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 5666｜fork 488｜語言 TypeScript｜建立 2026-04-12｜最後推送 2026-12-16
+⭐ 5693｜fork 489｜語言 TypeScript｜建立 2026-04-12｜最後推送 2026-12-16
 
 ---
 

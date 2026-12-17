@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `agentskills/agentskills` |
 | 專案說明 | Specification and documentation for Agent Skills |
-| 星數 / Fork | ⭐ 28185 / 2114 |
+| 星數 / Fork | ⭐ 28204 / 2115 |
 | 最後更新 | 2026-11-04 |
 | 授權 | Apache License 2.0 |
 | npm 套件 | `agentskills`（registry 查無） |
 | 已掃描檔案 | 27 個 |
-| 檢查時間 | 2026-12-16 09:27 |
+| 檢查時間 | 2026-12-17 01:43 |
 
 ## 風險摘要
 
@@ -25,7 +25,7 @@
 
 > 證據：`agentman.ai、ampcode.com、autohand.ai、block.github.io、bub.build、chatgpt.com、claude.ai、code.claude.com、code.visualstudio.com、commandcode.ai…`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（143 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（144 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -61,7 +61,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 28185｜fork 2114｜語言 Python｜建立 2025-12-16｜最後推送 2026-11-04
+⭐ 28204｜fork 2115｜語言 Python｜建立 2025-12-16｜最後推送 2026-11-04
 
 ---
 

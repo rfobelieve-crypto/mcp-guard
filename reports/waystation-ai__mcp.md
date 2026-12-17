@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `waystation-ai/mcp` |
 | 專案說明 | The only MCP Server you need. Connect any MCP host with the tools you use daily  |
-| 星數 / Fork | ⭐ 67 / 20 |
+| 星數 / Fork | ⭐ 68 / 20 |
 | 最後更新 | 2025-09-10 |
 | 授權 | 無 |
 | npm 套件 | `@waystation/mcp` |
 | 已掃描檔案 | 7 個 |
-| 檢查時間 | 2026-12-16 09:32 |
+| 檢查時間 | 2026-12-17 01:48 |
 
 ## 風險摘要
 
@@ -91,7 +91,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 67｜fork 20｜語言 JavaScript｜建立 2025-02-27｜最後推送 2025-09-10
+⭐ 68｜fork 20｜語言 JavaScript｜建立 2025-02-27｜最後推送 2025-09-10
 
 ---
 

@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `repowise-dev/repowise` |
 | 專案說明 | Open source index for coding agents. Up to 99% fewer files opened, plus the call |
-| 星數 / Fork | ⭐ 8616 / 1181 |
-| 最後更新 | 2026-12-14 |
+| 星數 / Fork | ⭐ 8627 / 1194 |
+| 最後更新 | 2026-12-17 |
 | 授權 | GNU Affero General Public License v3.0 |
 | npm 套件 | `repowise-root`（registry 查無） |
-| 已掃描檔案 | 470 個 |
-| 檢查時間 | 2026-12-16 09:28 |
+| 已掃描檔案 | 471 個 |
+| 檢查時間 | 2026-12-17 01:44 |
 
 ## 風險摘要
 
@@ -19,11 +19,11 @@
 
 ## 詳細發現
 
-### 🟡 中｜[權限] 會連往 19 個外部主機
+### 🟡 中｜[權限] 會連往 20 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`api.repowise.dev、code.visualstudio.com、cursor.com、de.sentry.io、developers.openai.com、docs.claude.com、docs.github.com、docs.windsurf.com、glama.ai、hermes-agent.nousresearch.com…`
+> 證據：`api.repowise.dev、bitbucket.org、code.visualstudio.com、cursor.com、de.sentry.io、developers.openai.com、docs.claude.com、docs.github.com、docs.windsurf.com、glama.ai…`
 
 ### 🔵 低｜[供應鏈] 有 32 個依賴未鎖定版本
 
@@ -49,7 +49,7 @@
 
 > 證據：`packages/cli/src/repowise/cli/_helpers/markers.py、packages/cli/src/repowise/cli/agent_targets/types.py、packages/cli/src/repowise/cli/ci.py、packages/cli/src/repowise/cli/commands/augment_cmd/bash_staleness.py、packages/cli/src/repowise/cli/commands/augment_cmd/decision_capture.py`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（468 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（537 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -63,7 +63,7 @@
 
 原始碼宣告了套件名但 registry 查不到，代表尚未發佈或用其他方式散布。
 
-### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 5 段 description）
+### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 6 段 description）
 
 沒有偵測到已知的注入樣式與隱藏字元。這不等於絕對安全，但常見的 tool poisoning 手法都沒有命中。
 
@@ -77,11 +77,11 @@
 
 > 證據：`API_KEY、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 1 天內有更新
+### ⚪ 資訊｜[維護] 最近 0 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-14`
+> 證據：`最後推送 2026-12-17`
 
 ### ⚪ 資訊｜[身分] 官方 registry：網域驗證
 
@@ -91,7 +91,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 8616｜fork 1181｜語言 Python｜建立 2026-03-23｜最後推送 2026-12-14
+⭐ 8627｜fork 1194｜語言 Python｜建立 2026-03-23｜最後推送 2026-12-17
 
 ---
 
