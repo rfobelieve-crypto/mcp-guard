@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `JerBouma/FinanceToolkit` |
 | 專案說明 | Transparent and Efficient Financial Analysis |
-| 星數 / Fork | ⭐ 5634 / 666 |
-| 最後更新 | 2026-12-14 |
+| 星數 / Fork | ⭐ 5637 / 666 |
+| 最後更新 | 2026-12-17 |
 | 授權 | MIT License |
-| 已掃描檔案 | 402 個 |
-| 檢查時間 | 2026-12-17 01:44 |
+| 已掃描檔案 | 404 個 |
+| 檢查時間 | 2026-12-18 00:15 |
 
 ## 風險摘要
 
@@ -24,7 +24,7 @@
 
 > 證據：`.github/scripts/release.py、financetoolkit/mcp_server/mcp_controller.py`
 
-### 🟡 中｜[權限] 會連往 142 個外部主機
+### 🟡 中｜[權限] 會連往 139 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
@@ -48,11 +48,11 @@
 
 > 證據：`.github/scripts/release.py、financetoolkit/cache/cache_controller.py、financetoolkit/discovery/discovery_controller.py、financetoolkit/economics/economics_controller.py、financetoolkit/fixedincome/fixedincome_controller.py`
 
-### ⚪ 資訊｜[代理指令檔] 已掃描 2 個代理指令檔
+### ⚪ 資訊｜[代理指令檔] 已掃描 3 個代理指令檔
 
 這些檔案會被 AI 客戶端自動讀進模型上下文，內容等同於一段你不會逐字讀、模型卻完全服從的提示詞。即使本次沒有命中，安裝前也值得親自看過。
 
-> 證據：`assets/skills/GEMINI.md（Gemini CLI 指令）、plugins/financetoolkit/skills/financial-analysis/SKILL.md（Agent Skill 指令（SKILL.md））`
+> 證據：`assets/skills/GEMINI.md（Gemini CLI 指令）、plugins/chatgpt/skills/get-started/SKILL.md（Agent Skill 指令（SKILL.md））、plugins/claude/skills/financial-analysis/SKILL.md（Agent Skill 指令（SKILL.md））`
 
 ### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 67 段 description）
 
@@ -68,11 +68,11 @@
 
 > 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 2 天內有更新
+### ⚪ 資訊｜[維護] 最近 0 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-14`
+> 證據：`最後推送 2026-12-17`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -82,7 +82,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 5634｜fork 666｜語言 Python｜建立 2019-04-08｜最後推送 2026-12-14
+⭐ 5637｜fork 666｜語言 Python｜建立 2019-04-08｜最後推送 2026-12-17
 
 ---
 

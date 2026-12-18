@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `supabase/mcp` |
 | 專案說明 | Connect Supabase to your AI assistants |
-| 星數 / Fork | ⭐ 3061 / 472 |
-| 最後更新 | 2026-12-16 |
+| 星數 / Fork | ⭐ 3062 / 474 |
+| 最後更新 | 2026-12-17 |
 | 授權 | Apache License 2.0 |
-| 已掃描檔案 | 267 個 |
-| 檢查時間 | 2026-12-17 01:46 |
+| 已掃描檔案 | 305 個 |
+| 檢查時間 | 2026-12-18 00:16 |
 
 ## 風險摘要
 
@@ -42,7 +42,7 @@
 
 > 證據：`scripts/dev-http.mjs、scripts/test-packed-platform-consumer.mjs`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（136 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（135 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -52,7 +52,7 @@
 
 > 證據：`AGENTS.md（Agent 指令（AGENTS.md 慣例））、packages/mcp-ui/.agents/skills/mcp-ui-css/SKILL.md（Agent Skill 指令（SKILL.md））`
 
-### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 77 段 description）
+### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 78 段 description）
 
 沒有偵測到已知的注入樣式與隱藏字元。這不等於絕對安全，但常見的 tool poisoning 手法都沒有命中。
 
@@ -70,7 +70,7 @@
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-16`
+> 證據：`最後推送 2026-12-17`
 
 ### ⚪ 資訊｜[身分] 官方 registry：網域驗證
 
@@ -80,7 +80,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 3061｜fork 472｜語言 TypeScript｜建立 2024-12-20｜最後推送 2026-12-16
+⭐ 3062｜fork 474｜語言 TypeScript｜建立 2024-12-20｜最後推送 2026-12-17
 
 ---
 

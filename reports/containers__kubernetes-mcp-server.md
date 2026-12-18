@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `containers/kubernetes-mcp-server` |
 | 專案說明 | Model Context Protocol (MCP) server for Kubernetes and OpenShift |
-| 星數 / Fork | ⭐ 2329 / 500 |
+| 星數 / Fork | ⭐ 2339 / 501 |
 | 最後更新 | 2026-12-17 |
 | 授權 | Apache License 2.0 |
 | 已掃描檔案 | 404 個 |
-| 檢查時間 | 2026-12-17 01:46 |
+| 檢查時間 | 2026-12-18 00:17 |
 
 ## 風險摘要
 
@@ -36,7 +36,7 @@
 
 > 證據：`.github/workflows/mcpchecker-report.yaml`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（138 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（131 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -74,7 +74,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 2329｜fork 500｜語言 Go｜建立 2025-02-11｜最後推送 2026-12-17
+⭐ 2339｜fork 501｜語言 Go｜建立 2025-02-11｜最後推送 2026-12-17
 
 ---
 

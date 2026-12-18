@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `alisaitteke/docker-mcp` |
 | 專案說明 | 🚀 MCP server that enables AI assistants (Cursor, Claude Desktop) to manage Docke |
-| 星數 / Fork | ⭐ 2 / 0 |
+| 星數 / Fork | ⭐ 3 / 0 |
 | 最後更新 | 2026-01-27 |
 | 授權 | 無 |
 | npm 套件 | `@alisaitteke/docker-mcp` |
 | 已掃描檔案 | 27 個 |
-| 檢查時間 | 2026-12-17 01:49 |
+| 檢查時間 | 2026-12-18 00:20 |
 
 ## 風險摘要
 
@@ -85,7 +85,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 2｜fork 0｜語言 TypeScript｜建立 2026-01-25｜最後推送 2026-01-27
+⭐ 3｜fork 0｜語言 TypeScript｜建立 2026-01-25｜最後推送 2026-01-27
 
 ---
 

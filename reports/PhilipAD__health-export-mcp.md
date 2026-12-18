@@ -7,11 +7,11 @@
 | 稽核對象 | `PhilipAD/health-export-mcp` |
 | 專案說明 | Open-source Apple Health MCP server for the MetricBridge iOS app: 194 metrics, 2 |
 | 星數 / Fork | ⭐ 13 / 0 |
-| 最後更新 | 2026-12-16 |
+| 最後更新 | 2026-12-17 |
 | 授權 | MIT License |
 | npm 套件 | `health-export-mcp` |
-| 已掃描檔案 | 106 個 |
-| 檢查時間 | 2026-12-17 01:47 |
+| 已掃描檔案 | 109 個 |
+| 檢查時間 | 2026-12-18 00:18 |
 
 ## 風險摘要
 
@@ -31,11 +31,11 @@
 
 > 證據：`apply-mcp-config.test.mjs、cli.test.mjs、demo.test.mjs、entrypoint.test.mjs、envelope.test.mjs`
 
-### 🟡 中｜[權限] 會連往 17 個外部主機
+### 🟡 中｜[權限] 會連往 23 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`allowed.example、apps.apple.com、connect.garmin.com、evil.example、evil.example.com、glama.ai、healthexport.dev、insiders.vscode.dev、opencode.ai、personal.connectapi.garmin.cn…`
+> 證據：`allowed.example、apps.apple.com、c.example、client.example、colon.example、connect.garmin.com、evil.example、evil.example.com、glama.ai、healthexport.dev…`
 
 ### 🔵 低｜[權限] 會讀取環境變數（符合宣稱用途）
 
@@ -49,7 +49,7 @@
 
 > 證據：`AGENTS.md（Agent 指令（AGENTS.md 慣例））、llms.txt（給模型讀的站點說明（llms.txt））`
 
-### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 91 段 description）
+### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 92 段 description）
 
 沒有偵測到已知的注入樣式與隱藏字元。這不等於絕對安全，但常見的 tool poisoning 手法都沒有命中。
 
@@ -67,7 +67,7 @@
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-16`
+> 證據：`最後推送 2026-12-17`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -77,7 +77,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 13｜fork 0｜語言 JavaScript｜建立 2026-06-27｜最後推送 2026-12-16
+⭐ 13｜fork 0｜語言 JavaScript｜建立 2026-06-27｜最後推送 2026-12-17
 
 ---
 

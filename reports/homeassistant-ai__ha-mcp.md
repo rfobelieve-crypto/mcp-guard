@@ -1,22 +1,28 @@
 # MCP 安檢報告：homeassistant-ai/ha-mcp
 
-> **結論：🟡 需人工複核**　發現 3 項高風險項目，請逐項讀懂後再決定。
+> **結論：🔴 不要安裝**　發現 1 項嚴重問題，安裝風險無法接受。
 
 | 項目 | 內容 |
 |---|---|
 | 稽核對象 | `homeassistant-ai/ha-mcp` |
 | 專案說明 | Configure and automate Home Assistant with Claude, ChatGPT, and other AI assista |
-| 星數 / Fork | ⭐ 8465 / 502 |
-| 最後更新 | 2026-12-16 |
+| 星數 / Fork | ⭐ 8477 / 503 |
+| 最後更新 | 2026-12-17 |
 | 授權 | MIT License |
 | 已掃描檔案 | 412 個 |
-| 檢查時間 | 2026-12-17 01:45 |
+| 檢查時間 | 2026-12-18 00:15 |
 
 ## 風險摘要
 
-🟠 高 3　🟡 中 3　🔵 低 2　⚪ 資訊 7
+🔴 嚴重 1　🟠 高 3　🟡 中 3　🔵 低 2　⚪ 資訊 6
 
 ## 詳細發現
+
+### 🔴 嚴重｜[工具描述投毒] 原始碼含雙向覆寫字元
+
+bidi 覆寫字元會讓「你在畫面上讀到的程式碼」與「編譯器實際讀到的」順序不同，是 Trojan Source（CVE-2021-42574）的手法。除了處理雙向文字的函式庫，正常原始碼沒有理由出現它們。
+
+> 證據：`custom_components/ha_mcp_tools/translations/he.json｜位置 4891｜U+2066`
 
 ### 🟠 高｜[權限] ⚠ 會讀寫本機檔案（超出宣稱用途）
 
@@ -70,10 +76,6 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`.claude/skills/bat-adhoc/SKILL.md（Agent Skill 指令（SKILL.md））、.claude/skills/bat-story-eval/SKILL.md（Agent Skill 指令（SKILL.md））、.claude/skills/bat-story-eval/references/evaluation-protocol.md（AI 客戶端設定目錄下的指令檔）、.claude/skills/bat-story-eval/references/regression-protocol.md（AI 客戶端設定目錄下的指令檔）、.claude/skills/contrib-pr-review/SKILL.md（Agent Skill 指令（SKILL.md））、.claude/skills/contributors-update/SKILL.md（Agent Skill 指令（SKILL.md））…`
 
-### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 3 段 description）
-
-沒有偵測到已知的注入樣式與隱藏字元。這不等於絕對安全，但常見的 tool poisoning 手法都沒有命中。
-
 ### ⚪ 資訊｜[權限] 判定用途：第三方 API 串接
 
 以下權限均以此用途為基準判斷是否合理。這類工具預期會用到：讀取環境變數、連線外部主機。
@@ -88,7 +90,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-16`
+> 證據：`最後推送 2026-12-17`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -98,7 +100,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 8465｜fork 502｜語言 Python｜建立 2025-09-14｜最後推送 2026-12-16
+⭐ 8477｜fork 503｜語言 Python｜建立 2025-09-14｜最後推送 2026-12-17
 
 ---
 

@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `airweave-ai/airweave` |
 | 專案說明 | Open-source context retrieval layer for AI agents |
-| 星數 / Fork | ⭐ 6540 / 817 |
+| 星數 / Fork | ⭐ 6539 / 817 |
 | 最後更新 | 2026-06-05 |
 | 授權 | MIT License |
 | 已掃描檔案 | 410 個 |
-| 檢查時間 | 2026-12-17 01:44 |
+| 檢查時間 | 2026-12-18 00:14 |
 
 ## 風險摘要
 
@@ -24,7 +24,7 @@
 
 > 證據：`a.com、accounts.google.com、airtable.com、airweave.ai、api.airweave.ai、api.example.com、api.mistral.ai、api.pipedream.com、app.airweave.ai、app.example.com…`
 
-### 🟡 中｜[維護] 約 6 個月沒有更新
+### 🟡 中｜[維護] 約 7 個月沒有更新
 
 更新頻率偏低，導入前先確認它仍相容你的 MCP 客戶端。
 
@@ -78,7 +78,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 6540｜fork 817｜語言 Python｜建立 2024-12-24｜最後推送 2026-06-05
+⭐ 6539｜fork 817｜語言 Python｜建立 2024-12-24｜最後推送 2026-06-05
 
 ---
 

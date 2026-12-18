@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `Grey-Iris/easy-notion-mcp` |
 | 專案說明 | Markdown-first Notion MCP server. ~6-7x fewer response tokens vs official Notion |
-| 星數 / Fork | ⭐ 57 / 12 |
+| 星數 / Fork | ⭐ 58 / 12 |
 | 最後更新 | 2026-12-02 |
 | 授權 | MIT License |
 | npm 套件 | `easy-notion-mcp` |
 | 已掃描檔案 | 404 個 |
-| 檢查時間 | 2026-12-17 01:48 |
+| 檢查時間 | 2026-12-18 00:19 |
 
 ## 風險摘要
 
@@ -69,7 +69,7 @@ npm/pnpm 安裝過程就會執行這段指令——你還沒使用它，程式�
 
 > 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 14 天內有更新
+### ⚪ 資訊｜[維護] 最近 15 天內有更新
 
 專案仍在活躍維護中。
 
@@ -83,7 +83,7 @@ npm/pnpm 安裝過程就會執行這段指令——你還沒使用它，程式�
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 57｜fork 12｜語言 TypeScript｜建立 2026-03-19｜最後推送 2026-12-02
+⭐ 58｜fork 12｜語言 TypeScript｜建立 2026-03-19｜最後推送 2026-12-02
 
 ---
 

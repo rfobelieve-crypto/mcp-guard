@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `WenyuChiou/research-hub` |
 | 專案說明 | Local-first AI research workstation connecting Claude, Codex, Gemini & Antigravi |
-| 星數 / Fork | ⭐ 75 / 18 |
+| 星數 / Fork | ⭐ 76 / 18 |
 | 最後更新 | 2026-12-17 |
 | 授權 | MIT License |
 | 已掃描檔案 | 416 個 |
-| 檢查時間 | 2026-12-17 01:49 |
+| 檢查時間 | 2026-12-18 00:20 |
 
 ## 風險摘要
 
@@ -92,7 +92,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 75｜fork 18｜語言 Python｜建立 2026-04-06｜最後推送 2026-12-17
+⭐ 76｜fork 18｜語言 Python｜建立 2026-04-06｜最後推送 2026-12-17
 
 ---
 

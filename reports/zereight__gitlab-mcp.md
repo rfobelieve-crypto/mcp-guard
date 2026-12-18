@@ -5,13 +5,13 @@
 | 項目 | 內容 |
 |---|---|
 | 稽核對象 | `zereight/gitlab-mcp` |
-| 專案說明 | MCP server for GitLab: 288 tools for projects, MRs, issues, pipelines, wikis and |
-| 星數 / Fork | ⭐ 2161 / 380 |
+| 專案說明 | MCP server for GitLab: 294 tools for projects, MRs, issues, pipelines, wikis and |
+| 星數 / Fork | ⭐ 2160 / 383 |
 | 最後更新 | 2026-12-17 |
 | 授權 | MIT License |
 | npm 套件 | `@zereight/mcp-gitlab` |
 | 已掃描檔案 | 400 個 |
-| 檢查時間 | 2026-12-17 01:46 |
+| 檢查時間 | 2026-12-18 00:17 |
 
 ## 風險摘要
 
@@ -89,7 +89,7 @@ npm/pnpm 安裝過程就會執行這段指令——你還沒使用它，程式�
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 2161｜fork 380｜語言 TypeScript｜建立 2025-02-11｜最後推送 2026-12-17
+⭐ 2160｜fork 383｜語言 TypeScript｜建立 2025-02-11｜最後推送 2026-12-17
 
 ---
 
