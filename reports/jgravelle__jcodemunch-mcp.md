@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `jgravelle/jcodemunch-mcp` |
 | 專案說明 | Symbol-level code retrieval for AI agents: fetch the function you need, not the  |
-| 星數 / Fork | ⭐ 2913 / 380 |
-| 最後更新 | 2026-12-18 |
+| 星數 / Fork | ⭐ 2916 / 380 |
+| 最後更新 | 2026-12-19 |
 | 授權 | Other |
 | 已掃描檔案 | 404 個 |
-| 檢查時間 | 2026-12-19 00:10 |
+| 檢查時間 | 2026-12-19 23:48 |
 
 ## 風險摘要
 
@@ -18,11 +18,11 @@
 
 ## 詳細發現
 
-### 🟡 中｜[權限] 會連往 12 個外部主機
+### 🟡 中｜[權限] 會連往 13 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`api.anthropic.com、api.groq.com、dotenvx.com、jcm.internal、jcodemunch.com、json.schemastore.org、mcp.example.com、opencollective.com、oraios.github.io、test.pypi.org…`
+> 證據：`api.anthropic.com、api.groq.com、dotenvx.com、fonts.googleapis.com、jcm.internal、jcodemunch.com、json.schemastore.org、mcp.example.com、opencollective.com、oraios.github.io…`
 
 ### 🔵 低｜[供應鏈] 有 6 個依賴未鎖定版本
 
@@ -54,7 +54,7 @@
 
 > 證據：`.claude/agents/reviewer.md（AI 客戶端設定目錄下的指令檔）、.claude/agents/spokesperson.md（AI 客戶端設定目錄下的指令檔）、.claude/commands/benchmark-compare.md（AI 客戶端設定目錄下的指令檔）、.claude/commands/competitive-compare.md（AI 客戶端設定目錄下的指令檔）、.claude/commands/feature.md（AI 客戶端設定目錄下的指令檔）、.claude/commands/fix-issue.md（AI 客戶端設定目錄下的指令檔）…`
 
-### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 4 段 description）
+### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 3 段 description）
 
 沒有偵測到已知的注入樣式與隱藏字元。這不等於絕對安全，但常見的 tool poisoning 手法都沒有命中。
 
@@ -72,7 +72,7 @@
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-18`
+> 證據：`最後推送 2026-12-19`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -82,7 +82,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 2913｜fork 380｜語言 Python｜建立 2026-02-09｜最後推送 2026-12-18
+⭐ 2916｜fork 380｜語言 Python｜建立 2026-02-09｜最後推送 2026-12-19
 
 ---
 

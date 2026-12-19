@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `PrefectHQ/fastmcp` |
 | 專案說明 | 🚀 The fast, Pythonic way to build MCP servers and clients. |
-| 星數 / Fork | ⭐ 29061 / 2769 |
-| 最後更新 | 2026-12-18 |
+| 星數 / Fork | ⭐ 29063 / 2776 |
+| 最後更新 | 2026-12-19 |
 | 授權 | Apache License 2.0 |
 | npm 套件 | `fastmcp-workspace`（registry 查無） |
 | 已掃描檔案 | 413 個 |
-| 檢查時間 | 2026-12-19 00:07 |
+| 檢查時間 | 2026-12-19 23:44 |
 
 ## 風險摘要
 
@@ -53,7 +53,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`.agents/skills/release/scripts/smoke.py、.github/agentic/contributor_graph/main.py、.github/agentic/flows/backlog.py、.github/agentic/flows/item.py、.github/agentic/flows/verification.py`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（184 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（187 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -89,11 +89,11 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-18`
+> 證據：`最後推送 2026-12-19`
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 29061｜fork 2769｜語言 Python｜建立 2024-11-30｜最後推送 2026-12-18
+⭐ 29063｜fork 2776｜語言 Python｜建立 2024-11-30｜最後推送 2026-12-19
 
 ---
 
