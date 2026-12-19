@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `modelcontextprotocol/inspector` |
 | 專案說明 | Deterministic testing tools for MCP servers |
-| 星數 / Fork | ⭐ 11518 / 1615 |
-| 最後更新 | 2026-12-14 |
+| 星數 / Fork | ⭐ 11524 / 1618 |
+| 最後更新 | 2026-12-18 |
 | 授權 | Other |
 | npm 套件 | `@modelcontextprotocol/inspector` |
 | 已掃描檔案 | 402 個 |
-| 檢查時間 | 2026-12-18 00:12 |
+| 檢查時間 | 2026-12-19 00:06 |
 
 ## 風險摘要
 
@@ -25,7 +25,7 @@ npm/pnpm 安裝過程就會執行這段指令——你還沒使用它，程式�
 
 > 證據：`"postinstall": "node scripts/install-clients.mjs"`
 
-### 🟡 中｜[權限] 會連往 44 個外部主機
+### 🟡 中｜[權限] 會連往 46 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
@@ -41,13 +41,13 @@ npm/pnpm 安裝過程就會執行這段指令——你還沒使用它，程式�
 
 確認它存取的路徑範圍，避免它能讀到憑證、金鑰或私人文件。「桌面／終端控制」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`clients/cli/__tests__/clear-stored-auth-for-relogin.test.ts、clients/cli/__tests__/failure-classes.test.ts、clients/cli/__tests__/helpers/fixtures.ts、clients/cli/__tests__/helpers/home-isolation.ts、clients/cli/__tests__/helpers/oauth-state-isolation.ts`
+> 證據：`clients/cli/__tests__/clear-stored-auth.test.ts、clients/cli/__tests__/failure-classes.test.ts、clients/cli/__tests__/helpers/fixtures.ts、clients/cli/__tests__/helpers/home-isolation.ts、clients/cli/__tests__/helpers/oauth-state-isolation.ts`
 
 ### 🔵 低｜[權限] 會讀取環境變數（符合宣稱用途）
 
 環境變數常存放 API 金鑰。確認它只讀自己需要的那幾個。「桌面／終端控制」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`clients/cli/__tests__/clear-stored-auth-for-relogin.test.ts、clients/cli/__tests__/cli-oauth-navigation.test.ts、clients/cli/__tests__/cli.test.ts、clients/cli/__tests__/cliOAuth.test.ts、clients/cli/__tests__/e2e.test.ts`
+> 證據：`clients/cli/__tests__/clear-stored-auth.test.ts、clients/cli/__tests__/cli-oauth-navigation.test.ts、clients/cli/__tests__/cli.test.ts、clients/cli/__tests__/cliOAuth.test.ts、clients/cli/__tests__/e2e.test.ts`
 
 ### 🔵 低｜[權限] 會執行外部指令 / 開子行程（符合宣稱用途）
 
@@ -79,15 +79,15 @@ npm/pnpm 安裝過程就會執行這段指令——你還沒使用它，程式�
 
 > 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 4 天內有更新
+### ⚪ 資訊｜[維護] 最近 1 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-14`
+> 證據：`最後推送 2026-12-18`
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 11518｜fork 1615｜語言 TypeScript｜建立 2024-10-03｜最後推送 2026-12-14
+⭐ 11524｜fork 1618｜語言 TypeScript｜建立 2024-10-03｜最後推送 2026-12-18
 
 ---
 

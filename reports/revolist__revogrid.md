@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `revolist/revogrid` |
 | 專案說明 | Powerful virtual data table smartsheet with advanced customization. Best feature |
-| 星數 / Fork | ⭐ 3479 / 213 |
+| 星數 / Fork | ⭐ 3479 / 212 |
 | 最後更新 | 2026-12-16 |
 | 授權 | MIT License |
 | npm 套件 | `@revolist/revogrid` |
 | 已掃描檔案 | 310 個 |
-| 檢查時間 | 2026-12-18 00:16 |
+| 檢查時間 | 2026-12-19 00:09 |
 
 ## 風險摘要
 
@@ -69,7 +69,7 @@
 
 > 證據：`API_KEY、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 2 天內有更新
+### ⚪ 資訊｜[維護] 最近 3 天內有更新
 
 專案仍在活躍維護中。
 
@@ -83,7 +83,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 3479｜fork 213｜語言 TypeScript｜建立 2020-05-04｜最後推送 2026-12-16
+⭐ 3479｜fork 212｜語言 TypeScript｜建立 2020-05-04｜最後推送 2026-12-16
 
 ---
 

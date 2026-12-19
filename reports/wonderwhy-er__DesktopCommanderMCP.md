@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `wonderwhy-er/DesktopCommanderMCP` |
 | 專案說明 | This is MCP server for Claude that gives it terminal control, file system search |
-| 星數 / Fork | ⭐ 10640 / 1295 |
-| 最後更新 | 2026-12-17 |
+| 星數 / Fork | ⭐ 10649 / 1299 |
+| 最後更新 | 2026-12-18 |
 | 授權 | MIT License |
 | npm 套件 | `@wonderwhy-er/desktop-commander` |
 | 已掃描檔案 | 400 個 |
-| 檢查時間 | 2026-12-18 00:13 |
+| 檢查時間 | 2026-12-19 00:06 |
 
 ## 風險摘要
 
@@ -71,7 +71,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`scripts/build-mcpb.cjs、scripts/count-tokens.js、scripts/download-all-ripgrep.cjs、scripts/publish-release.cjs、scripts/validate-tools-sync.js`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（405 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（408 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -99,7 +99,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-17`
+> 證據：`最後推送 2026-12-18`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -109,7 +109,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 10640｜fork 1295｜語言 JavaScript｜建立 2024-12-04｜最後推送 2026-12-17
+⭐ 10649｜fork 1299｜語言 JavaScript｜建立 2024-12-04｜最後推送 2026-12-18
 
 ---
 

@@ -7,10 +7,10 @@
 | 稽核對象 | `norman-finance/norman-mcp-server` |
 | 專案說明 | Official Norman Finance MCP server for ChatGPT, Claude and other assistants. Fin |
 | 星數 / Fork | ⭐ 67 / 13 |
-| 最後更新 | 2026-12-17 |
+| 最後更新 | 2026-12-18 |
 | 授權 | MIT License |
-| 已掃描檔案 | 76 個 |
-| 檢查時間 | 2026-12-18 00:18 |
+| 已掃描檔案 | 85 個 |
+| 檢查時間 | 2026-12-19 00:11 |
 
 ## 風險摘要
 
@@ -24,11 +24,11 @@
 
 > 證據：`glama.ai、mcp.norman.finance、norman.finance、static.modelcontextprotocol.io`
 
-### ⚪ 資訊｜[代理指令檔] 已掃描 47 個代理指令檔
+### ⚪ 資訊｜[代理指令檔] 已掃描 56 個代理指令檔
 
 這些檔案會被 AI 客戶端自動讀進模型上下文，內容等同於一段你不會逐字讀、模型卻完全服從的提示詞。即使本次沒有命中，安裝前也值得親自看過。
 
-> 證據：`GEMINI.md（Gemini CLI 指令）、skills/accounting-cutover/SKILL.md（Agent Skill 指令（SKILL.md））、skills/bookkeeping-bot-run/SKILL.md（Agent Skill 指令（SKILL.md））、skills/calculators-and-forms/SKILL.md（Agent Skill 指令（SKILL.md））、skills/categorize-transactions/SKILL.md（Agent Skill 指令（SKILL.md））、skills/company-incorporation/SKILL.md（Agent Skill 指令（SKILL.md））…`
+> 證據：`GEMINI.md（Gemini CLI 指令）、skills/accounting-cutover/SKILL.md（Agent Skill 指令（SKILL.md））、skills/automation-setup/SKILL.md（Agent Skill 指令（SKILL.md））、skills/bookkeeping-bot-run/SKILL.md（Agent Skill 指令（SKILL.md））、skills/bookkeeping-rules/SKILL.md（Agent Skill 指令（SKILL.md））、skills/calculators-and-forms/SKILL.md（Agent Skill 指令（SKILL.md））…`
 
 ### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 0 段 description）
 
@@ -42,7 +42,7 @@
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-17`
+> 證據：`最後推送 2026-12-18`
 
 ### ⚪ 資訊｜[身分] 官方 registry：網域驗證
 
@@ -52,7 +52,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 67｜fork 13｜語言 未標示｜建立 2025-04-16｜最後推送 2026-12-17
+⭐ 67｜fork 13｜語言 未標示｜建立 2025-04-16｜最後推送 2026-12-18
 
 ---
 
