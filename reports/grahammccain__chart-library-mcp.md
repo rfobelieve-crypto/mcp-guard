@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `grahammccain/chart-library-mcp` |
 | 專案說明 | Chart Library MCP server: read-only US stock market memory and company research. |
-| 星數 / Fork | ⭐ 25 / 2 |
+| 星數 / Fork | ⭐ 26 / 2 |
 | 最後更新 | 2026-12-12 |
 | 授權 | MIT License |
 | 已掃描檔案 | 23 個 |
-| 檢查時間 | 2026-12-19 23:50 |
+| 檢查時間 | 2026-12-21 00:19 |
 
 ## 風險摘要
 
@@ -60,7 +60,7 @@
 
 > 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 7 天內有更新
+### ⚪ 資訊｜[維護] 最近 8 天內有更新
 
 專案仍在活躍維護中。
 
@@ -74,7 +74,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 25｜fork 2｜語言 Python｜建立 2026-03-25｜最後推送 2026-12-12
+⭐ 26｜fork 2｜語言 Python｜建立 2026-03-25｜最後推送 2026-12-12
 
 ---
 

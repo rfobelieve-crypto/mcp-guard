@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `PrefectHQ/fastmcp` |
 | 專案說明 | 🚀 The fast, Pythonic way to build MCP servers and clients. |
-| 星數 / Fork | ⭐ 29063 / 2776 |
-| 最後更新 | 2026-12-19 |
+| 星數 / Fork | ⭐ 29070 / 2779 |
+| 最後更新 | 2026-12-20 |
 | 授權 | Apache License 2.0 |
 | npm 套件 | `fastmcp-workspace`（registry 查無） |
 | 已掃描檔案 | 413 個 |
-| 檢查時間 | 2026-12-19 23:44 |
+| 檢查時間 | 2026-12-21 00:14 |
 
 ## 風險摘要
 
@@ -53,7 +53,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`.agents/skills/release/scripts/smoke.py、.github/agentic/contributor_graph/main.py、.github/agentic/flows/backlog.py、.github/agentic/flows/item.py、.github/agentic/flows/verification.py`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（187 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（195 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -71,7 +71,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 原始碼宣告了套件名但 registry 查不到，代表尚未發佈或用其他方式散布。
 
-### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 35 段 description）
+### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 42 段 description）
 
 沒有偵測到已知的注入樣式與隱藏字元。這不等於絕對安全，但常見的 tool poisoning 手法都沒有命中。
 
@@ -89,11 +89,11 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-19`
+> 證據：`最後推送 2026-12-20`
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 29063｜fork 2776｜語言 Python｜建立 2024-11-30｜最後推送 2026-12-19
+⭐ 29070｜fork 2779｜語言 Python｜建立 2024-11-30｜最後推送 2026-12-20
 
 ---
 

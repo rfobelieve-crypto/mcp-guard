@@ -11,7 +11,7 @@
 | 授權 | MIT License |
 | npm 套件 | `mcp-servers-monorepo`（registry 查無） |
 | 已掃描檔案 | 476 個 |
-| 檢查時間 | 2026-12-19 23:51 |
+| 檢查時間 | 2026-12-21 00:20 |
 
 ## 風險摘要
 
@@ -71,7 +71,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`experimental/agent-orchestrator/local/prepare-publish.js、experimental/appsignal/local/prepare-publish.js、experimental/claude-code-agent/local/prepare-publish.js、experimental/claude-code-agent/shared/src/claude-code-client/claude-code-client.ts、experimental/claude-code-agent/shared/src/server-installer/claude-client-adapter.ts`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（54 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（55 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -95,7 +95,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`API_KEY、PASSWORD、PRIVATE_KEY、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 24 天內有更新
+### ⚪ 資訊｜[維護] 最近 25 天內有更新
 
 專案仍在活躍維護中。
 

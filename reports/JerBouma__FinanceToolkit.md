@@ -5,12 +5,12 @@
 | 項目 | 內容 |
 |---|---|
 | 稽核對象 | `JerBouma/FinanceToolkit` |
-| 專案說明 | Transparent and Efficient Financial Analysis |
-| 星數 / Fork | ⭐ 5646 / 667 |
-| 最後更新 | 2026-12-19 |
+| 專案說明 | Transparent, open-source financial analysis in Python with 1,400+ metrics for ra |
+| 星數 / Fork | ⭐ 5647 / 667 |
+| 最後更新 | 2026-12-20 |
 | 授權 | MIT License |
 | 已掃描檔案 | 404 個 |
-| 檢查時間 | 2026-12-19 23:46 |
+| 檢查時間 | 2026-12-21 00:15 |
 
 ## 風險摘要
 
@@ -72,7 +72,7 @@
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-19`
+> 證據：`最後推送 2026-12-20`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -82,7 +82,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 5646｜fork 667｜語言 Python｜建立 2019-04-08｜最後推送 2026-12-19
+⭐ 5647｜fork 667｜語言 Python｜建立 2019-04-08｜最後推送 2026-12-20
 
 ---
 

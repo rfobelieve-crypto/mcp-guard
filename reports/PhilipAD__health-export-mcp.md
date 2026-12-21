@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `PhilipAD/health-export-mcp` |
 | 專案說明 | Open-source Apple Health MCP server for the MetricBridge iOS app: 194 metrics, 2 |
-| 星數 / Fork | ⭐ 13 / 1 |
+| 星數 / Fork | ⭐ 12 / 1 |
 | 最後更新 | 2026-12-18 |
 | 授權 | MIT License |
 | npm 套件 | `health-export-mcp` |
 | 已掃描檔案 | 110 個 |
-| 檢查時間 | 2026-12-19 23:50 |
+| 檢查時間 | 2026-12-21 00:18 |
 
 ## 風險摘要
 
@@ -63,7 +63,7 @@
 
 > 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 1 天內有更新
+### ⚪ 資訊｜[維護] 最近 2 天內有更新
 
 專案仍在活躍維護中。
 
@@ -77,7 +77,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 13｜fork 1｜語言 JavaScript｜建立 2026-06-27｜最後推送 2026-12-18
+⭐ 12｜fork 1｜語言 JavaScript｜建立 2026-06-27｜最後推送 2026-12-18
 
 ---
 
