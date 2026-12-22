@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `vmoranv/jshookmcp` |
 | 專案說明 | A search-first, profile-aware reverse-engineering workspace for AI agents — 735  |
-| 星數 / Fork | ⭐ 2179 / 475 |
-| 最後更新 | 2026-12-20 |
+| 星數 / Fork | ⭐ 2181 / 473 |
+| 最後更新 | 2026-12-21 |
 | 授權 | GNU Affero General Public License v3.0 |
 | npm 套件 | `@jshookmcp/jshook` |
 | 已掃描檔案 | 400 個 |
-| 檢查時間 | 2026-12-21 00:17 |
+| 檢查時間 | 2026-12-22 02:37 |
 
 ## 風險摘要
 
@@ -59,7 +59,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`scripts/audit/scan.mjs、scripts/audit/update-scores.mjs、scripts/dev/tune-env.mjs、scripts/generate/domains-index.mjs、scripts/release/manual/verify-frida-remote-mumu.ts`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（139 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（51 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -83,11 +83,11 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 0 天內有更新
+### ⚪ 資訊｜[維護] 最近 1 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-20`
+> 證據：`最後推送 2026-12-21`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -97,7 +97,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 2179｜fork 475｜語言 TypeScript｜建立 2026-02-21｜最後推送 2026-12-20
+⭐ 2181｜fork 473｜語言 TypeScript｜建立 2026-02-21｜最後推送 2026-12-21
 
 ---
 

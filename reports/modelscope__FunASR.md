@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `modelscope/FunASR` |
 | 專案說明 | Open-source speech recognition toolkit for training, inference, streaming ASR, V |
-| 星數 / Fork | ⭐ 21351 / 2183 |
+| 星數 / Fork | ⭐ 21366 / 2186 |
 | 最後更新 | 2026-12-21 |
 | 授權 | MIT License |
 | 已掃描檔案 | 413 個 |
-| 檢查時間 | 2026-12-21 00:14 |
+| 檢查時間 | 2026-12-22 02:34 |
 
 ## 風險摘要
 
@@ -28,11 +28,11 @@
 
 eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻可能來自外部輸入。請確認被執行的字串不可被使用者或遠端資料操控。
 
-### 🟡 中｜[權限] 會連往 17 個外部主機
+### 🟡 中｜[權限] 會連往 16 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`download.pytorch.org、ghcr.io、glama.ai、huggingface.co、isv-data.oss-cn-hangzhou.aliyuncs.com、modelscope.cn、modelscope.github.io、modelscope.oss-cn-beijing.aliyuncs.com、opensource.org、qianwen-res.oss-cn-beijing.aliyuncs.com…`
+> 證據：`download.pytorch.org、ghcr.io、huggingface.co、isv-data.oss-cn-hangzhou.aliyuncs.com、modelscope.cn、modelscope.github.io、modelscope.oss-cn-beijing.aliyuncs.com、opensource.org、qianwen-res.oss-cn-beijing.aliyuncs.com、registry.modelcontextprotocol.io…`
 
 ### 🔵 低｜[權限] 會讀取環境變數（符合宣稱用途）
 
@@ -52,7 +52,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`examples/industrial_data_pretraining/qwen3_asr/transcribe_vllm_offline.py`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（51 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（62 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -74,7 +74,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 0 天內有更新
+### ⚪ 資訊｜[維護] 最近 1 天內有更新
 
 專案仍在活躍維護中。
 
@@ -88,7 +88,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 21351｜fork 2183｜語言 Python｜建立 2022-11-24｜最後推送 2026-12-21
+⭐ 21366｜fork 2186｜語言 Python｜建立 2022-11-24｜最後推送 2026-12-21
 
 ---
 

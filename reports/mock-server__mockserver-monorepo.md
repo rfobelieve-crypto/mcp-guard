@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `mock-server/mockserver-monorepo` |
 | 專案說明 | MockServer is an HTTP(S) mock server and proxy for testing that lets you mock AP |
-| 星數 / Fork | ⭐ 5026 / 1124 |
-| 最後更新 | 2026-12-14 |
+| 星數 / Fork | ⭐ 5027 / 1124 |
+| 最後更新 | 2026-12-21 |
 | 授權 | Apache License 2.0 |
-| 已掃描檔案 | 549 個 |
-| 檢查時間 | 2026-12-21 00:15 |
+| 已掃描檔案 | 553 個 |
+| 檢查時間 | 2026-12-22 02:35 |
 
 ## 風險摘要
 
@@ -28,7 +28,7 @@
 
 這個 MCP 能在你的電腦上執行系統指令。但它自述是「一般用途（未能明確判定）」，這類用途通常**不需要**這個能力。請確認這是必要功能，而不是多餘或被夾帶的權限。
 
-> 證據：`.buildkite/scripts/steps/lib/perf-percore.sh、.buildkite/scripts/steps/lib/perf-sut-recvq.py`
+> 證據：`.buildkite/scripts/steps/lib/perf-percore.sh、.buildkite/scripts/steps/lib/perf-sut-recvq.py、.opencode/scripts/check-model-routing.sh`
 
 ### 🟠 高｜[權限] ⚠ 使用 eval / 動態執行程式碼（超出宣稱用途）
 
@@ -56,7 +56,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 環境變數常存放 API 金鑰。確認它只讀自己需要的那幾個。「一般用途（未能明確判定）」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`.buildkite/scripts/steps/docker-build-verify.sh、.opencode/plugins/buildkite-status.ts`
+> 證據：`.buildkite/scripts/steps/docker-build-verify.sh、.opencode/plugins/buildkite-status.ts、.opencode/scripts/check-model-routing.sh`
 
 ### ⚪ 資訊｜[代理指令檔] 已掃描 62 個代理指令檔
 
@@ -78,11 +78,11 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`API_KEY、PASSWORD、PRIVATE_KEY、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 7 天內有更新
+### ⚪ 資訊｜[維護] 最近 0 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-14`
+> 證據：`最後推送 2026-12-21`
 
 ### ⚪ 資訊｜[身分] 官方 registry：網域驗證
 
@@ -92,7 +92,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 5026｜fork 1124｜語言 Java｜建立 2013-02-26｜最後推送 2026-12-14
+⭐ 5027｜fork 1124｜語言 Java｜建立 2013-02-26｜最後推送 2026-12-21
 
 ---
 

@@ -1,14 +1,14 @@
 {
- "scanned_at": "2026-12-21 00:20",
- "elapsed_sec": 473,
+ "scanned_at": "2026-12-22 02:42",
+ "elapsed_sec": 568,
  "projects": [
   {
    "slug": "aks129/HealthClawGuardrails",
    "verdict": "🔴 不要安裝",
    "why": "發現 1 項嚴重問題，安裝風險無法接受。",
    "desc": "Open-source guardrails between AI agents and FHIR clinical data — PHI redaction, immutable audit, step-up auth, tenant isolation. MCP server + OpenAI/Gemini adapters. A healthclaw.io project.",
-   "stars": 36,
-   "pushed": "2026-12-18",
+   "stars": 37,
+   "pushed": "2026-12-21",
    "lang": "Python",
    "profile": "api",
    "profile_zh": "第三方 API 串接",
@@ -76,7 +76,7 @@
     {
      "check": "維護",
      "severity": "LOW",
-     "title": "未處理 issue 偏多（179 則）",
+     "title": "未處理 issue 偏多（183 則）",
      "detail": "可能代表維護者回應不及，遇到問題時求助無門。",
      "evidence": ""
     },
@@ -91,7 +91,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 36｜fork 13｜語言 Python｜建立 2025-03-31｜最後推送 2026-12-18",
+     "detail": "⭐ 37｜fork 13｜語言 Python｜建立 2025-03-31｜最後推送 2026-12-21",
      "evidence": ""
     },
     {
@@ -132,9 +132,9 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 3 天內有更新",
+     "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-18"
+     "evidence": "最後推送 2026-12-21"
     }
    ]
   },
@@ -219,7 +219,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 38｜fork 8｜語言 Go｜建立 2026-01-23｜最後推送 2026-12-08",
+     "detail": "⭐ 38｜fork 7｜語言 Go｜建立 2026-01-23｜最後推送 2026-12-08",
      "evidence": ""
     },
     {
@@ -246,7 +246,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 12 天內有更新",
+     "title": "最近 13 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-12-08"
     }
@@ -257,8 +257,8 @@
    "verdict": "🟡 需人工複核",
    "why": "發現 6 項高風險項目，請逐項讀懂後再決定。",
    "desc": "Democratizing AI scientists with ToolUniverse",
-   "stars": 1940,
-   "pushed": "2026-12-18",
+   "stars": 1948,
+   "pushed": "2026-12-21",
    "lang": "Python",
    "profile": "devtool",
    "profile_zh": "開發框架／工具鏈",
@@ -390,7 +390,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 1940｜fork 307｜語言 Python｜建立 2025-03-03｜最後推送 2026-12-18",
+     "detail": "⭐ 1948｜fork 308｜語言 Python｜建立 2025-03-03｜最後推送 2026-12-21",
      "evidence": ""
     },
     {
@@ -424,9 +424,9 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 3 天內有更新",
+     "title": "最近 1 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-18"
+     "evidence": "最後推送 2026-12-21"
     }
    ]
   },
@@ -435,8 +435,8 @@
    "verdict": "🟡 需人工複核",
    "why": "發現 3 項高風險項目，請逐項讀懂後再決定。",
    "desc": "Configure and automate Home Assistant with Claude, ChatGPT, and other AI assistants.",
-   "stars": 8508,
-   "pushed": "2026-12-21",
+   "stars": 8525,
+   "pushed": "2026-12-22",
    "lang": "Python",
    "profile": "api",
    "profile_zh": "第三方 API 串接",
@@ -533,7 +533,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 8508｜fork 510｜語言 Python｜建立 2025-09-14｜最後推送 2026-12-21",
+     "detail": "⭐ 8525｜fork 453｜語言 Python｜建立 2025-09-14｜最後推送 2026-12-22",
      "evidence": ""
     },
     {
@@ -569,7 +569,7 @@
      "severity": "INFO",
      "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-21"
+     "evidence": "最後推送 2026-12-22"
     }
    ]
   },
@@ -578,8 +578,8 @@
    "verdict": "🟡 需人工複核",
    "why": "發現 3 項高風險項目，請逐項讀懂後再決定。",
    "desc": "MockServer is an HTTP(S) mock server and proxy for testing that lets you mock APIs, inspect and modify live traffic, and inject failures. It supports HTTP/1.1, HTTP/2, gRPC, WebSockets, TCP and more on a single port, with additional support for HTTP/3, message brokers, and AI/LLM APIs.",
-   "stars": 5026,
-   "pushed": "2026-12-14",
+   "stars": 5027,
+   "pushed": "2026-12-21",
    "lang": "Java",
    "profile": "general",
    "profile_zh": "一般用途（未能明確判定）",
@@ -595,7 +595,7 @@
    ],
    "pub": "網域驗證",
    "pub_kind": "domain",
-   "files": 549,
+   "files": 553,
    "crit": 0,
    "high": 3,
    "med": 3,
@@ -614,7 +614,7 @@
      "severity": "HIGH",
      "title": "⚠ 會執行外部指令 / 開子行程（超出宣稱用途）",
      "detail": "這個 MCP 能在你的電腦上執行系統指令。但它自述是「一般用途（未能明確判定）」，這類用途通常**不需要**這個能力。請確認這是必要功能，而不是多餘或被夾帶的權限。",
-     "evidence": ".buildkite/scripts/steps/lib/perf-percore.sh、.buildkite/scripts/steps/lib/perf-sut-recvq.py"
+     "evidence": ".buildkite/scripts/steps/lib/perf-percore.sh、.buildkite/scripts/steps/lib/perf-sut-recvq.py、.opencode/scripts/check-model-routing.sh"
     },
     {
      "check": "權限",
@@ -649,7 +649,7 @@
      "severity": "LOW",
      "title": "會讀取環境變數（符合宣稱用途）",
      "detail": "環境變數常存放 API 金鑰。確認它只讀自己需要的那幾個。「一般用途（未能明確判定）」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。",
-     "evidence": ".buildkite/scripts/steps/docker-build-verify.sh、.opencode/plugins/buildkite-status.ts"
+     "evidence": ".buildkite/scripts/steps/docker-build-verify.sh、.opencode/plugins/buildkite-status.ts、.opencode/scripts/check-model-routing.sh"
     },
     {
      "check": "身分",
@@ -662,7 +662,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 5026｜fork 1124｜語言 Java｜建立 2013-02-26｜最後推送 2026-12-14",
+     "detail": "⭐ 5027｜fork 1124｜語言 Java｜建立 2013-02-26｜最後推送 2026-12-21",
      "evidence": ""
     },
     {
@@ -696,9 +696,9 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 7 天內有更新",
+     "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-14"
+     "evidence": "最後推送 2026-12-21"
     }
    ]
   },
@@ -707,8 +707,8 @@
    "verdict": "🟡 需人工複核",
    "why": "發現 3 項高風險項目，請逐項讀懂後再決定。",
    "desc": "Get tasks and ideas out of your head. A free GTD to-do app for desktop and mobile. Works offline, no account needed",
-   "stars": 2629,
-   "pushed": "2026-12-21",
+   "stars": 2633,
+   "pushed": "2026-12-22",
    "lang": "TypeScript",
    "profile": "api",
    "profile_zh": "第三方 API 串接",
@@ -783,7 +783,7 @@
     {
      "check": "維護",
      "severity": "LOW",
-     "title": "未處理 issue 偏多（151 則）",
+     "title": "未處理 issue 偏多（155 則）",
      "detail": "可能代表維護者回應不及，遇到問題時求助無門。",
      "evidence": ""
     },
@@ -798,7 +798,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 2629｜fork 185｜語言 TypeScript｜建立 2025-12-08｜最後推送 2026-12-21",
+     "detail": "⭐ 2633｜fork 186｜語言 TypeScript｜建立 2025-12-08｜最後推送 2026-12-22",
      "evidence": ""
     },
     {
@@ -841,7 +841,7 @@
      "severity": "INFO",
      "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-21"
+     "evidence": "最後推送 2026-12-22"
     }
    ]
   },
@@ -850,8 +850,8 @@
    "verdict": "🟡 需人工複核",
    "why": "發現 3 項高風險項目，請逐項讀懂後再決定。",
    "desc": "Natural voice conversations with Claude Code",
-   "stars": 1529,
-   "pushed": "2026-12-20",
+   "stars": 1532,
+   "pushed": "2026-12-21",
    "lang": "Python",
    "profile": "api",
    "profile_zh": "第三方 API 串接",
@@ -917,13 +917,6 @@
      "evidence": "installer/voicemode_install/checker.py、installer/voicemode_install/cli.py、scripts/conversation_browser.py、scripts/diagnose-wsl-audio.py、scripts/release.py"
     },
     {
-     "check": "維護",
-     "severity": "LOW",
-     "title": "未處理 issue 偏多（52 則）",
-     "detail": "可能代表維護者回應不及，遇到問題時求助無門。",
-     "evidence": ""
-    },
-    {
      "check": "身分",
      "severity": "INFO",
      "title": "官方 registry：網域驗證",
@@ -934,7 +927,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 1529｜fork 222｜語言 Python｜建立 2025-06-08｜最後推送 2026-12-20",
+     "detail": "⭐ 1532｜fork 222｜語言 Python｜建立 2025-06-08｜最後推送 2026-12-21",
      "evidence": ""
     },
     {
@@ -968,9 +961,9 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 0 天內有更新",
+     "title": "最近 1 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-20"
+     "evidence": "最後推送 2026-12-21"
     }
    ]
   },
@@ -1216,8 +1209,8 @@
    "verdict": "🟡 需人工複核",
    "why": "發現 2 項高風險項目，請逐項讀懂後再決定。",
    "desc": "Context7 Platform -- Up-to-date docs for AI agents",
-   "stars": 66739,
-   "pushed": "2026-12-20",
+   "stars": 66789,
+   "pushed": "2026-12-21",
    "lang": "TypeScript",
    "profile": "filesystem",
    "profile_zh": "檔案系統存取",
@@ -1231,7 +1224,7 @@
    ],
    "pub": "GitHub 帳號驗證",
    "pub_kind": "github",
-   "files": 361,
+   "files": 370,
    "crit": 0,
    "high": 2,
    "med": 2,
@@ -1304,7 +1297,7 @@
     {
      "check": "維護",
      "severity": "LOW",
-     "title": "未處理 issue 偏多（180 則）",
+     "title": "未處理 issue 偏多（181 則）",
      "detail": "可能代表維護者回應不及，遇到問題時求助無門。",
      "evidence": ""
     },
@@ -1319,7 +1312,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 66739｜fork 3417｜語言 TypeScript｜建立 2025-03-26｜最後推送 2026-12-20",
+     "detail": "⭐ 66789｜fork 3428｜語言 TypeScript｜建立 2025-03-26｜最後推送 2026-12-21",
      "evidence": ""
     },
     {
@@ -1355,7 +1348,7 @@
      "severity": "INFO",
      "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-20"
+     "evidence": "最後推送 2026-12-21"
     }
    ]
   },
@@ -1364,8 +1357,8 @@
    "verdict": "🟡 需人工複核",
    "why": "發現 2 項高風險項目，請逐項讀懂後再決定。",
    "desc": "🌐 The Internet Computer! Free, Open-Source, and Self-Hostable.",
-   "stars": 44404,
-   "pushed": "2026-12-20",
+   "stars": 44406,
+   "pushed": "2026-12-22",
    "lang": "TypeScript",
    "profile": "code",
    "profile_zh": "程式碼／版控工具",
@@ -1426,9 +1419,9 @@
     {
      "check": "供應鏈",
      "severity": "LOW",
-     "title": "有 35 個依賴未鎖定版本",
+     "title": "有 30 個依賴未鎖定版本",
      "detail": "依賴用浮動版號，代表未來自動拉到的新版可能與你稽核過的內容不同。",
-     "evidence": "@aws-sdk/client-s3@^3.1020.0、@aws-sdk/s3-request-presigner@^3.1028.0、dedent@^1.5.3、javascript-time-ago@^2.5.11、miniflare@^4.20260617.1、open@^10.1.0…"
+     "evidence": "@aws-sdk/client-s3@^3.1020.0、@aws-sdk/s3-request-presigner@^3.1028.0、javascript-time-ago@^2.5.11、miniflare@^4.20260617.1、open@^10.1.0、sharp@^0.35.5…"
     },
     {
      "check": "權限",
@@ -1462,7 +1455,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 44404｜fork 4176｜語言 TypeScript｜建立 2024-03-03｜最後推送 2026-12-20",
+     "detail": "⭐ 44406｜fork 4177｜語言 TypeScript｜建立 2024-03-03｜最後推送 2026-12-22",
      "evidence": ""
     },
     {
@@ -1498,7 +1491,7 @@
      "severity": "INFO",
      "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-20"
+     "evidence": "最後推送 2026-12-22"
     }
    ]
   },
@@ -1507,7 +1500,7 @@
    "verdict": "🟡 需人工複核",
    "why": "發現 2 項高風險項目，請逐項讀懂後再決定。",
    "desc": "The Open-Source Multimodal AI Agent Stack: Connecting Cutting-Edge AI Models and Agent Infra",
-   "stars": 39604,
+   "stars": 39603,
    "pushed": "2026-10-09",
    "lang": "TypeScript",
    "profile": "desktop",
@@ -1619,7 +1612,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 39604｜fork 4085｜語言 TypeScript｜建立 2025-01-19｜最後推送 2026-10-09",
+     "detail": "⭐ 39603｜fork 4084｜語言 TypeScript｜建立 2025-01-19｜最後推送 2026-10-09",
      "evidence": ""
     },
     {
@@ -1653,7 +1646,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 73 天內有更新",
+     "title": "最近 74 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-10-09"
     }
@@ -1664,8 +1657,8 @@
    "verdict": "🟡 需人工複核",
    "why": "發現 2 項高風險項目，請逐項讀懂後再決定。",
    "desc": "Mobile MCP: let AI agents drive your iOS and Android apps. MCP server for simulators, emulators and real devices. Works with Claude Code, Codex, Cursor and any MCP client.",
-   "stars": 11481,
-   "pushed": "2026-12-17",
+   "stars": 11507,
+   "pushed": "2026-12-21",
    "lang": "TypeScript",
    "profile": "api",
    "profile_zh": "第三方 API 串接",
@@ -1681,7 +1674,7 @@
    ],
    "pub": "GitHub 帳號驗證",
    "pub_kind": "github",
-   "files": 85,
+   "files": 86,
    "crit": 0,
    "high": 2,
    "med": 2,
@@ -1733,7 +1726,7 @@
     {
      "check": "維護",
      "severity": "LOW",
-     "title": "未處理 issue 偏多（79 則）",
+     "title": "未處理 issue 偏多（82 則）",
      "detail": "可能代表維護者回應不及，遇到問題時求助無門。",
      "evidence": ""
     },
@@ -1748,7 +1741,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 11481｜fork 1018｜語言 TypeScript｜建立 2025-03-28｜最後推送 2026-12-17",
+     "detail": "⭐ 11507｜fork 1020｜語言 TypeScript｜建立 2025-03-28｜最後推送 2026-12-21",
      "evidence": ""
     },
     {
@@ -1782,9 +1775,9 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 3 天內有更新",
+     "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-17"
+     "evidence": "最後推送 2026-12-21"
     }
    ]
   },
@@ -1793,8 +1786,8 @@
    "verdict": "🟡 需人工複核",
    "why": "發現 2 項高風險項目，請逐項讀懂後再決定。",
    "desc": "This is MCP server for Claude that gives it terminal control, file system search and diff file editing capabilities",
-   "stars": 10667,
-   "pushed": "2026-12-20",
+   "stars": 10671,
+   "pushed": "2026-12-21",
    "lang": "JavaScript",
    "profile": "desktop",
    "profile_zh": "桌面／終端控制",
@@ -1883,7 +1876,7 @@
     {
      "check": "維護",
      "severity": "LOW",
-     "title": "未處理 issue 偏多（411 則）",
+     "title": "未處理 issue 偏多（412 則）",
      "detail": "可能代表維護者回應不及，遇到問題時求助無門。",
      "evidence": ""
     },
@@ -1898,7 +1891,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 10667｜fork 1299｜語言 JavaScript｜建立 2024-12-04｜最後推送 2026-12-20",
+     "detail": "⭐ 10671｜fork 1297｜語言 JavaScript｜建立 2024-12-04｜最後推送 2026-12-21",
      "evidence": ""
     },
     {
@@ -1932,9 +1925,9 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 1 天內有更新",
+     "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-20"
+     "evidence": "最後推送 2026-12-21"
     }
    ]
   },
@@ -1943,8 +1936,8 @@
    "verdict": "🟡 需人工複核",
    "why": "發現 2 項高風險項目，請逐項讀懂後再決定。",
    "desc": "Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control mobile, web, TV, wearables, and desktop apps on devices and simulators, locally or in the cloud.",
-   "stars": 5823,
-   "pushed": "2026-12-20",
+   "stars": 5843,
+   "pushed": "2026-12-22",
    "lang": "TypeScript",
    "profile": "api",
    "profile_zh": "第三方 API 串接",
@@ -2012,7 +2005,7 @@
     {
      "check": "維護",
      "severity": "LOW",
-     "title": "未處理 issue 偏多（183 則）",
+     "title": "未處理 issue 偏多（188 則）",
      "detail": "可能代表維護者回應不及，遇到問題時求助無門。",
      "evidence": ""
     },
@@ -2020,7 +2013,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 5823｜fork 470｜語言 TypeScript｜建立 2026-01-30｜最後推送 2026-12-20",
+     "detail": "⭐ 5843｜fork 475｜語言 TypeScript｜建立 2026-01-30｜最後推送 2026-12-22",
      "evidence": ""
     },
     {
@@ -2056,7 +2049,7 @@
      "severity": "INFO",
      "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-20"
+     "evidence": "最後推送 2026-12-22"
     }
    ]
   },
@@ -2065,7 +2058,7 @@
    "verdict": "🟡 需人工複核",
    "why": "發現 2 項高風險項目，請逐項讀懂後再決定。",
    "desc": "Semantic version control => entity-level diffs, blame, and impact analysis on top of git. 28 languages via tree-sitter. Built for coding agents.",
-   "stars": 3710,
+   "stars": 3711,
    "pushed": "2026-11-28",
    "lang": "Rust",
    "profile": "code",
@@ -2149,7 +2142,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 3710｜fork 131｜語言 Rust｜建立 2026-02-05｜最後推送 2026-11-28",
+     "detail": "⭐ 3711｜fork 133｜語言 Rust｜建立 2026-02-05｜最後推送 2026-11-28",
      "evidence": ""
     },
     {
@@ -2176,7 +2169,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 23 天內有更新",
+     "title": "最近 24 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-11-28"
     }
@@ -2187,8 +2180,8 @@
    "verdict": "🟡 需人工複核",
    "why": "發現 2 項高風險項目，請逐項讀懂後再決定。",
    "desc": "MCP server for GitLab: 294 tools for projects, MRs, issues, pipelines, wikis and more via the GitLab REST/GraphQL API",
-   "stars": 2160,
-   "pushed": "2026-12-21",
+   "stars": 2163,
+   "pushed": "2026-12-22",
    "lang": "TypeScript",
    "profile": "api",
    "profile_zh": "第三方 API 串接",
@@ -2264,7 +2257,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 2160｜fork 386｜語言 TypeScript｜建立 2025-02-11｜最後推送 2026-12-21",
+     "detail": "⭐ 2163｜fork 387｜語言 TypeScript｜建立 2025-02-11｜最後推送 2026-12-22",
      "evidence": ""
     },
     {
@@ -2300,7 +2293,7 @@
      "severity": "INFO",
      "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-21"
+     "evidence": "最後推送 2026-12-22"
     }
    ]
   },
@@ -2309,7 +2302,7 @@
    "verdict": "🟡 需人工複核",
    "why": "發現 2 項高風險項目，請逐項讀懂後再決定。",
    "desc": "Native macOS App Store Connect tool with MCP. Submit iOS apps to App Store with AI agents ",
-   "stars": 1772,
+   "stars": 1773,
    "pushed": "2026-12-08",
    "lang": "Swift",
    "profile": "api",
@@ -2379,7 +2372,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 1772｜fork 142｜語言 Swift｜建立 2026-03-10｜最後推送 2026-12-08",
+     "detail": "⭐ 1773｜fork 142｜語言 Swift｜建立 2026-03-10｜最後推送 2026-12-08",
      "evidence": ""
     },
     {
@@ -2420,7 +2413,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 12 天內有更新",
+     "title": "最近 13 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-12-08"
     }
@@ -2431,7 +2424,7 @@
    "verdict": "🟡 需人工複核",
    "why": "發現 2 項高風險項目，請逐項讀懂後再決定。",
    "desc": "Model Context Protocol for WinDbg.",
-   "stars": 1697,
+   "stars": 1698,
    "pushed": "2026-12-04",
    "lang": "Python",
    "profile": "api",
@@ -2501,7 +2494,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 1697｜fork 176｜語言 Python｜建立 2025-05-02｜最後推送 2026-12-04",
+     "detail": "⭐ 1698｜fork 176｜語言 Python｜建立 2025-05-02｜最後推送 2026-12-04",
      "evidence": ""
     },
     {
@@ -2535,7 +2528,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 17 天內有更新",
+     "title": "最近 18 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-12-04"
     }
@@ -2546,7 +2539,7 @@
    "verdict": "🟡 需人工複核",
    "why": "發現 2 項高風險項目，請逐項讀懂後再決定。",
    "desc": "Render markdown into email-safe HTML",
-   "stars": 1402,
+   "stars": 1404,
    "pushed": "2026-11-14",
    "lang": "TypeScript",
    "profile": "api",
@@ -2602,7 +2595,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 1402｜fork 40｜語言 TypeScript｜建立 2026-02-16｜最後推送 2026-11-14",
+     "detail": "⭐ 1404｜fork 40｜語言 TypeScript｜建立 2026-02-16｜最後推送 2026-11-14",
      "evidence": ""
     },
     {
@@ -2643,7 +2636,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 37 天內有更新",
+     "title": "最近 38 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-11-14"
     }
@@ -2654,7 +2647,7 @@
    "verdict": "🟡 需人工複核",
    "why": "發現 2 項高風險項目，請逐項讀懂後再決定。",
    "desc": "Free, open-source diagram canvas. Draw it, write it as code (Mermaid, D2, Structurizr in), ask any AI model or a local one, let Claude Code edit it live over MCP, or map a GitHub repo with every arrow cited to a file and line. MIT, local-first, no account.",
-   "stars": 1065,
+   "stars": 1067,
    "pushed": "2026-11-07",
    "lang": "TypeScript",
    "profile": "api",
@@ -2731,7 +2724,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 1065｜fork 198｜語言 TypeScript｜建立 2026-02-10｜最後推送 2026-11-07",
+     "detail": "⭐ 1067｜fork 199｜語言 TypeScript｜建立 2026-02-10｜最後推送 2026-11-07",
      "evidence": ""
     },
     {
@@ -2772,7 +2765,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 43 天內有更新",
+     "title": "最近 45 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-11-07"
     }
@@ -2912,7 +2905,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 23 天內有更新",
+     "title": "最近 24 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-11-28"
     }
@@ -2924,7 +2917,7 @@
    "why": "發現 2 項高風險項目，請逐項讀懂後再決定。",
    "desc": "Google Analytics 4 data to AI agents, agentic workflows, and MCP clients. Give agents analysis-ready access to website traffic, user behavior, and performance data with schema discovery, server-side aggregation, and safe defaults that reduce data wrangling.",
    "stars": 242,
-   "pushed": "2026-12-15",
+   "pushed": "2026-12-21",
    "lang": "Python",
    "profile": "code",
    "profile_zh": "程式碼／版控工具",
@@ -2940,7 +2933,7 @@
    ],
    "pub": "GitHub 帳號驗證",
    "pub_kind": "github",
-   "files": 322,
+   "files": 365,
    "crit": 0,
    "high": 2,
    "med": 1,
@@ -2994,7 +2987,7 @@
      "severity": "LOW",
      "title": "會執行外部指令 / 開子行程（符合宣稱用途）",
      "detail": "這個 MCP 能在你的電腦上執行系統指令。「程式碼／版控工具」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。",
-     "evidence": "ga4_mcp/telemetry.py、npm/bin/index.js、scripts/intent_loop.py、scripts/record_oauth_demo.py"
+     "evidence": "ga4_mcp/telemetry.py、npm/bin/index.js、scripts/build-site.mjs、scripts/intent_loop.py、scripts/record_oauth_demo.py"
     },
     {
      "check": "身分",
@@ -3007,7 +3000,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 242｜fork 47｜語言 Python｜建立 2025-05-24｜最後推送 2026-12-15",
+     "detail": "⭐ 242｜fork 47｜語言 Python｜建立 2025-05-24｜最後推送 2026-12-21",
      "evidence": ""
     },
     {
@@ -3034,16 +3027,16 @@
     {
      "check": "代理指令檔",
      "severity": "INFO",
-     "title": "已掃描 21 個代理指令檔",
+     "title": "已掃描 24 個代理指令檔",
      "detail": "這些檔案會被 AI 客戶端自動讀進模型上下文，內容等同於一段你不會逐字讀、模型卻完全服從的提示詞。即使本次沒有命中，安裝前也值得親自看過。",
      "evidence": "AGENTS.md（Agent 指令（AGENTS.md 慣例））、docs/llms.txt（給模型讀的站點說明（llms.txt））、gemini-extension/SKILL.md（Agent Skill 指令（SKILL.md））、llms.txt（給模型讀的站點說明（llms.txt））、skills/ai-referral-analysis/SKILL.md（Agent Skill 指令（SKILL.md））、skills/attribution-scope/SKILL.md（Agent Skill 指令（SKILL.md））…"
     },
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 6 天內有更新",
+     "title": "最近 1 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-15"
+     "evidence": "最後推送 2026-12-21"
     }
    ]
   },
@@ -3053,7 +3046,7 @@
    "why": "發現 2 項高風險項目，請逐項讀懂後再決定。",
    "desc": "Word-sized charts for React, made for LLMs and humans — 106 chart types, zero runtime dependencies, accessible by default, RSC-safe.",
    "stars": 209,
-   "pushed": "2026-12-19",
+   "pushed": "2026-12-21",
    "lang": "TypeScript",
    "profile": "api",
    "profile_zh": "第三方 API 串接",
@@ -3122,7 +3115,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 209｜fork 5｜語言 TypeScript｜建立 2026-07-06｜最後推送 2026-12-19",
+     "detail": "⭐ 209｜fork 5｜語言 TypeScript｜建立 2026-07-06｜最後推送 2026-12-21",
      "evidence": ""
     },
     {
@@ -3156,9 +3149,9 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 1 天內有更新",
+     "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-19"
+     "evidence": "最後推送 2026-12-21"
     }
    ]
   },
@@ -3299,7 +3292,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 6 天內有更新",
+     "title": "最近 7 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-12-15"
     }
@@ -3310,7 +3303,7 @@
    "verdict": "🟡 需人工複核",
    "why": "發現 2 項高風險項目，請逐項讀懂後再決定。",
    "desc": "A remote MCP server for personal nutrition tracking — log meals, track macros, and review nutrition history through conversation.",
-   "stars": 122,
+   "stars": 124,
    "pushed": "2026-12-20",
    "lang": "TypeScript",
    "profile": "filesystem",
@@ -3394,7 +3387,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 122｜fork 40｜語言 TypeScript｜建立 2026-03-08｜最後推送 2026-12-20",
+     "detail": "⭐ 124｜fork 40｜語言 TypeScript｜建立 2026-03-08｜最後推送 2026-12-20",
      "evidence": ""
     },
     {
@@ -3428,7 +3421,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 0 天內有更新",
+     "title": "最近 1 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-12-20"
     }
@@ -3543,7 +3536,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 8 天內有更新",
+     "title": "最近 9 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-12-13"
     }
@@ -3555,7 +3548,7 @@
    "why": "發現 2 項高風險項目，請逐項讀懂後再決定。",
    "desc": "",
    "stars": 39,
-   "pushed": "2026-12-20",
+   "pushed": "2026-12-21",
    "lang": "TypeScript",
    "profile": "api",
    "profile_zh": "第三方 API 串接",
@@ -3617,7 +3610,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 39｜fork 8｜語言 TypeScript｜建立 2025-08-22｜最後推送 2026-12-20",
+     "detail": "⭐ 39｜fork 8｜語言 TypeScript｜建立 2025-08-22｜最後推送 2026-12-21",
      "evidence": ""
     },
     {
@@ -3653,7 +3646,7 @@
      "severity": "INFO",
      "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-20"
+     "evidence": "最後推送 2026-12-21"
     }
    ]
   },
@@ -3663,7 +3656,7 @@
    "why": "發現 2 項高風險項目，請逐項讀懂後再決定。",
    "desc": "Markdown-first Notion for AI agents -- pages, databases, blocks, and comments in one call.",
    "stars": 37,
-   "pushed": "2026-12-20",
+   "pushed": "2026-12-21",
    "lang": "TypeScript",
    "profile": "database",
    "profile_zh": "資料庫存取",
@@ -3739,7 +3732,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 37｜fork 12｜語言 TypeScript｜建立 2025-12-06｜最後推送 2026-12-20",
+     "detail": "⭐ 37｜fork 12｜語言 TypeScript｜建立 2025-12-06｜最後推送 2026-12-21",
      "evidence": ""
     },
     {
@@ -3775,7 +3768,7 @@
      "severity": "INFO",
      "title": "最近 1 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-20"
+     "evidence": "最後推送 2026-12-21"
     }
    ]
   },
@@ -3895,7 +3888,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 2 天內有更新",
+     "title": "最近 3 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-12-19"
     }
@@ -4010,7 +4003,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 0 天內有更新",
+     "title": "最近 1 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-12-20"
     }
@@ -4125,7 +4118,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 11 天內有更新",
+     "title": "最近 12 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-12-10"
     }
@@ -4136,7 +4129,7 @@
    "verdict": "🟡 需人工複核",
    "why": "發現 2 項高風險項目，請逐項讀懂後再決定。",
    "desc": "Connect your Fitbit / Pixel Watch data to any AI assistant via MCP. Read-only MCP server for the Google Health API. Your health data → any AI assistant, tokens never leave your machine.",
-   "stars": 20,
+   "stars": 21,
    "pushed": "2026-08-04",
    "lang": "TypeScript",
    "profile": "api",
@@ -4206,7 +4199,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 20｜fork 3｜語言 TypeScript｜建立 2026-07-07｜最後推送 2026-08-04",
+     "detail": "⭐ 21｜fork 3｜語言 TypeScript｜建立 2026-07-07｜最後推送 2026-08-04",
      "evidence": ""
     },
     {
@@ -4240,7 +4233,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 139 天內有更新",
+     "title": "最近 140 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-08-04"
     }
@@ -4355,7 +4348,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 160 天內有更新",
+     "title": "最近 161 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-07-14"
     }
@@ -4571,7 +4564,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 2 天內有更新",
+     "title": "最近 3 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-12-18"
     }
@@ -4583,7 +4576,7 @@
    "why": "發現 2 項高風險項目，請逐項讀懂後再決定。",
    "desc": "AI trading brain for crypto perps — composite signals, funding rate arb scanning, and market regime detection via MCP",
    "stars": 10,
-   "pushed": "2026-12-20",
+   "pushed": "2026-12-21",
    "lang": "TypeScript",
    "profile": "api",
    "profile_zh": "第三方 API 串接",
@@ -4659,7 +4652,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 10｜fork 5｜語言 TypeScript｜建立 2026-04-04｜最後推送 2026-12-20",
+     "detail": "⭐ 10｜fork 5｜語言 TypeScript｜建立 2026-04-04｜最後推送 2026-12-21",
      "evidence": ""
     },
     {
@@ -4693,9 +4686,9 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 0 天內有更新",
+     "title": "最近 1 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-20"
+     "evidence": "最後推送 2026-12-21"
     }
    ]
   },
@@ -4822,7 +4815,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 87 天內有更新",
+     "title": "最近 88 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-09-24"
     }
@@ -4833,8 +4826,8 @@
    "verdict": "🟡 需人工複核",
    "why": "有 1 項高風險項目，確認它是功能必需後才安裝。",
    "desc": "Model Context Protocol Reference Servers",
-   "stars": 93039,
-   "pushed": "2026-12-20",
+   "stars": 93067,
+   "pushed": "2026-12-21",
    "lang": "TypeScript",
    "profile": "devtool",
    "profile_zh": "開發框架／工具鏈",
@@ -4910,7 +4903,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 93039｜fork 12087｜語言 TypeScript｜建立 2024-11-19｜最後推送 2026-12-20",
+     "detail": "⭐ 93067｜fork 12099｜語言 TypeScript｜建立 2024-11-19｜最後推送 2026-12-21",
      "evidence": ""
     },
     {
@@ -4953,7 +4946,7 @@
      "severity": "INFO",
      "title": "最近 1 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-20"
+     "evidence": "最後推送 2026-12-21"
     }
    ]
   },
@@ -4962,8 +4955,8 @@
    "verdict": "🟡 需人工複核",
    "why": "有 1 項高風險項目，確認它是功能必需後才安裝。",
    "desc": "Chrome DevTools for coding agents",
-   "stars": 64012,
-   "pushed": "2026-12-18",
+   "stars": 64045,
+   "pushed": "2026-12-21",
    "lang": "TypeScript",
    "profile": "browser",
    "profile_zh": "瀏覽器／網頁自動化",
@@ -4979,7 +4972,7 @@
    ],
    "pub": "GitHub 帳號驗證",
    "pub_kind": "github",
-   "files": 381,
+   "files": 383,
    "crit": 0,
    "high": 1,
    "med": 3,
@@ -5003,9 +4996,9 @@
     {
      "check": "權限",
      "severity": "MEDIUM",
-     "title": "會連往 51 個外部主機",
+     "title": "會連往 53 個外部主機",
      "detail": "確認這些連線是功能必需的，而不是把你的資料送到第三方。",
-     "evidence": "127.0.0.1.example.com、a.com、agent-plugins.org、allowed.example、allowed.example.com、app.dev.localhost、b.com、blocked.example、blocked.example.com、cdn.example…"
+     "evidence": "127.0.0.1.example.com、a.com、a.example、agent-plugins.org、allowed.example、allowed.example.com、app.dev.localhost、b.com、b.example、blocked.example…"
     },
     {
      "check": "代理指令檔",
@@ -5046,7 +5039,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 64012｜fork 4627｜語言 TypeScript｜建立 2025-09-11｜最後推送 2026-12-18",
+     "detail": "⭐ 64045｜fork 4572｜語言 TypeScript｜建立 2025-09-11｜最後推送 2026-12-21",
      "evidence": ""
     },
     {
@@ -5080,9 +5073,9 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 2 天內有更新",
+     "title": "最近 1 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-18"
+     "evidence": "最後推送 2026-12-21"
     }
    ]
   },
@@ -5091,8 +5084,8 @@
    "verdict": "🟡 需人工複核",
    "why": "有 1 項高風險項目，確認它是功能必需後才安裝。",
    "desc": "🚀 The fast, Pythonic way to build MCP servers and clients.",
-   "stars": 29070,
-   "pushed": "2026-12-20",
+   "stars": 29078,
+   "pushed": "2026-12-22",
    "lang": "Python",
    "profile": "devtool",
    "profile_zh": "開發框架／工具鏈",
@@ -5167,7 +5160,7 @@
     {
      "check": "維護",
      "severity": "LOW",
-     "title": "未處理 issue 偏多（195 則）",
+     "title": "未處理 issue 偏多（205 則）",
      "detail": "可能代表維護者回應不及，遇到問題時求助無門。",
      "evidence": ""
     },
@@ -5175,7 +5168,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 29070｜fork 2779｜語言 Python｜建立 2024-11-30｜最後推送 2026-12-20",
+     "detail": "⭐ 29078｜fork 2780｜語言 Python｜建立 2024-11-30｜最後推送 2026-12-22",
      "evidence": ""
     },
     {
@@ -5218,7 +5211,7 @@
      "severity": "INFO",
      "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-20"
+     "evidence": "最後推送 2026-12-22"
     }
    ]
   },
@@ -5227,8 +5220,8 @@
    "verdict": "🟡 需人工複核",
    "why": "有 1 項高風險項目，確認它是功能必需後才安裝。",
    "desc": "The most customisable and low-latency cross platform/shell prompt renderer",
-   "stars": 23897,
-   "pushed": "2026-12-21",
+   "stars": 23898,
+   "pushed": "2026-12-22",
    "lang": "Go",
    "profile": "desktop",
    "profile_zh": "桌面／終端控制",
@@ -5297,7 +5290,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 23897｜fork 2812｜語言 Go｜建立 2019-03-13｜最後推送 2026-12-21",
+     "detail": "⭐ 23898｜fork 2812｜語言 Go｜建立 2019-03-13｜最後推送 2026-12-22",
      "evidence": ""
     },
     {
@@ -5333,7 +5326,7 @@
      "severity": "INFO",
      "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-21"
+     "evidence": "最後推送 2026-12-22"
     }
    ]
   },
@@ -5342,7 +5335,7 @@
    "verdict": "🟡 需人工複核",
    "why": "有 1 項高風險項目，確認它是功能必需後才安裝。",
    "desc": "Open-source speech recognition toolkit for training, inference, streaming ASR, VAD, punctuation, speaker diarization pipelines, and OpenAI-compatible/MCP serving.",
-   "stars": 21351,
+   "stars": 21366,
    "pushed": "2026-12-21",
    "lang": "Python",
    "profile": "code",
@@ -5383,9 +5376,9 @@
     {
      "check": "權限",
      "severity": "MEDIUM",
-     "title": "會連往 17 個外部主機",
+     "title": "會連往 16 個外部主機",
      "detail": "確認這些連線是功能必需的，而不是把你的資料送到第三方。",
-     "evidence": "download.pytorch.org、ghcr.io、glama.ai、huggingface.co、isv-data.oss-cn-hangzhou.aliyuncs.com、modelscope.cn、modelscope.github.io、modelscope.oss-cn-beijing.aliyuncs.com、opensource.org、qianwen-res.oss-cn-beijing.aliyuncs.com…"
+     "evidence": "download.pytorch.org、ghcr.io、huggingface.co、isv-data.oss-cn-hangzhou.aliyuncs.com、modelscope.cn、modelscope.github.io、modelscope.oss-cn-beijing.aliyuncs.com、opensource.org、qianwen-res.oss-cn-beijing.aliyuncs.com、registry.modelcontextprotocol.io…"
     },
     {
      "check": "權限",
@@ -5411,7 +5404,7 @@
     {
      "check": "維護",
      "severity": "LOW",
-     "title": "未處理 issue 偏多（51 則）",
+     "title": "未處理 issue 偏多（62 則）",
      "detail": "可能代表維護者回應不及，遇到問題時求助無門。",
      "evidence": ""
     },
@@ -5426,7 +5419,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 21351｜fork 2183｜語言 Python｜建立 2022-11-24｜最後推送 2026-12-21",
+     "detail": "⭐ 21366｜fork 2186｜語言 Python｜建立 2022-11-24｜最後推送 2026-12-21",
      "evidence": ""
     },
     {
@@ -5460,7 +5453,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 0 天內有更新",
+     "title": "最近 1 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-12-21"
     }
@@ -5471,7 +5464,7 @@
    "verdict": "🟡 需人工複核",
    "why": "有 1 項高風險項目，確認它是功能必需後才安裝。",
    "desc": "Chrome MCP Server is a Chrome extension-based Model Context Protocol (MCP) server that exposes your Chrome browser functionality to AI assistants like Claude, enabling complex browser automation, content analysis, and semantic search.",
-   "stars": 12603,
+   "stars": 12604,
    "pushed": "2026-01-06",
    "lang": "TypeScript",
    "profile": "browser",
@@ -5555,7 +5548,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 12603｜fork 1156｜語言 TypeScript｜建立 2025-06-09｜最後推送 2026-01-06",
+     "detail": "⭐ 12604｜fork 1156｜語言 TypeScript｜建立 2025-06-09｜最後推送 2026-01-06",
      "evidence": ""
     },
     {
@@ -5600,7 +5593,7 @@
    "verdict": "🟡 需人工複核",
    "why": "有 1 項高風險項目，確認它是功能必需後才安裝。",
    "desc": "The power of Claude Code / GeminiCLI / CodexCLI + [Gemini / OpenAI / OpenRouter / Azure / Grok / Ollama / Custom Model / All Of The Above] working as one.",
-   "stars": 11927,
+   "stars": 11930,
    "pushed": "2026-11-23",
    "lang": "Python",
    "profile": "cloud",
@@ -5669,7 +5662,7 @@
     {
      "check": "維護",
      "severity": "LOW",
-     "title": "未處理 issue 偏多（154 則）",
+     "title": "未處理 issue 偏多（155 則）",
      "detail": "可能代表維護者回應不及，遇到問題時求助無門。",
      "evidence": ""
     },
@@ -5677,7 +5670,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 11927｜fork 1041｜語言 Python｜建立 2025-06-08｜最後推送 2026-11-23",
+     "detail": "⭐ 11930｜fork 1042｜語言 Python｜建立 2025-06-08｜最後推送 2026-11-23",
      "evidence": ""
     },
     {
@@ -5711,7 +5704,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 28 天內有更新",
+     "title": "最近 29 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-11-23"
     }
@@ -5722,8 +5715,8 @@
    "verdict": "🟡 需人工複核",
    "why": "有 1 項高風險項目，確認它是功能必需後才安裝。",
    "desc": "Deterministic testing tools for MCP servers",
-   "stars": 11525,
-   "pushed": "2026-12-20",
+   "stars": 11538,
+   "pushed": "2026-12-21",
    "lang": "TypeScript",
    "profile": "desktop",
    "profile_zh": "桌面／終端控制",
@@ -5799,7 +5792,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 11525｜fork 1621｜語言 TypeScript｜建立 2024-10-03｜最後推送 2026-12-20",
+     "detail": "⭐ 11538｜fork 1622｜語言 TypeScript｜建立 2024-10-03｜最後推送 2026-12-21",
      "evidence": ""
     },
     {
@@ -5835,7 +5828,7 @@
      "severity": "INFO",
      "title": "最近 1 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-20"
+     "evidence": "最後推送 2026-12-21"
     }
    ]
   },
@@ -5844,8 +5837,8 @@
    "verdict": "🟡 需人工複核",
    "why": "有 1 項高風險項目，確認它是功能必需後才安裝。",
    "desc": "Open-source Python framework for AI agent teams. Run them in Telegram, Discord, Slack or WhatsApp, on a schedule with spend caps, or fully offline on your own computer.",
-   "stars": 10564,
-   "pushed": "2026-12-20",
+   "stars": 10602,
+   "pushed": "2026-12-21",
    "lang": "Python",
    "profile": "browser",
    "profile_zh": "瀏覽器／網頁自動化",
@@ -5920,7 +5913,7 @@
     {
      "check": "維護",
      "severity": "LOW",
-     "title": "未處理 issue 偏多（283 則）",
+     "title": "未處理 issue 偏多（263 則）",
      "detail": "可能代表維護者回應不及，遇到問題時求助無門。",
      "evidence": ""
     },
@@ -5935,7 +5928,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 10564｜fork 1741｜語言 Python｜建立 2024-03-19｜最後推送 2026-12-20",
+     "detail": "⭐ 10602｜fork 1746｜語言 Python｜建立 2024-03-19｜最後推送 2026-12-21",
      "evidence": ""
     },
     {
@@ -5971,7 +5964,7 @@
      "severity": "INFO",
      "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-20"
+     "evidence": "最後推送 2026-12-21"
     }
    ]
   },
@@ -5980,7 +5973,7 @@
    "verdict": "🟡 需人工複核",
    "why": "有 1 項高風險項目，確認它是功能必需後才安裝。",
    "desc": "A community driven registry service for Model Context Protocol (MCP) servers.",
-   "stars": 7590,
+   "stars": 7592,
    "pushed": "2026-12-19",
    "lang": "Go",
    "profile": "devtool",
@@ -6045,7 +6038,7 @@
     {
      "check": "維護",
      "severity": "LOW",
-     "title": "未處理 issue 偏多（167 則）",
+     "title": "未處理 issue 偏多（172 則）",
      "detail": "可能代表維護者回應不及，遇到問題時求助無門。",
      "evidence": ""
     },
@@ -6060,7 +6053,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 7590｜fork 1087｜語言 Go｜建立 2025-02-05｜最後推送 2026-12-19",
+     "detail": "⭐ 7592｜fork 1088｜語言 Go｜建立 2025-02-05｜最後推送 2026-12-19",
      "evidence": ""
     },
     {
@@ -6094,7 +6087,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 1 天內有更新",
+     "title": "最近 2 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-12-19"
     }
@@ -6105,7 +6098,7 @@
    "verdict": "🟡 需人工複核",
    "why": "有 1 項高風險項目，確認它是功能必需後才安裝。",
    "desc": "Browser MCP is a Model Context Provider (MCP) server that allows AI applications to control your browser",
-   "stars": 7521,
+   "stars": 7530,
    "pushed": "2026-12-16",
    "lang": "TypeScript",
    "profile": "browser",
@@ -6189,7 +6182,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 7521｜fork 618｜語言 TypeScript｜建立 2025-03-28｜最後推送 2026-12-16",
+     "detail": "⭐ 7530｜fork 619｜語言 TypeScript｜建立 2025-03-28｜最後推送 2026-12-16",
      "evidence": ""
     },
     {
@@ -6230,7 +6223,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 4 天內有更新",
+     "title": "最近 5 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-12-16"
     }
@@ -6241,7 +6234,7 @@
    "verdict": "🟡 需人工複核",
    "why": "有 1 項高風險項目，確認它是功能必需後才安裝。",
    "desc": "A Model Context Protocol (MCP) server and CLI that provides tools for agent use when working on iOS and macOS projects.",
-   "stars": 6676,
+   "stars": 6680,
    "pushed": "2026-12-17",
    "lang": "TypeScript",
    "profile": "desktop",
@@ -6325,7 +6318,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 6676｜fork 335｜語言 TypeScript｜建立 2025-03-09｜最後推送 2026-12-17",
+     "detail": "⭐ 6680｜fork 335｜語言 TypeScript｜建立 2025-03-09｜最後推送 2026-12-17",
      "evidence": ""
     },
     {
@@ -6359,7 +6352,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 4 天內有更新",
+     "title": "最近 5 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-12-17"
     }
@@ -6370,7 +6363,7 @@
    "verdict": "🟡 需人工複核",
    "why": "有 1 項高風險項目，確認它是功能必需後才安裝。",
    "desc": "[DEPRECATED] Legacy Klavis AI MCP integrations. See klavis.ai for RL environments and training data.",
-   "stars": 5824,
+   "stars": 5822,
    "pushed": "2026-11-05",
    "lang": "Python",
    "profile": "code",
@@ -6461,7 +6454,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 5824｜fork 570｜語言 Python｜建立 2025-04-14｜最後推送 2026-11-05",
+     "detail": "⭐ 5822｜fork 570｜語言 Python｜建立 2025-04-14｜最後推送 2026-11-05",
      "evidence": ""
     },
     {
@@ -6495,7 +6488,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 45 天內有更新",
+     "title": "最近 46 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-11-05"
     }
@@ -6506,8 +6499,8 @@
    "verdict": "🟡 需人工複核",
    "why": "有 1 項高風險項目，確認它是功能必需後才安裝。",
    "desc": "Transparent, open-source financial analysis in Python with 1,400+ metrics for ratios, valuation models, risk, performance, technical indicators, options, bonds, econometrics and macroeconomics from 30+ sources, every formula written out and documented. Includes a MCP server for Claude, ChatGPT, Gemini, Grok and more.",
-   "stars": 5647,
-   "pushed": "2026-12-20",
+   "stars": 5652,
+   "pushed": "2026-12-22",
    "lang": "Python",
    "profile": "filesystem",
    "profile_zh": "檔案系統存取",
@@ -6576,7 +6569,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 5647｜fork 667｜語言 Python｜建立 2019-04-08｜最後推送 2026-12-20",
+     "detail": "⭐ 5652｜fork 669｜語言 Python｜建立 2019-04-08｜最後推送 2026-12-22",
      "evidence": ""
     },
     {
@@ -6612,7 +6605,7 @@
      "severity": "INFO",
      "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-20"
+     "evidence": "最後推送 2026-12-22"
     }
    ]
   },
@@ -6621,8 +6614,8 @@
    "verdict": "🟡 需人工複核",
    "why": "有 1 項高風險項目，確認它是功能必需後才安裝。",
    "desc": "AI conversations that actually remember. Never re-explain your project to your AI again. Join our Discord: https://discord.gg/tyvKNccgqN",
-   "stars": 5041,
-   "pushed": "2026-12-18",
+   "stars": 5047,
+   "pushed": "2026-12-21",
    "lang": "Python",
    "profile": "desktop",
    "profile_zh": "桌面／終端控制",
@@ -6712,7 +6705,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 5041｜fork 420｜語言 Python｜建立 2024-12-02｜最後推送 2026-12-18",
+     "detail": "⭐ 5047｜fork 421｜語言 Python｜建立 2024-12-02｜最後推送 2026-12-21",
      "evidence": ""
     },
     {
@@ -6746,9 +6739,9 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 2 天內有更新",
+     "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-18"
+     "evidence": "最後推送 2026-12-21"
     }
    ]
   },
@@ -6757,7 +6750,7 @@
    "verdict": "🟡 需人工複核",
    "why": "有 1 項高風險項目，確認它是功能必需後才安裝。",
    "desc": "AI Skills, MCP Tools, and CLI for Unity Engine. Full AI develop and test loop. Use cli for quick setup. Efficient token usage, advanced tools. Any C# method may be turned into a tool by a single line. Works with Claude Code, Gemini, Copilot, Cursor and any other absolutely for free.",
-   "stars": 4876,
+   "stars": 4882,
    "pushed": "2026-12-20",
    "lang": "C#",
    "profile": "devtool",
@@ -6826,7 +6819,7 @@
     {
      "check": "維護",
      "severity": "LOW",
-     "title": "未處理 issue 偏多（70 則）",
+     "title": "未處理 issue 偏多（72 則）",
      "detail": "可能代表維護者回應不及，遇到問題時求助無門。",
      "evidence": ""
     },
@@ -6841,7 +6834,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 4876｜fork 438｜語言 C#｜建立 2025-04-02｜最後推送 2026-12-20",
+     "detail": "⭐ 4882｜fork 437｜語言 C#｜建立 2025-04-02｜最後推送 2026-12-20",
      "evidence": ""
     },
     {
@@ -6875,7 +6868,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 1 天內有更新",
+     "title": "最近 2 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-12-20"
     }
@@ -6990,7 +6983,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 116 天內有更新",
+     "title": "最近 117 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-08-27"
     }
@@ -7001,7 +6994,7 @@
    "verdict": "🟡 需人工複核",
    "why": "有 1 項高風險項目，確認它是功能必需後才安裝。",
    "desc": "Open-source SEO, GEO, and marketing skills for AI agents.",
-   "stars": 4428,
+   "stars": 4430,
    "pushed": "2026-12-14",
    "lang": "",
    "profile": "api",
@@ -7057,7 +7050,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 4428｜fork 554｜語言 未標示｜建立 2026-03-27｜最後推送 2026-12-14",
+     "detail": "⭐ 4430｜fork 554｜語言 未標示｜建立 2026-03-27｜最後推送 2026-12-14",
      "evidence": ""
     },
     {
@@ -7091,7 +7084,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 6 天內有更新",
+     "title": "最近 7 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-12-14"
     }
@@ -7102,8 +7095,8 @@
    "verdict": "🟡 需人工複核",
    "why": "有 1 項高風險項目，確認它是功能必需後才安裝。",
    "desc": "Developer & translator friendly web-based localization platform",
-   "stars": 4173,
-   "pushed": "2026-12-20",
+   "stars": 4174,
+   "pushed": "2026-12-21",
    "lang": "TypeScript",
    "profile": "api",
    "profile_zh": "第三方 API 串接",
@@ -7157,7 +7150,7 @@
     {
      "check": "維護",
      "severity": "LOW",
-     "title": "未處理 issue 偏多（245 則）",
+     "title": "未處理 issue 偏多（242 則）",
      "detail": "可能代表維護者回應不及，遇到問題時求助無門。",
      "evidence": ""
     },
@@ -7172,7 +7165,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 4173｜fork 386｜語言 TypeScript｜建立 2020-10-13｜最後推送 2026-12-20",
+     "detail": "⭐ 4174｜fork 386｜語言 TypeScript｜建立 2020-10-13｜最後推送 2026-12-21",
      "evidence": ""
     },
     {
@@ -7215,7 +7208,7 @@
      "severity": "INFO",
      "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-20"
+     "evidence": "最後推送 2026-12-21"
     }
    ]
   },
@@ -7224,8 +7217,8 @@
    "verdict": "🟡 需人工複核",
    "why": "有 1 項高風險項目，確認它是功能必需後才安裝。",
    "desc": "Token conscious database MCP server for Postgres, MySQL, SQL Server, Oracle, MariaDB, SQLite, ClickHouse.",
-   "stars": 4163,
-   "pushed": "2026-12-18",
+   "stars": 4174,
+   "pushed": "2026-12-21",
    "lang": "TypeScript",
    "profile": "database",
    "profile_zh": "資料庫存取",
@@ -7241,7 +7234,7 @@
    ],
    "pub": "GitHub 帳號驗證",
    "pub_kind": "github",
-   "files": 323,
+   "files": 327,
    "crit": 0,
    "high": 1,
    "med": 1,
@@ -7308,7 +7301,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 4163｜fork 392｜語言 TypeScript｜建立 2025-03-09｜最後推送 2026-12-18",
+     "detail": "⭐ 4174｜fork 393｜語言 TypeScript｜建立 2025-03-09｜最後推送 2026-12-21",
      "evidence": ""
     },
     {
@@ -7342,9 +7335,9 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 3 天內有更新",
+     "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-18"
+     "evidence": "最後推送 2026-12-21"
     }
    ]
   },
@@ -7464,7 +7457,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 59 天內有更新",
+     "title": "最近 60 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-10-22"
     }
@@ -7475,8 +7468,8 @@
    "verdict": "🟡 需人工複核",
    "why": "有 1 項高風險項目，確認它是功能必需後才安裝。",
    "desc": "A search-first, profile-aware reverse-engineering workspace for AI agents — 735 tools across 36 domains in one MCP server.",
-   "stars": 2179,
-   "pushed": "2026-12-20",
+   "stars": 2181,
+   "pushed": "2026-12-21",
    "lang": "TypeScript",
    "profile": "browser",
    "profile_zh": "瀏覽器／網頁自動化",
@@ -7551,7 +7544,7 @@
     {
      "check": "維護",
      "severity": "LOW",
-     "title": "未處理 issue 偏多（139 則）",
+     "title": "未處理 issue 偏多（51 則）",
      "detail": "可能代表維護者回應不及，遇到問題時求助無門。",
      "evidence": ""
     },
@@ -7566,7 +7559,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 2179｜fork 475｜語言 TypeScript｜建立 2026-02-21｜最後推送 2026-12-20",
+     "detail": "⭐ 2181｜fork 473｜語言 TypeScript｜建立 2026-02-21｜最後推送 2026-12-21",
      "evidence": ""
     },
     {
@@ -7600,9 +7593,9 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 0 天內有更新",
+     "title": "最近 1 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-20"
+     "evidence": "最後推送 2026-12-21"
     }
    ]
   },
@@ -7611,8 +7604,8 @@
    "verdict": "🟡 需人工複核",
    "why": "有 1 項高風險項目，確認它是功能必需後才安裝。",
    "desc": "One-stop shop for building AI-powered products and businesses with Stripe.",
-   "stars": 2150,
-   "pushed": "2026-12-19",
+   "stars": 2152,
+   "pushed": "2026-12-22",
    "lang": "JavaScript",
    "profile": "devtool",
    "profile_zh": "開發框架／工具鏈",
@@ -7681,7 +7674,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 2150｜fork 410｜語言 JavaScript｜建立 2024-11-11｜最後推送 2026-12-19",
+     "detail": "⭐ 2152｜fork 412｜語言 JavaScript｜建立 2024-11-11｜最後推送 2026-12-22",
      "evidence": ""
     },
     {
@@ -7715,9 +7708,9 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 2 天內有更新",
+     "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-19"
+     "evidence": "最後推送 2026-12-22"
     }
    ]
   },
@@ -7727,7 +7720,7 @@
    "why": "有 1 項高風險項目，確認它是功能必需後才安裝。",
    "desc": "The Valkey and Redis monitor that fixes what it finds. Detects the problem, proposes the fix, and runs it after you approve or on its own within limits you set. Then measures whether it helped. Self-hosted or cloud.",
    "stars": 2007,
-   "pushed": "2026-12-19",
+   "pushed": "2026-12-21",
    "lang": "TypeScript",
    "profile": "code",
    "profile_zh": "程式碼／版控工具",
@@ -7810,7 +7803,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 2007｜fork 87｜語言 TypeScript｜建立 2025-12-29｜最後推送 2026-12-19",
+     "detail": "⭐ 2007｜fork 87｜語言 TypeScript｜建立 2025-12-29｜最後推送 2026-12-21",
      "evidence": ""
     },
     {
@@ -7837,7 +7830,7 @@
     {
      "check": "工具描述投毒",
      "severity": "INFO",
-     "title": "未發現可疑工具描述（已掃描 465 段 description）",
+     "title": "未發現可疑工具描述（已掃描 475 段 description）",
      "detail": "沒有偵測到已知的注入樣式與隱藏字元。這不等於絕對安全，但常見的 tool poisoning 手法都沒有命中。",
      "evidence": ""
     },
@@ -7853,7 +7846,7 @@
      "severity": "INFO",
      "title": "最近 1 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-19"
+     "evidence": "最後推送 2026-12-21"
     }
    ]
   },
@@ -7862,7 +7855,7 @@
    "verdict": "🟡 需人工複核",
    "why": "有 1 項高風險項目，確認它是功能必需後才安裝。",
    "desc": "Decision audit trail + persistent memory for AI trading agents. Outcome-weighted recall, tamper-evident SHA-256 chain with RFC 3161 anchoring, 20 MCP tools.",
-   "stars": 1475,
+   "stars": 1476,
    "pushed": "2026-12-17",
    "lang": "Python",
    "profile": "devtool",
@@ -7946,7 +7939,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 1475｜fork 174｜語言 Python｜建立 2026-02-23｜最後推送 2026-12-17",
+     "detail": "⭐ 1476｜fork 174｜語言 Python｜建立 2026-02-23｜最後推送 2026-12-17",
      "evidence": ""
     },
     {
@@ -7980,7 +7973,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 4 天內有更新",
+     "title": "最近 5 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-12-17"
     }
@@ -7991,7 +7984,7 @@
    "verdict": "🟡 需人工複核",
    "why": "有 1 項高風險項目，確認它是功能必需後才安裝。",
    "desc": "Automated Time Series Forecasting",
-   "stars": 1436,
+   "stars": 1437,
    "pushed": "2026-12-20",
    "lang": "Python",
    "profile": "browser",
@@ -8068,7 +8061,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 1436｜fork 133｜語言 Python｜建立 2019-11-26｜最後推送 2026-12-20",
+     "detail": "⭐ 1437｜fork 133｜語言 Python｜建立 2019-11-26｜最後推送 2026-12-20",
      "evidence": ""
     },
     {
@@ -8102,7 +8095,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 1 天內有更新",
+     "title": "最近 2 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-12-20"
     }
@@ -8114,7 +8107,7 @@
    "why": "有 1 項高風險項目，確認它是功能必需後才安裝。",
    "desc": "Server-enforced workflow discipline for AI agents. An MCP server providing persistent work items, dependency graphs, quality gates, and actor attribution. Schemas define what agents must produce — the server blocks the call if they don't. Works with any MCP-compatible client.",
    "stars": 216,
-   "pushed": "2026-12-20",
+   "pushed": "2026-12-22",
    "lang": "Kotlin",
    "profile": "devtool",
    "profile_zh": "開發框架／工具鏈",
@@ -8130,7 +8123,7 @@
    ],
    "pub": "GitHub 帳號驗證",
    "pub_kind": "github",
-   "files": 461,
+   "files": 462,
    "crit": 0,
    "high": 1,
    "med": 2,
@@ -8190,7 +8183,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 216｜fork 27｜語言 Kotlin｜建立 2025-05-22｜最後推送 2026-12-20",
+     "detail": "⭐ 216｜fork 27｜語言 Kotlin｜建立 2025-05-22｜最後推送 2026-12-22",
      "evidence": ""
     },
     {
@@ -8226,7 +8219,7 @@
      "severity": "INFO",
      "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-20"
+     "evidence": "最後推送 2026-12-22"
     }
    ]
   },
@@ -8367,7 +8360,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 25 天內有更新",
+     "title": "最近 27 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-11-25"
     }
@@ -8378,7 +8371,7 @@
    "verdict": "🟡 需人工複核",
    "why": "有 1 項高風險項目，確認它是功能必需後才安裝。",
    "desc": "Local-first AI research workstation connecting Claude, Codex, Gemini & Antigravity with Zotero, Obsidian & NotebookLM.",
-   "stars": 76,
+   "stars": 77,
    "pushed": "2026-12-20",
    "lang": "Python",
    "profile": "code",
@@ -8462,7 +8455,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 76｜fork 18｜語言 Python｜建立 2026-04-06｜最後推送 2026-12-20",
+     "detail": "⭐ 77｜fork 19｜語言 Python｜建立 2026-04-06｜最後推送 2026-12-20",
      "evidence": ""
     },
     {
@@ -8496,7 +8489,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 1 天內有更新",
+     "title": "最近 2 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-12-20"
     }
@@ -8622,7 +8615,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 44 天內有更新",
+     "title": "最近 46 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-11-06"
     }
@@ -8751,7 +8744,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 40 天內有更新",
+     "title": "最近 41 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-11-11"
     }
@@ -8866,7 +8859,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 18 天內有更新",
+     "title": "最近 19 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-12-02"
     }
@@ -8993,7 +8986,7 @@
    "why": "有 1 項高風險項目，確認它是功能必需後才安裝。",
    "desc": "Unified MCP server for six medical terminologies (ICD-11, LOINC, RxNorm, MeSH, ATC, CID-10) with authoritative WHO ICD-10→ICD-11 mapping and provenance on every response. Hosted endpoint: no install, no credentials.",
    "stars": 19,
-   "pushed": "2026-12-17",
+   "pushed": "2026-12-21",
    "lang": "TypeScript",
    "profile": "devtool",
    "profile_zh": "開發框架／工具鏈",
@@ -9069,7 +9062,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 19｜fork 6｜語言 TypeScript｜建立 2026-01-18｜最後推送 2026-12-17",
+     "detail": "⭐ 19｜fork 6｜語言 TypeScript｜建立 2026-01-18｜最後推送 2026-12-21",
      "evidence": ""
     },
     {
@@ -9103,9 +9096,9 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 3 天內有更新",
+     "title": "最近 1 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-17"
+     "evidence": "最後推送 2026-12-21"
     }
    ]
   },
@@ -9211,7 +9204,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 6 天內有更新",
+     "title": "最近 7 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-12-14"
     }
@@ -9340,7 +9333,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 8 天內有更新",
+     "title": "最近 9 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-12-13"
     }
@@ -9351,8 +9344,8 @@
    "verdict": "🟢 未發現明顯風險",
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "The open-source app everyone uses to manage agents at work",
-   "stars": 123328,
-   "pushed": "2026-12-20",
+   "stars": 123564,
+   "pushed": "2026-12-22",
    "lang": "TypeScript",
    "profile": "general",
    "profile_zh": "一般用途（未能明確判定）",
@@ -9378,7 +9371,7 @@
     {
      "check": "維護",
      "severity": "LOW",
-     "title": "未處理 issue 偏多（6947 則）",
+     "title": "未處理 issue 偏多（6974 則）",
      "detail": "可能代表維護者回應不及，遇到問題時求助無門。",
      "evidence": ""
     },
@@ -9393,7 +9386,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 123328｜fork 20599｜語言 TypeScript｜建立 2026-03-02｜最後推送 2026-12-20",
+     "detail": "⭐ 123564｜fork 20637｜語言 TypeScript｜建立 2026-03-02｜最後推送 2026-12-22",
      "evidence": ""
     },
     {
@@ -9422,7 +9415,7 @@
      "severity": "INFO",
      "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-20"
+     "evidence": "最後推送 2026-12-22"
     }
    ]
   },
@@ -9431,8 +9424,8 @@
    "verdict": "🟢 未發現明顯風險",
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
-   "stars": 110078,
-   "pushed": "2026-12-19",
+   "stars": 110191,
+   "pushed": "2026-12-21",
    "lang": "Python",
    "profile": "browser",
    "profile_zh": "瀏覽器／網頁自動化",
@@ -9487,7 +9480,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 110078｜fork 11623｜語言 Python｜建立 2024-10-13｜最後推送 2026-12-19",
+     "detail": "⭐ 110191｜fork 11633｜語言 Python｜建立 2024-10-13｜最後推送 2026-12-21",
      "evidence": ""
     },
     {
@@ -9521,9 +9514,9 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 1 天內有更新",
+     "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-19"
+     "evidence": "最後推送 2026-12-21"
     }
    ]
   },
@@ -9532,8 +9525,8 @@
    "verdict": "🟢 未發現明顯風險",
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
-   "stars": 84827,
-   "pushed": "2026-12-20",
+   "stars": 84897,
+   "pushed": "2026-12-21",
    "lang": "TypeScript",
    "profile": "api",
    "profile_zh": "第三方 API 串接",
@@ -9566,7 +9559,7 @@
     {
      "check": "維護",
      "severity": "LOW",
-     "title": "未處理 issue 偏多（674 則）",
+     "title": "未處理 issue 偏多（675 則）",
      "detail": "可能代表維護者回應不及，遇到問題時求助無門。",
      "evidence": ""
     },
@@ -9574,7 +9567,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 84827｜fork 9979｜語言 TypeScript｜建立 2025-06-02｜最後推送 2026-12-20",
+     "detail": "⭐ 84897｜fork 9982｜語言 TypeScript｜建立 2025-06-02｜最後推送 2026-12-21",
      "evidence": ""
     },
     {
@@ -9603,7 +9596,7 @@
      "severity": "INFO",
      "title": "最近 1 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-20"
+     "evidence": "最後推送 2026-12-21"
     }
    ]
   },
@@ -9612,8 +9605,8 @@
    "verdict": "🟢 未發現明顯風險",
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "Build infinite canvas apps in React with the tldraw SDK. World's best, top-most agent recommended #1 five star SDK.",
-   "stars": 51911,
-   "pushed": "2026-12-18",
+   "stars": 51929,
+   "pushed": "2026-12-21",
    "lang": "TypeScript",
    "profile": "devtool",
    "profile_zh": "開發框架／工具鏈",
@@ -9639,7 +9632,7 @@
     {
      "check": "維護",
      "severity": "LOW",
-     "title": "未處理 issue 偏多（461 則）",
+     "title": "未處理 issue 偏多（462 則）",
      "detail": "可能代表維護者回應不及，遇到問題時求助無門。",
      "evidence": ""
     },
@@ -9654,7 +9647,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 51911｜fork 3639｜語言 TypeScript｜建立 2021-05-09｜最後推送 2026-12-18",
+     "detail": "⭐ 51929｜fork 3641｜語言 TypeScript｜建立 2021-05-09｜最後推送 2026-12-21",
      "evidence": ""
     },
     {
@@ -9681,9 +9674,9 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 2 天內有更新",
+     "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-18"
+     "evidence": "最後推送 2026-12-21"
     }
    ]
   },
@@ -9692,8 +9685,8 @@
    "verdict": "🟢 未發現明顯風險",
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.",
-   "stars": 50207,
-   "pushed": "2026-12-20",
+   "stars": 50244,
+   "pushed": "2026-12-22",
    "lang": "C",
    "profile": "code",
    "profile_zh": "程式碼／版控工具",
@@ -9747,7 +9740,7 @@
     {
      "check": "維護",
      "severity": "LOW",
-     "title": "未處理 issue 偏多（557 則）",
+     "title": "未處理 issue 偏多（544 則）",
      "detail": "可能代表維護者回應不及，遇到問題時求助無門。",
      "evidence": ""
     },
@@ -9762,7 +9755,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 50207｜fork 4183｜語言 C｜建立 2026-02-24｜最後推送 2026-12-20",
+     "detail": "⭐ 50244｜fork 4178｜語言 C｜建立 2026-02-24｜最後推送 2026-12-22",
      "evidence": ""
     },
     {
@@ -9798,7 +9791,7 @@
      "severity": "INFO",
      "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-20"
+     "evidence": "最後推送 2026-12-22"
     }
    ]
   },
@@ -9807,7 +9800,7 @@
    "verdict": "🟢 未發現明顯風險",
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today!",
-   "stars": 46743,
+   "stars": 46778,
    "pushed": "2026-12-19",
    "lang": "TypeScript",
    "profile": "general",
@@ -9842,7 +9835,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 46743｜fork 5049｜語言 TypeScript｜建立 2020-03-25｜最後推送 2026-12-19",
+     "detail": "⭐ 46778｜fork 5054｜語言 TypeScript｜建立 2020-03-25｜最後推送 2026-12-19",
      "evidence": ""
     },
     {
@@ -9869,7 +9862,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 2 天內有更新",
+     "title": "最近 3 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-12-19"
     }
@@ -9880,7 +9873,7 @@
    "verdict": "🟢 未發現明顯風險",
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": ":hedgehog: PostHog is the leading platform for building self-driving products. Our developer tools – AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more – capture all the context agents need to diagnose problems, uncover opportunities, and ship fixes. Steer it all from Slack, web, desktop, or the MCP.",
-   "stars": 41673,
+   "stars": 41704,
    "pushed": "2026-12-19",
    "lang": "Python",
    "profile": "api",
@@ -9907,7 +9900,7 @@
     {
      "check": "維護",
      "severity": "LOW",
-     "title": "未處理 issue 偏多（2995 則）",
+     "title": "未處理 issue 偏多（2929 則）",
      "detail": "可能代表維護者回應不及，遇到問題時求助無門。",
      "evidence": ""
     },
@@ -9922,7 +9915,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 41673｜fork 3848｜語言 Python｜建立 2020-01-23｜最後推送 2026-12-19",
+     "detail": "⭐ 41704｜fork 3849｜語言 Python｜建立 2020-01-23｜最後推送 2026-12-19",
      "evidence": ""
     },
     {
@@ -9949,7 +9942,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 2 天內有更新",
+     "title": "最近 3 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-12-19"
     }
@@ -9960,8 +9953,8 @@
    "verdict": "🟢 未發現明顯風險",
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "Playwright MCP server",
-   "stars": 41275,
-   "pushed": "2026-12-17",
+   "stars": 41318,
+   "pushed": "2026-12-21",
    "lang": "TypeScript",
    "profile": "browser",
    "profile_zh": "瀏覽器／網頁自動化",
@@ -10026,7 +10019,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 41275｜fork 3649｜語言 TypeScript｜建立 2025-03-21｜最後推送 2026-12-17",
+     "detail": "⭐ 41318｜fork 3653｜語言 TypeScript｜建立 2025-03-21｜最後推送 2026-12-21",
      "evidence": ""
     },
     {
@@ -10060,9 +10053,9 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 3 天內有更新",
+     "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-17"
+     "evidence": "最後推送 2026-12-21"
     }
    ]
   },
@@ -10071,8 +10064,8 @@
    "verdict": "🟢 未發現明顯風險",
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "GitHub's official MCP Server",
-   "stars": 35432,
-   "pushed": "2026-12-20",
+   "stars": 35459,
+   "pushed": "2026-12-22",
    "lang": "Go",
    "profile": "devtool",
    "profile_zh": "開發框架／工具鏈",
@@ -10085,7 +10078,7 @@
    ],
    "pub": "GitHub 帳號驗證",
    "pub_kind": "github",
-   "files": 418,
+   "files": 419,
    "crit": 0,
    "high": 0,
    "med": 1,
@@ -10116,7 +10109,7 @@
     {
      "check": "維護",
      "severity": "LOW",
-     "title": "未處理 issue 偏多（542 則）",
+     "title": "未處理 issue 偏多（555 則）",
      "detail": "可能代表維護者回應不及，遇到問題時求助無門。",
      "evidence": ""
     },
@@ -10131,7 +10124,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 35432｜fork 5594｜語言 Go｜建立 2025-03-04｜最後推送 2026-12-20",
+     "detail": "⭐ 35459｜fork 5601｜語言 Go｜建立 2025-03-04｜最後推送 2026-12-22",
      "evidence": ""
     },
     {
@@ -10167,7 +10160,7 @@
      "severity": "INFO",
      "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-20"
+     "evidence": "最後推送 2026-12-22"
     }
    ]
   },
@@ -10176,8 +10169,8 @@
    "verdict": "🟢 未發現明顯風險",
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
-   "stars": 34044,
-   "pushed": "2026-12-20",
+   "stars": 34210,
+   "pushed": "2026-12-22",
    "lang": "Rust",
    "profile": "database",
    "profile_zh": "資料庫存取",
@@ -10203,7 +10196,7 @@
     {
      "check": "維護",
      "severity": "LOW",
-     "title": "未處理 issue 偏多（2275 則）",
+     "title": "未處理 issue 偏多（2240 則）",
      "detail": "可能代表維護者回應不及，遇到問題時求助無門。",
      "evidence": ""
     },
@@ -10218,7 +10211,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 34044｜fork 3065｜語言 Rust｜建立 2026-04-29｜最後推送 2026-12-20",
+     "detail": "⭐ 34210｜fork 3068｜語言 Rust｜建立 2026-04-29｜最後推送 2026-12-22",
      "evidence": ""
     },
     {
@@ -10247,7 +10240,7 @@
      "severity": "INFO",
      "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-20"
+     "evidence": "最後推送 2026-12-22"
     }
    ]
   },
@@ -10256,7 +10249,7 @@
    "verdict": "🟢 未發現明顯風險",
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "Specification and documentation for Agent Skills",
-   "stars": 28304,
+   "stars": 28339,
    "pushed": "2026-11-04",
    "lang": "Python",
    "profile": "docs",
@@ -10285,7 +10278,7 @@
     {
      "check": "維護",
      "severity": "LOW",
-     "title": "未處理 issue 偏多（147 則）",
+     "title": "未處理 issue 偏多（149 則）",
      "detail": "可能代表維護者回應不及，遇到問題時求助無門。",
      "evidence": ""
     },
@@ -10300,7 +10293,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 28304｜fork 2121｜語言 Python｜建立 2025-12-16｜最後推送 2026-11-04",
+     "detail": "⭐ 28339｜fork 2122｜語言 Python｜建立 2025-12-16｜最後推送 2026-11-04",
      "evidence": ""
     },
     {
@@ -10334,7 +10327,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 46 天內有更新",
+     "title": "最近 47 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-11-04"
     }
@@ -10345,8 +10338,8 @@
    "verdict": "🟢 未發現明顯風險",
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "Automate browser based workflows with AI",
-   "stars": 23724,
-   "pushed": "2026-12-20",
+   "stars": 23734,
+   "pushed": "2026-12-22",
    "lang": "Python",
    "profile": "desktop",
    "profile_zh": "桌面／終端控制",
@@ -10387,7 +10380,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 23724｜fork 2285｜語言 Python｜建立 2024-02-28｜最後推送 2026-12-20",
+     "detail": "⭐ 23734｜fork 2287｜語言 Python｜建立 2024-02-28｜最後推送 2026-12-22",
      "evidence": ""
     },
     {
@@ -10416,7 +10409,7 @@
      "severity": "INFO",
      "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-20"
+     "evidence": "最後推送 2026-12-22"
     }
    ]
   },
@@ -10425,8 +10418,8 @@
    "verdict": "🟢 未發現明顯風險",
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "YC (S26) | Screenpipe finds the work worth automating | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.",
-   "stars": 22824,
-   "pushed": "2026-12-19",
+   "stars": 22832,
+   "pushed": "2026-12-22",
    "lang": "Rust",
    "profile": "docs",
    "profile_zh": "文件／知識檢索",
@@ -10460,7 +10453,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 22824｜fork 2350｜語言 Rust｜建立 2024-06-19｜最後推送 2026-12-19",
+     "detail": "⭐ 22832｜fork 2351｜語言 Rust｜建立 2024-06-19｜最後推送 2026-12-22",
      "evidence": ""
     },
     {
@@ -10487,9 +10480,9 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 2 天內有更新",
+     "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-19"
+     "evidence": "最後推送 2026-12-22"
     }
    ]
   },
@@ -10498,8 +10491,8 @@
    "verdict": "🟢 未發現明顯風險",
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "The Apify MCP server enables your AI agents to extract data from social media, search engines, maps, e-commerce sites, or any other website using thousands of ready-made scrapers, crawlers, and automation tools available on the Apify Store.",
-   "stars": 21755,
-   "pushed": "2026-12-18",
+   "stars": 21927,
+   "pushed": "2026-12-21",
    "lang": "TypeScript",
    "profile": "browser",
    "profile_zh": "瀏覽器／網頁自動化",
@@ -10558,7 +10551,7 @@
     {
      "check": "維護",
      "severity": "LOW",
-     "title": "未處理 issue 偏多（289 則）",
+     "title": "未處理 issue 偏多（287 則）",
      "detail": "可能代表維護者回應不及，遇到問題時求助無門。",
      "evidence": ""
     },
@@ -10573,7 +10566,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 21755｜fork 558｜語言 TypeScript｜建立 2025-01-02｜最後推送 2026-12-18",
+     "detail": "⭐ 21927｜fork 561｜語言 TypeScript｜建立 2025-01-02｜最後推送 2026-12-21",
      "evidence": ""
     },
     {
@@ -10607,9 +10600,9 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 2 天內有更新",
+     "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-18"
+     "evidence": "最後推送 2026-12-21"
     }
    ]
   },
@@ -10618,8 +10611,8 @@
    "verdict": "🟢 未發現明顯風險",
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "Secure environments for developers and their agents",
-   "stars": 17689,
-   "pushed": "2026-12-21",
+   "stars": 17701,
+   "pushed": "2026-12-22",
    "lang": "Go",
    "profile": "code",
    "profile_zh": "程式碼／版控工具",
@@ -10645,7 +10638,7 @@
     {
      "check": "維護",
      "severity": "LOW",
-     "title": "未處理 issue 偏多（786 則）",
+     "title": "未處理 issue 偏多（749 則）",
      "detail": "可能代表維護者回應不及，遇到問題時求助無門。",
      "evidence": ""
     },
@@ -10660,7 +10653,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 17689｜fork 1727｜語言 Go｜建立 2021-12-22｜最後推送 2026-12-21",
+     "detail": "⭐ 17701｜fork 1729｜語言 Go｜建立 2021-12-22｜最後推送 2026-12-22",
      "evidence": ""
     },
     {
@@ -10689,7 +10682,7 @@
      "severity": "INFO",
      "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-21"
+     "evidence": "最後推送 2026-12-22"
     }
    ]
   },
@@ -10698,8 +10691,8 @@
    "verdict": "🟢 未發現明顯風險",
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "MCP Toolbox for Databases is an open source MCP server for databases.",
-   "stars": 17315,
-   "pushed": "2026-12-19",
+   "stars": 17320,
+   "pushed": "2026-12-22",
    "lang": "Go",
    "profile": "devtool",
    "profile_zh": "開發框架／工具鏈",
@@ -10725,7 +10718,7 @@
     {
      "check": "維護",
      "severity": "LOW",
-     "title": "未處理 issue 偏多（479 則）",
+     "title": "未處理 issue 偏多（482 則）",
      "detail": "可能代表維護者回應不及，遇到問題時求助無門。",
      "evidence": ""
     },
@@ -10740,7 +10733,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 17315｜fork 1868｜語言 Go｜建立 2024-06-07｜最後推送 2026-12-19",
+     "detail": "⭐ 17320｜fork 1868｜語言 Go｜建立 2024-06-07｜最後推送 2026-12-22",
      "evidence": ""
     },
     {
@@ -10767,9 +10760,9 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 1 天內有更新",
+     "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-19"
+     "evidence": "最後推送 2026-12-22"
     }
    ]
   },
@@ -10778,7 +10771,7 @@
    "verdict": "🟢 未發現明顯風險",
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "MCP server to provide Figma layout information to AI coding agents like Cursor",
-   "stars": 16464,
+   "stars": 16470,
    "pushed": "2026-12-20",
    "lang": "TypeScript",
    "profile": "devtool",
@@ -10847,7 +10840,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 16464｜fork 1316｜語言 TypeScript｜建立 2025-02-13｜最後推送 2026-12-20",
+     "detail": "⭐ 16470｜fork 1317｜語言 TypeScript｜建立 2025-02-13｜最後推送 2026-12-20",
      "evidence": ""
     },
     {
@@ -10881,7 +10874,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 1 天內有更新",
+     "title": "最近 2 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-12-20"
     }
@@ -10892,7 +10885,7 @@
    "verdict": "🟢 未發現明顯風險",
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "MCP Server for Computer Use in Windows",
-   "stars": 13112,
+   "stars": 13137,
    "pushed": "2026-12-14",
    "lang": "Python",
    "profile": "desktop",
@@ -10954,7 +10947,7 @@
     {
      "check": "維護",
      "severity": "LOW",
-     "title": "未處理 issue 偏多（66 則）",
+     "title": "未處理 issue 偏多（73 則）",
      "detail": "可能代表維護者回應不及，遇到問題時求助無門。",
      "evidence": ""
     },
@@ -10969,7 +10962,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 13112｜fork 1400｜語言 Python｜建立 2025-05-13｜最後推送 2026-12-14",
+     "detail": "⭐ 13137｜fork 1403｜語言 Python｜建立 2025-05-13｜最後推送 2026-12-14",
      "evidence": ""
     },
     {
@@ -11003,7 +10996,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 6 天內有更新",
+     "title": "最近 7 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-12-14"
     }
@@ -11014,7 +11007,7 @@
    "verdict": "🟢 未發現明顯風險",
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "MCP Server for Ghidra",
-   "stars": 12358,
+   "stars": 12369,
    "pushed": "2026-10-10",
    "lang": "Java",
    "profile": "code",
@@ -11084,7 +11077,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 12358｜fork 1368｜語言 Java｜建立 2025-03-23｜最後推送 2026-10-10",
+     "detail": "⭐ 12369｜fork 1371｜語言 Java｜建立 2025-03-23｜最後推送 2026-10-10",
      "evidence": ""
     },
     {
@@ -11125,7 +11118,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 71 天內有更新",
+     "title": "最近 72 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-10-10"
     }
@@ -11136,8 +11129,8 @@
    "verdict": "🟢 未發現明顯風險",
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "eBPF-powered network observability for Kubernetes. Indexes L4/L7 traffic with full K8s context, decrypts TLS without keys. Queryable by AI agents via MCP and humans via dashboard.",
-   "stars": 12176,
-   "pushed": "2026-12-20",
+   "stars": 12178,
+   "pushed": "2026-12-21",
    "lang": "Go",
    "profile": "code",
    "profile_zh": "程式碼／版控工具",
@@ -11153,7 +11146,7 @@
    ],
    "pub": "GitHub 帳號驗證",
    "pub_kind": "github",
-   "files": 160,
+   "files": 164,
    "crit": 0,
    "high": 0,
    "med": 1,
@@ -11163,14 +11156,14 @@
     {
      "check": "權限",
      "severity": "MEDIUM",
-     "title": "會連往 18 個外部主機",
+     "title": "會連往 26 個外部主機",
      "detail": "確認這些連線是功能必需的，而不是把你的資料送到第三方。",
-     "evidence": "acme-v02.api.letsencrypt.org、api.kubeshark.com、charts.jetstack.io、dex.example.com、docs.github.com、first.example.com、gh.io、golang.org、helm.kubeshark.com、idp.example.com…"
+     "evidence": "HUB.example、acme-v02.api.letsencrypt.org、api.kubeshark.com、charts.jetstack.io、child.hub.example、dex.example.com、docs.github.com、evil.example、first.example.com、gh.io…"
     },
     {
      "check": "維護",
      "severity": "LOW",
-     "title": "未處理 issue 偏多（149 則）",
+     "title": "未處理 issue 偏多（145 則）",
      "detail": "可能代表維護者回應不及，遇到問題時求助無門。",
      "evidence": ""
     },
@@ -11185,7 +11178,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 12176｜fork 563｜語言 Go｜建立 2021-04-19｜最後推送 2026-12-20",
+     "detail": "⭐ 12178｜fork 563｜語言 Go｜建立 2021-04-19｜最後推送 2026-12-21",
      "evidence": ""
     },
     {
@@ -11219,9 +11212,9 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 0 天內有更新",
+     "title": "最近 1 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-20"
+     "evidence": "最後推送 2026-12-21"
     }
    ]
   },
@@ -11230,7 +11223,7 @@
    "verdict": "🟢 未發現明顯風險",
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "Open-source mobile automation framework for Android and iOS. Use Python, the CLI, or MCP to control local devices and emulators or automate workflows across cloud phone fleets. Run mobile tests and phone benchmarks, and let AI agents control phones. 🤖",
-   "stars": 10422,
+   "stars": 10442,
    "pushed": "2026-12-20",
    "lang": "Python",
    "profile": "desktop",
@@ -11300,7 +11293,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 10422｜fork 1145｜語言 Python｜建立 2025-04-12｜最後推送 2026-12-20",
+     "detail": "⭐ 10442｜fork 1147｜語言 Python｜建立 2025-04-12｜最後推送 2026-12-20",
      "evidence": ""
     },
     {
@@ -11334,7 +11327,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 0 天內有更新",
+     "title": "最近 2 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-12-20"
     }
@@ -11345,8 +11338,8 @@
    "verdict": "🟢 未發現明顯風險",
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "Open source MCP Servers for AWS",
-   "stars": 10046,
-   "pushed": "2026-12-18",
+   "stars": 10054,
+   "pushed": "2026-12-21",
    "lang": "Python",
    "profile": "cloud",
    "profile_zh": "雲端服務串接",
@@ -11400,7 +11393,7 @@
     {
      "check": "維護",
      "severity": "LOW",
-     "title": "未處理 issue 偏多（364 則）",
+     "title": "未處理 issue 偏多（368 則）",
      "detail": "可能代表維護者回應不及，遇到問題時求助無門。",
      "evidence": ""
     },
@@ -11408,7 +11401,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 10046｜fork 1965｜語言 Python｜建立 2025-03-21｜最後推送 2026-12-18",
+     "detail": "⭐ 10054｜fork 1970｜語言 Python｜建立 2025-03-21｜最後推送 2026-12-21",
      "evidence": ""
     },
     {
@@ -11442,9 +11435,9 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 2 天內有更新",
+     "title": "最近 1 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-18"
+     "evidence": "最後推送 2026-12-21"
     }
    ]
   },
@@ -11453,8 +11446,8 @@
    "verdict": "🟢 未發現明顯風險",
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "Open source index for coding agents. Up to 99% fewer files opened, plus the callers, tests, history, performance and production errors behind every function.",
-   "stars": 8658,
-   "pushed": "2026-12-20",
+   "stars": 8667,
+   "pushed": "2026-12-21",
    "lang": "Python",
    "profile": "code",
    "profile_zh": "程式碼／版控工具",
@@ -11470,7 +11463,7 @@
    ],
    "pub": "網域驗證",
    "pub_kind": "domain",
-   "files": 471,
+   "files": 472,
    "crit": 0,
    "high": 0,
    "med": 1,
@@ -11480,7 +11473,7 @@
     {
      "check": "權限",
      "severity": "MEDIUM",
-     "title": "會連往 20 個外部主機",
+     "title": "會連往 19 個外部主機",
      "detail": "確認這些連線是功能必需的，而不是把你的資料送到第三方。",
      "evidence": "api.repowise.dev、bitbucket.org、code.visualstudio.com、cursor.com、de.sentry.io、developers.openai.com、docs.claude.com、docs.github.com、docs.windsurf.com、glama.ai…"
     },
@@ -11515,7 +11508,7 @@
     {
      "check": "維護",
      "severity": "LOW",
-     "title": "未處理 issue 偏多（482 則）",
+     "title": "未處理 issue 偏多（486 則）",
      "detail": "可能代表維護者回應不及，遇到問題時求助無門。",
      "evidence": ""
     },
@@ -11530,7 +11523,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 8658｜fork 1223｜語言 Python｜建立 2026-03-23｜最後推送 2026-12-20",
+     "detail": "⭐ 8667｜fork 1245｜語言 Python｜建立 2026-03-23｜最後推送 2026-12-21",
      "evidence": ""
     },
     {
@@ -11557,7 +11550,7 @@
     {
      "check": "工具描述投毒",
      "severity": "INFO",
-     "title": "未發現可疑工具描述（已掃描 6 段 description）",
+     "title": "未發現可疑工具描述（已掃描 7 段 description）",
      "detail": "沒有偵測到已知的注入樣式與隱藏字元。這不等於絕對安全，但常見的 tool poisoning 手法都沒有命中。",
      "evidence": ""
     },
@@ -11571,9 +11564,9 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 1 天內有更新",
+     "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-20"
+     "evidence": "最後推送 2026-12-21"
     }
    ]
   },
@@ -11582,7 +11575,7 @@
    "verdict": "🟢 未發現明顯風險",
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "Put an end to code hallucinations! GitMCP is a free, open-source, remote MCP server for any GitHub project",
-   "stars": 8575,
+   "stars": 8581,
    "pushed": "2026-05-08",
    "lang": "TypeScript",
    "profile": "code",
@@ -11680,7 +11673,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 8575｜fork 772｜語言 TypeScript｜建立 2025-03-29｜最後推送 2026-05-08",
+     "detail": "⭐ 8581｜fork 771｜語言 TypeScript｜建立 2025-03-29｜最後推送 2026-05-08",
      "evidence": ""
     },
     {
@@ -11711,8 +11704,8 @@
    "verdict": "🟢 未發現明顯風險",
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "Official Firecrawl MCP server, the context API for AI agents: search, scrape, and interact with the web, plus parse, crawl, map, Agent and Monitor, from any MCP client.",
-   "stars": 8110,
-   "pushed": "2026-12-20",
+   "stars": 8123,
+   "pushed": "2026-12-22",
    "lang": "JavaScript",
    "profile": "browser",
    "profile_zh": "瀏覽器／網頁自動化",
@@ -11728,7 +11721,7 @@
    ],
    "pub": "GitHub 帳號驗證",
    "pub_kind": "github",
-   "files": 157,
+   "files": 159,
    "crit": 0,
    "high": 0,
    "med": 2,
@@ -11780,7 +11773,7 @@
     {
      "check": "維護",
      "severity": "LOW",
-     "title": "未處理 issue 偏多（221 則）",
+     "title": "未處理 issue 偏多（224 則）",
      "detail": "可能代表維護者回應不及，遇到問題時求助無門。",
      "evidence": ""
     },
@@ -11795,7 +11788,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 8110｜fork 980｜語言 JavaScript｜建立 2024-12-06｜最後推送 2026-12-20",
+     "detail": "⭐ 8123｜fork 980｜語言 JavaScript｜建立 2024-12-06｜最後推送 2026-12-22",
      "evidence": ""
     },
     {
@@ -11815,7 +11808,7 @@
     {
      "check": "工具描述投毒",
      "severity": "INFO",
-     "title": "未發現可疑工具描述（已掃描 65 段 description）",
+     "title": "未發現可疑工具描述（已掃描 66 段 description）",
      "detail": "沒有偵測到已知的注入樣式與隱藏字元。這不等於絕對安全，但常見的 tool poisoning 手法都沒有命中。",
      "evidence": ""
     },
@@ -11831,7 +11824,7 @@
      "severity": "INFO",
      "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-20"
+     "evidence": "最後推送 2026-12-22"
     }
    ]
   },
@@ -11840,8 +11833,8 @@
    "verdict": "🟢 未發現明顯風險",
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": " Sui, a next-generation smart contract platform with high throughput, low latency, and an asset-oriented programming model powered by the Move programming language",
-   "stars": 7790,
-   "pushed": "2026-12-20",
+   "stars": 7789,
+   "pushed": "2026-12-22",
    "lang": "Rust",
    "profile": "general",
    "profile_zh": "一般用途（未能明確判定）",
@@ -11865,7 +11858,7 @@
     {
      "check": "維護",
      "severity": "LOW",
-     "title": "未處理 issue 偏多（903 則）",
+     "title": "未處理 issue 偏多（897 則）",
      "detail": "可能代表維護者回應不及，遇到問題時求助無門。",
      "evidence": ""
     },
@@ -11880,7 +11873,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 7790｜fork 11602｜語言 Rust｜建立 2021-11-09｜最後推送 2026-12-20",
+     "detail": "⭐ 7789｜fork 11603｜語言 Rust｜建立 2021-11-09｜最後推送 2026-12-22",
      "evidence": ""
     },
     {
@@ -11909,7 +11902,7 @@
      "severity": "INFO",
      "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-20"
+     "evidence": "最後推送 2026-12-22"
     }
    ]
   },
@@ -11918,7 +11911,7 @@
    "verdict": "🟢 未發現明顯風險",
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "Open-source context retrieval layer for AI agents",
-   "stars": 6541,
+   "stars": 6540,
    "pushed": "2026-06-05",
    "lang": "Python",
    "profile": "devtool",
@@ -11995,7 +11988,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 6541｜fork 816｜語言 Python｜建立 2024-12-24｜最後推送 2026-06-05",
+     "detail": "⭐ 6540｜fork 816｜語言 Python｜建立 2024-12-24｜最後推送 2026-06-05",
      "evidence": ""
     },
     {
@@ -12033,8 +12026,8 @@
    "verdict": "🟢 未發現明顯風險",
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "The go-to web for your AI coding agent — local-first search, fetch, crawl & research over MCP. No API keys, no cloud, $0/query. Public beta.",
-   "stars": 5733,
-   "pushed": "2026-12-20",
+   "stars": 5732,
+   "pushed": "2026-12-21",
    "lang": "TypeScript",
    "profile": "browser",
    "profile_zh": "瀏覽器／網頁自動化",
@@ -12110,7 +12103,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 5733｜fork 496｜語言 TypeScript｜建立 2026-04-12｜最後推送 2026-12-20",
+     "detail": "⭐ 5732｜fork 496｜語言 TypeScript｜建立 2026-04-12｜最後推送 2026-12-21",
      "evidence": ""
     },
     {
@@ -12146,7 +12139,7 @@
      "severity": "INFO",
      "title": "最近 1 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-20"
+     "evidence": "最後推送 2026-12-21"
     }
    ]
   },
@@ -12155,7 +12148,7 @@
    "verdict": "🟢 未發現明顯風險",
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "Exa MCP for web search and web crawling!",
-   "stars": 5360,
+   "stars": 5359,
    "pushed": "2026-12-19",
    "lang": "TypeScript",
    "profile": "browser",
@@ -12218,7 +12211,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 5360｜fork 426｜語言 TypeScript｜建立 2024-11-27｜最後推送 2026-12-19",
+     "detail": "⭐ 5359｜fork 427｜語言 TypeScript｜建立 2024-11-27｜最後推送 2026-12-19",
      "evidence": ""
     },
     {
@@ -12252,7 +12245,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 2 天內有更新",
+     "title": "最近 3 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-12-19"
     }
@@ -12263,8 +12256,8 @@
    "verdict": "🟢 未發現明顯風險",
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "Product specific Cloudflare MCP servers",
-   "stars": 4551,
-   "pushed": "2026-12-18",
+   "stars": 4552,
+   "pushed": "2026-12-21",
    "lang": "TypeScript",
    "profile": "devtool",
    "profile_zh": "開發框架／工具鏈",
@@ -12311,7 +12304,7 @@
     {
      "check": "維護",
      "severity": "LOW",
-     "title": "未處理 issue 偏多（63 則）",
+     "title": "未處理 issue 偏多（66 則）",
      "detail": "可能代表維護者回應不及，遇到問題時求助無門。",
      "evidence": ""
     },
@@ -12326,7 +12319,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 4551｜fork 597｜語言 TypeScript｜建立 2024-11-27｜最後推送 2026-12-18",
+     "detail": "⭐ 4552｜fork 596｜語言 TypeScript｜建立 2024-11-27｜最後推送 2026-12-21",
      "evidence": ""
     },
     {
@@ -12360,9 +12353,9 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 2 天內有更新",
+     "title": "最近 1 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-18"
+     "evidence": "最後推送 2026-12-21"
     }
    ]
   },
@@ -12372,7 +12365,7 @@
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "The Firebase Command Line Tools",
    "stars": 4506,
-   "pushed": "2026-12-20",
+   "pushed": "2026-12-22",
    "lang": "TypeScript",
    "profile": "desktop",
    "profile_zh": "桌面／終端控制",
@@ -12433,7 +12426,7 @@
     {
      "check": "維護",
      "severity": "LOW",
-     "title": "未處理 issue 偏多（1194 則）",
+     "title": "未處理 issue 偏多（1106 則）",
      "detail": "可能代表維護者回應不及，遇到問題時求助無門。",
      "evidence": ""
     },
@@ -12448,7 +12441,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 4506｜fork 1315｜語言 TypeScript｜建立 2013-12-23｜最後推送 2026-12-20",
+     "detail": "⭐ 4506｜fork 1318｜語言 TypeScript｜建立 2013-12-23｜最後推送 2026-12-22",
      "evidence": ""
     },
     {
@@ -12482,9 +12475,9 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 1 天內有更新",
+     "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-20"
+     "evidence": "最後推送 2026-12-22"
     }
    ]
   },
@@ -12590,7 +12583,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 5 天內有更新",
+     "title": "最近 6 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-12-15"
     }
@@ -12678,7 +12671,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 3481｜fork 3635｜語言 TypeScript｜建立 2026-03-31｜最後推送 2026-10-14",
+     "detail": "⭐ 3481｜fork 3636｜語言 TypeScript｜建立 2026-03-31｜最後推送 2026-10-14",
      "evidence": ""
     },
     {
@@ -12712,7 +12705,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 67 天內有更新",
+     "title": "最近 69 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-10-14"
     }
@@ -12827,7 +12820,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 0 天內有更新",
+     "title": "最近 1 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-12-20"
     }
@@ -12838,7 +12831,7 @@
    "verdict": "🟢 未發現明顯風險",
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "Enterprise-grade (40m+ LOC) codebase intelligence, zero-setup, local & private Plugin/Skill/Extension or MCP: hybrid semantic search, polyglot dependency graphs, symbol-level impact analysis & call-flow, interactive HTML viewer, cross-project & branch-aware search, DB/API/infra knowledge. 61% less tokens, 84% fewer calls, 37x faster. Cloud in beta.",
-   "stars": 3401,
+   "stars": 3402,
    "pushed": "2026-12-12",
    "lang": "TypeScript",
    "profile": "code",
@@ -12908,7 +12901,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 3401｜fork 427｜語言 TypeScript｜建立 2026-02-26｜最後推送 2026-12-12",
+     "detail": "⭐ 3402｜fork 427｜語言 TypeScript｜建立 2026-02-26｜最後推送 2026-12-12",
      "evidence": ""
     },
     {
@@ -12942,7 +12935,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 8 天內有更新",
+     "title": "最近 9 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-12-12"
     }
@@ -12953,7 +12946,7 @@
    "verdict": "🟢 未發現明顯風險",
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "A local MCP server for agent literature work. Original-LaTeX section reads, BibTeX from arXiv metadata, and topic watches. Papers stay on disk. Search is optional.",
-   "stars": 3349,
+   "stars": 3350,
    "pushed": "2026-12-11",
    "lang": "Python",
    "profile": "devtool",
@@ -13023,7 +13016,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 3349｜fork 273｜語言 Python｜建立 2024-11-29｜最後推送 2026-12-11",
+     "detail": "⭐ 3350｜fork 275｜語言 Python｜建立 2024-11-29｜最後推送 2026-12-11",
      "evidence": ""
     },
     {
@@ -13057,7 +13050,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 9 天內有更新",
+     "title": "最近 10 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-12-11"
     }
@@ -13068,7 +13061,7 @@
    "verdict": "🟢 未發現明顯風險",
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "Agent skills and an AI-native SwiftUI component library for iOS apps: animations, Metal shaders, charts, components and full-stack modules your coding agent can build from.",
-   "stars": 3302,
+   "stars": 3303,
    "pushed": "2026-11-12",
    "lang": "Swift",
    "profile": "devtool",
@@ -13110,7 +13103,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 3302｜fork 189｜語言 Swift｜建立 2025-12-15｜最後推送 2026-11-12",
+     "detail": "⭐ 3303｜fork 189｜語言 Swift｜建立 2025-12-15｜最後推送 2026-11-12",
      "evidence": ""
     },
     {
@@ -13137,7 +13130,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 39 天內有更新",
+     "title": "最近 40 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-11-12"
     }
@@ -13148,8 +13141,8 @@
    "verdict": "🟢 未發現明顯風險",
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "Connect Supabase to your AI assistants",
-   "stars": 3067,
-   "pushed": "2026-12-18",
+   "stars": 3070,
+   "pushed": "2026-12-21",
    "lang": "TypeScript",
    "profile": "devtool",
    "profile_zh": "開發框架／工具鏈",
@@ -13158,7 +13151,7 @@
    "topics": [],
    "pub": "網域驗證",
    "pub_kind": "domain",
-   "files": 307,
+   "files": 308,
    "crit": 0,
    "high": 0,
    "med": 1,
@@ -13196,7 +13189,7 @@
     {
      "check": "維護",
      "severity": "LOW",
-     "title": "未處理 issue 偏多（132 則）",
+     "title": "未處理 issue 偏多（136 則）",
      "detail": "可能代表維護者回應不及，遇到問題時求助無門。",
      "evidence": ""
     },
@@ -13211,7 +13204,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 3067｜fork 475｜語言 TypeScript｜建立 2024-12-20｜最後推送 2026-12-18",
+     "detail": "⭐ 3070｜fork 477｜語言 TypeScript｜建立 2024-12-20｜最後推送 2026-12-21",
      "evidence": ""
     },
     {
@@ -13245,9 +13238,9 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 2 天內有更新",
+     "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-18"
+     "evidence": "最後推送 2026-12-21"
     }
    ]
   },
@@ -13256,8 +13249,8 @@
    "verdict": "🟢 未發現明顯風險",
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "Read and analyze SEC EDGAR filings in Python. 10-K, 8-K, XBRL financials, Form 3/4/5, 13F, ADV — clean API, well-typed, MIT-licensed.",
-   "stars": 2986,
-   "pushed": "2026-12-20",
+   "stars": 2989,
+   "pushed": "2026-12-21",
    "lang": "Python",
    "profile": "api",
    "profile_zh": "第三方 API 串接",
@@ -13291,7 +13284,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 2986｜fork 562｜語言 Python｜建立 2022-12-24｜最後推送 2026-12-20",
+     "detail": "⭐ 2989｜fork 565｜語言 Python｜建立 2022-12-24｜最後推送 2026-12-21",
      "evidence": ""
     },
     {
@@ -13320,7 +13313,7 @@
      "severity": "INFO",
      "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-20"
+     "evidence": "最後推送 2026-12-21"
     }
    ]
   },
@@ -13330,7 +13323,7 @@
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "Symbol-level code retrieval for AI agents: fetch the function you need, not the whole file. Runs locally. 96.2% fewer tokens per lookup on average than grep-and-read on our 15-lookup benchmark. Works with Claude Code, Cursor, Codex and any MCP client. Free for non-commercial use; commercial use needs a one-time license.",
    "stars": 2916,
-   "pushed": "2026-12-20",
+   "pushed": "2026-12-21",
    "lang": "Python",
    "profile": "code",
    "profile_zh": "程式碼／版控工具",
@@ -13399,7 +13392,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 2916｜fork 381｜語言 Python｜建立 2026-02-09｜最後推送 2026-12-20",
+     "detail": "⭐ 2916｜fork 381｜語言 Python｜建立 2026-02-09｜最後推送 2026-12-21",
      "evidence": ""
     },
     {
@@ -13433,9 +13426,9 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 0 天內有更新",
+     "title": "最近 1 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-20"
+     "evidence": "最後推送 2026-12-21"
     }
    ]
   },
@@ -13444,7 +13437,7 @@
    "verdict": "🟢 未發現明顯風險",
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "Medplum is a healthcare platform that helps you quickly develop high-quality compliant applications.",
-   "stars": 2880,
+   "stars": 2881,
    "pushed": "2026-12-21",
    "lang": "TypeScript",
    "profile": "general",
@@ -13471,7 +13464,7 @@
     {
      "check": "維護",
      "severity": "LOW",
-     "title": "未處理 issue 偏多（828 則）",
+     "title": "未處理 issue 偏多（821 則）",
      "detail": "可能代表維護者回應不及，遇到問題時求助無門。",
      "evidence": ""
     },
@@ -13486,7 +13479,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 2880｜fork 1066｜語言 TypeScript｜建立 2021-04-21｜最後推送 2026-12-21",
+     "detail": "⭐ 2881｜fork 1067｜語言 TypeScript｜建立 2021-04-21｜最後推送 2026-12-21",
      "evidence": ""
     },
     {
@@ -13525,7 +13518,7 @@
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "React data visualization library for streaming, networks, and AI-assisted development",
    "stars": 2721,
-   "pushed": "2026-12-21",
+   "pushed": "2026-12-22",
    "lang": "TypeScript",
    "profile": "devtool",
    "profile_zh": "開發框架／工具鏈",
@@ -13586,7 +13579,7 @@
     {
      "check": "維護",
      "severity": "LOW",
-     "title": "未處理 issue 偏多（177 則）",
+     "title": "未處理 issue 偏多（182 則）",
      "detail": "可能代表維護者回應不及，遇到問題時求助無門。",
      "evidence": ""
     },
@@ -13601,7 +13594,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 2721｜fork 142｜語言 TypeScript｜建立 2017-03-16｜最後推送 2026-12-21",
+     "detail": "⭐ 2721｜fork 142｜語言 TypeScript｜建立 2017-03-16｜最後推送 2026-12-22",
      "evidence": ""
     },
     {
@@ -13637,7 +13630,7 @@
      "severity": "INFO",
      "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-21"
+     "evidence": "最後推送 2026-12-22"
     }
    ]
   },
@@ -13646,7 +13639,7 @@
    "verdict": "🟢 未發現明顯風險",
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "A guide on how to use the Figma MCP server",
-   "stars": 2648,
+   "stars": 2651,
    "pushed": "2026-12-17",
    "lang": "Python",
    "profile": "devtool",
@@ -13702,7 +13695,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 2648｜fork 260｜語言 Python｜建立 2025-08-05｜最後推送 2026-12-17",
+     "detail": "⭐ 2651｜fork 254｜語言 Python｜建立 2025-08-05｜最後推送 2026-12-17",
      "evidence": ""
     },
     {
@@ -13736,7 +13729,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 3 天內有更新",
+     "title": "最近 4 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-12-17"
     }
@@ -13851,7 +13844,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 94 天內有更新",
+     "title": "最近 95 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-09-17"
     }
@@ -13862,7 +13855,7 @@
    "verdict": "🟢 未發現明顯風險",
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "Production ready MCP server with real-time search, extract, map & crawl.",
-   "stars": 2538,
+   "stars": 2542,
    "pushed": "2026-12-12",
    "lang": "TypeScript",
    "profile": "browser",
@@ -13910,7 +13903,7 @@
     {
      "check": "維護",
      "severity": "LOW",
-     "title": "未處理 issue 偏多（64 則）",
+     "title": "未處理 issue 偏多（65 則）",
      "detail": "可能代表維護者回應不及，遇到問題時求助無門。",
      "evidence": ""
     },
@@ -13925,7 +13918,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 2538｜fork 313｜語言 TypeScript｜建立 2025-01-27｜最後推送 2026-12-12",
+     "detail": "⭐ 2542｜fork 313｜語言 TypeScript｜建立 2025-01-27｜最後推送 2026-12-12",
      "evidence": ""
     },
     {
@@ -13959,9 +13952,117 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 8 天內有更新",
+     "title": "最近 9 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-12-12"
+    }
+   ]
+  },
+  {
+   "slug": "containers/kubernetes-mcp-server",
+   "verdict": "🟢 未發現明顯風險",
+   "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
+   "desc": "Model Context Protocol (MCP) server for Kubernetes and OpenShift",
+   "stars": 2348,
+   "pushed": "2026-12-22",
+   "lang": "Go",
+   "profile": "cloud",
+   "profile_zh": "雲端服務串接",
+   "domain": "infra",
+   "domain_zh": "基礎設施與維運",
+   "topics": [
+    "containers",
+    "context",
+    "kubernetes",
+    "kubernetes-mcp",
+    "mcp",
+    "model"
+   ],
+   "pub": "GitHub 帳號驗證",
+   "pub_kind": "github",
+   "files": 404,
+   "crit": 0,
+   "high": 0,
+   "med": 1,
+   "poison": 0,
+   "top": "—",
+   "findings": [
+    {
+     "check": "權限",
+     "severity": "MEDIUM",
+     "title": "會連往 12 個外部主機",
+     "detail": "確認這些連線是功能必需的，而不是把你的資料送到第三方。",
+     "evidence": "docs.npmjs.com、gateway-api.sigs.k8s.io、helm.sh、istio.io、keycloak.keycloak.svc、kiali.io、korrel8r.github.io、kubernetes.default.svc、kubernetes.io、kubevirt.io…"
+    },
+    {
+     "check": "權限",
+     "severity": "LOW",
+     "title": "會讀寫本機檔案（符合宣稱用途）",
+     "detail": "確認它存取的路徑範圍，避免它能讀到憑證、金鑰或私人文件。「雲端服務串接」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。",
+     "evidence": ".github/workflows/mcpchecker-report.yaml"
+    },
+    {
+     "check": "權限",
+     "severity": "LOW",
+     "title": "會讀取環境變數（符合宣稱用途）",
+     "detail": "環境變數常存放 API 金鑰。確認它只讀自己需要的那幾個。「雲端服務串接」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。",
+     "evidence": ".github/workflows/mcpchecker-report.yaml"
+    },
+    {
+     "check": "維護",
+     "severity": "LOW",
+     "title": "未處理 issue 偏多（134 則）",
+     "detail": "可能代表維護者回應不及，遇到問題時求助無門。",
+     "evidence": ""
+    },
+    {
+     "check": "身分",
+     "severity": "INFO",
+     "title": "官方 registry：GitHub 帳號驗證",
+     "detail": "發布者只證明了自己擁有那個 GitHub 帳號——任何人都能註冊帳號並登錄。這不是負面訊號，但它提供的保證僅止於「有個帳號」。",
+     "evidence": "registry 名稱 io.github.containers/kubernetes-mcp-server"
+    },
+    {
+     "check": "身分",
+     "severity": "INFO",
+     "title": "倉庫基本資料",
+     "detail": "⭐ 2348｜fork 502｜語言 Go｜建立 2025-02-11｜最後推送 2026-12-22",
+     "evidence": ""
+    },
+    {
+     "check": "權限",
+     "severity": "INFO",
+     "title": "判定用途：雲端服務串接",
+     "detail": "以下權限均以此用途為基準判斷是否合理。這類工具預期會用到：讀取環境變數、執行外部指令、讀寫本機檔案、連線外部主機。",
+     "evidence": ""
+    },
+    {
+     "check": "權限",
+     "severity": "INFO",
+     "title": "需要的憑證類設定",
+     "detail": "安裝前先確認這些金鑰的權限範圍，盡量給最小權限、可隨時撤銷的憑證。",
+     "evidence": "API_KEY、PASSWORD、SECRET、TOKEN"
+    },
+    {
+     "check": "工具描述投毒",
+     "severity": "INFO",
+     "title": "未發現可疑工具描述（已掃描 2 段 description）",
+     "detail": "沒有偵測到已知的注入樣式與隱藏字元。這不等於絕對安全，但常見的 tool poisoning 手法都沒有命中。",
+     "evidence": ""
+    },
+    {
+     "check": "代理指令檔",
+     "severity": "INFO",
+     "title": "已掃描 2 個代理指令檔",
+     "detail": "這些檔案會被 AI 客戶端自動讀進模型上下文，內容等同於一段你不會逐字讀、模型卻完全服從的提示詞。即使本次沒有命中，安裝前也值得親自看過。",
+     "evidence": ".agents/skills/toolset-design/SKILL.md（Agent Skill 指令（SKILL.md））、AGENTS.md（Agent 指令（AGENTS.md 慣例））"
+    },
+    {
+     "check": "維護",
+     "severity": "INFO",
+     "title": "最近 0 天內有更新",
+     "detail": "專案仍在活躍維護中。",
+     "evidence": "最後推送 2026-12-22"
     }
    ]
   },
@@ -13970,8 +14071,8 @@
    "verdict": "🟢 未發現明顯風險",
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "LetsFG | Book the best flights or hotels from Claude, ChatGPT or any AI agent. Don't book before checking here: same hotels often 20% cheaper, every airline in the world, real trip costs. Then we book it for you. MCP server + Developer API.",
-   "stars": 2345,
-   "pushed": "2026-12-20",
+   "stars": 2346,
+   "pushed": "2026-12-21",
    "lang": "Python",
    "profile": "devtool",
    "profile_zh": "開發框架／工具鏈",
@@ -13983,11 +14084,11 @@
     "ai-agents",
     "airline-api",
     "booking",
-    "claude"
+    "chatgpt"
    ],
    "pub": "未登錄 registry",
    "pub_kind": "none",
-   "files": 166,
+   "files": 167,
    "crit": 0,
    "high": 0,
    "med": 1,
@@ -14040,7 +14141,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 2345｜fork 162｜語言 Python｜建立 2026-03-01｜最後推送 2026-12-20",
+     "detail": "⭐ 2346｜fork 162｜語言 Python｜建立 2026-03-01｜最後推送 2026-12-21",
      "evidence": ""
     },
     {
@@ -14069,115 +14170,7 @@
      "severity": "INFO",
      "title": "最近 1 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-20"
-    }
-   ]
-  },
-  {
-   "slug": "containers/kubernetes-mcp-server",
-   "verdict": "🟢 未發現明顯風險",
-   "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
-   "desc": "Model Context Protocol (MCP) server for Kubernetes and OpenShift",
-   "stars": 2344,
-   "pushed": "2026-12-18",
-   "lang": "Go",
-   "profile": "cloud",
-   "profile_zh": "雲端服務串接",
-   "domain": "infra",
-   "domain_zh": "基礎設施與維運",
-   "topics": [
-    "containers",
-    "context",
-    "kubernetes",
-    "kubernetes-mcp",
-    "mcp",
-    "model"
-   ],
-   "pub": "GitHub 帳號驗證",
-   "pub_kind": "github",
-   "files": 404,
-   "crit": 0,
-   "high": 0,
-   "med": 1,
-   "poison": 0,
-   "top": "—",
-   "findings": [
-    {
-     "check": "權限",
-     "severity": "MEDIUM",
-     "title": "會連往 12 個外部主機",
-     "detail": "確認這些連線是功能必需的，而不是把你的資料送到第三方。",
-     "evidence": "docs.npmjs.com、gateway-api.sigs.k8s.io、helm.sh、istio.io、keycloak.keycloak.svc、kiali.io、korrel8r.github.io、kubernetes.default.svc、kubernetes.io、kubevirt.io…"
-    },
-    {
-     "check": "權限",
-     "severity": "LOW",
-     "title": "會讀寫本機檔案（符合宣稱用途）",
-     "detail": "確認它存取的路徑範圍，避免它能讀到憑證、金鑰或私人文件。「雲端服務串接」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。",
-     "evidence": ".github/workflows/mcpchecker-report.yaml"
-    },
-    {
-     "check": "權限",
-     "severity": "LOW",
-     "title": "會讀取環境變數（符合宣稱用途）",
-     "detail": "環境變數常存放 API 金鑰。確認它只讀自己需要的那幾個。「雲端服務串接」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。",
-     "evidence": ".github/workflows/mcpchecker-report.yaml"
-    },
-    {
-     "check": "維護",
-     "severity": "LOW",
-     "title": "未處理 issue 偏多（132 則）",
-     "detail": "可能代表維護者回應不及，遇到問題時求助無門。",
-     "evidence": ""
-    },
-    {
-     "check": "身分",
-     "severity": "INFO",
-     "title": "官方 registry：GitHub 帳號驗證",
-     "detail": "發布者只證明了自己擁有那個 GitHub 帳號——任何人都能註冊帳號並登錄。這不是負面訊號，但它提供的保證僅止於「有個帳號」。",
-     "evidence": "registry 名稱 io.github.containers/kubernetes-mcp-server"
-    },
-    {
-     "check": "身分",
-     "severity": "INFO",
-     "title": "倉庫基本資料",
-     "detail": "⭐ 2344｜fork 502｜語言 Go｜建立 2025-02-11｜最後推送 2026-12-18",
-     "evidence": ""
-    },
-    {
-     "check": "權限",
-     "severity": "INFO",
-     "title": "判定用途：雲端服務串接",
-     "detail": "以下權限均以此用途為基準判斷是否合理。這類工具預期會用到：讀取環境變數、執行外部指令、讀寫本機檔案、連線外部主機。",
-     "evidence": ""
-    },
-    {
-     "check": "權限",
-     "severity": "INFO",
-     "title": "需要的憑證類設定",
-     "detail": "安裝前先確認這些金鑰的權限範圍，盡量給最小權限、可隨時撤銷的憑證。",
-     "evidence": "API_KEY、PASSWORD、SECRET、TOKEN"
-    },
-    {
-     "check": "工具描述投毒",
-     "severity": "INFO",
-     "title": "未發現可疑工具描述（已掃描 2 段 description）",
-     "detail": "沒有偵測到已知的注入樣式與隱藏字元。這不等於絕對安全，但常見的 tool poisoning 手法都沒有命中。",
-     "evidence": ""
-    },
-    {
-     "check": "代理指令檔",
-     "severity": "INFO",
-     "title": "已掃描 2 個代理指令檔",
-     "detail": "這些檔案會被 AI 客戶端自動讀進模型上下文，內容等同於一段你不會逐字讀、模型卻完全服從的提示詞。即使本次沒有命中，安裝前也值得親自看過。",
-     "evidence": ".agents/skills/toolset-design/SKILL.md（Agent Skill 指令（SKILL.md））、AGENTS.md（Agent 指令（AGENTS.md 慣例））"
-    },
-    {
-     "check": "維護",
-     "severity": "INFO",
-     "title": "最近 2 天內有更新",
-     "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-18"
+     "evidence": "最後推送 2026-12-21"
     }
    ]
   },
@@ -14186,7 +14179,7 @@
    "verdict": "🟢 未發現明顯風險",
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "Official Microsoft Learn MCP Server and CLI tool – powering LLMs and AI agents with real-time, trusted Microsoft docs & code samples.",
-   "stars": 2060,
+   "stars": 2063,
    "pushed": "2026-12-17",
    "lang": "TypeScript",
    "profile": "browser",
@@ -14235,7 +14228,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 2060｜fork 304｜語言 TypeScript｜建立 2025-06-09｜最後推送 2026-12-17",
+     "detail": "⭐ 2063｜fork 304｜語言 TypeScript｜建立 2025-06-09｜最後推送 2026-12-17",
      "evidence": ""
     },
     {
@@ -14269,7 +14262,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 4 天內有更新",
+     "title": "最近 5 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-12-17"
     }
@@ -14384,7 +14377,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 0 天內有更新",
+     "title": "最近 1 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-12-20"
     }
@@ -14396,7 +14389,7 @@
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "☸️ The Testing Platform for the agentic SDLC",
    "stars": 1694,
-   "pushed": "2026-12-20",
+   "pushed": "2026-12-21",
    "lang": "Go",
    "profile": "cloud",
    "profile_zh": "雲端服務串接",
@@ -14422,7 +14415,7 @@
     {
      "check": "維護",
      "severity": "LOW",
-     "title": "未處理 issue 偏多（58 則）",
+     "title": "未處理 issue 偏多（60 則）",
      "detail": "可能代表維護者回應不及，遇到問題時求助無門。",
      "evidence": ""
     },
@@ -14437,7 +14430,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 1694｜fork 189｜語言 Go｜建立 2021-07-01｜最後推送 2026-12-20",
+     "detail": "⭐ 1694｜fork 189｜語言 Go｜建立 2021-07-01｜最後推送 2026-12-21",
      "evidence": ""
     },
     {
@@ -14466,7 +14459,7 @@
      "severity": "INFO",
      "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-20"
+     "evidence": "最後推送 2026-12-21"
     }
    ]
   },
@@ -14475,8 +14468,8 @@
    "verdict": "🟢 未發現明顯風險",
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "Connect AI models like Claude & GPT with robots using MCP and ROS.",
-   "stars": 1596,
-   "pushed": "2026-12-20",
+   "stars": 1604,
+   "pushed": "2026-12-21",
    "lang": "Python",
    "profile": "devtool",
    "profile_zh": "開發框架／工具鏈",
@@ -14552,7 +14545,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 1596｜fork 230｜語言 Python｜建立 2025-04-11｜最後推送 2026-12-20",
+     "detail": "⭐ 1604｜fork 231｜語言 Python｜建立 2025-04-11｜最後推送 2026-12-21",
      "evidence": ""
     },
     {
@@ -14588,7 +14581,7 @@
      "severity": "INFO",
      "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-20"
+     "evidence": "最後推送 2026-12-21"
     }
    ]
   },
@@ -14597,8 +14590,8 @@
    "verdict": "🟢 未發現明顯風險",
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "The Terraform MCP Server provides seamless integration with Terraform ecosystem, enabling advanced automation and interaction capabilities for Infrastructure as Code (IaC) development.",
-   "stars": 1572,
-   "pushed": "2026-12-17",
+   "stars": 1574,
+   "pushed": "2026-12-21",
    "lang": "Go",
    "profile": "desktop",
    "profile_zh": "桌面／終端控制",
@@ -14646,7 +14639,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 1572｜fork 208｜語言 Go｜建立 2025-04-19｜最後推送 2026-12-17",
+     "detail": "⭐ 1574｜fork 208｜語言 Go｜建立 2025-04-19｜最後推送 2026-12-21",
      "evidence": ""
     },
     {
@@ -14680,9 +14673,9 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 4 天內有更新",
+     "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-17"
+     "evidence": "最後推送 2026-12-21"
     }
    ]
   },
@@ -14732,7 +14725,7 @@
     {
      "check": "維護",
      "severity": "LOW",
-     "title": "未處理 issue 偏多（1356 則）",
+     "title": "未處理 issue 偏多（1354 則）",
      "detail": "可能代表維護者回應不及，遇到問題時求助無門。",
      "evidence": ""
     },
@@ -14781,7 +14774,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 11 天內有更新",
+     "title": "最近 12 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-12-09"
     }
@@ -14793,7 +14786,7 @@
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "Nx Console is the user interface for Nx & Lerna.",
    "stars": 1419,
-   "pushed": "2026-12-18",
+   "pushed": "2026-12-21",
    "lang": "TypeScript",
    "profile": "general",
    "profile_zh": "一般用途（未能明確判定）",
@@ -14820,7 +14813,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 1419｜fork 248｜語言 TypeScript｜建立 2018-06-18｜最後推送 2026-12-18",
+     "detail": "⭐ 1419｜fork 248｜語言 TypeScript｜建立 2018-06-18｜最後推送 2026-12-21",
      "evidence": ""
     },
     {
@@ -14847,9 +14840,9 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 3 天內有更新",
+     "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-18"
+     "evidence": "最後推送 2026-12-21"
     }
    ]
   },
@@ -14859,7 +14852,7 @@
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "Declarative 3D & AR for Jetpack Compose (Filament + ARCore), Web & Compose Multiplatform. Open source, Apache 2.0.",
    "stars": 1404,
-   "pushed": "2026-12-20",
+   "pushed": "2026-12-21",
    "lang": "Kotlin",
    "profile": "general",
    "profile_zh": "一般用途（未能明確判定）",
@@ -14885,7 +14878,7 @@
     {
      "check": "維護",
      "severity": "LOW",
-     "title": "未處理 issue 偏多（112 則）",
+     "title": "未處理 issue 偏多（119 則）",
      "detail": "可能代表維護者回應不及，遇到問題時求助無門。",
      "evidence": ""
     },
@@ -14900,7 +14893,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 1404｜fork 254｜語言 Kotlin｜建立 2021-11-09｜最後推送 2026-12-20",
+     "detail": "⭐ 1404｜fork 253｜語言 Kotlin｜建立 2021-11-09｜最後推送 2026-12-21",
      "evidence": ""
     },
     {
@@ -14929,7 +14922,7 @@
      "severity": "INFO",
      "title": "最近 1 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-20"
+     "evidence": "最後推送 2026-12-21"
     }
    ]
   },
@@ -14938,7 +14931,7 @@
    "verdict": "🟢 未發現明顯風險",
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "Build your HUMAN.md.",
-   "stars": 1302,
+   "stars": 1303,
    "pushed": "2026-10-16",
    "lang": "Python",
    "profile": "devtool",
@@ -15015,7 +15008,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 1302｜fork 85｜語言 Python｜建立 2026-07-10｜最後推送 2026-10-16",
+     "detail": "⭐ 1303｜fork 85｜語言 Python｜建立 2026-07-10｜最後推送 2026-10-16",
      "evidence": ""
     },
     {
@@ -15049,7 +15042,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 65 天內有更新",
+     "title": "最近 66 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-10-16"
     }
@@ -15061,7 +15054,7 @@
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "Give your AI agent a 3D body: text or photo to rigged GLB avatars and 3D models through a free MCP server and Claude Code plugin, a one-tag Three.js embed, an LLM brain and a Solana wallet.",
    "stars": 311,
-   "pushed": "2026-12-20",
+   "pushed": "2026-12-22",
    "lang": "JavaScript",
    "profile": "general",
    "profile_zh": "一般用途（未能明確判定）",
@@ -15095,7 +15088,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 311｜fork 92｜語言 JavaScript｜建立 2026-01-08｜最後推送 2026-12-20",
+     "detail": "⭐ 311｜fork 92｜語言 JavaScript｜建立 2026-01-08｜最後推送 2026-12-22",
      "evidence": ""
     },
     {
@@ -15124,7 +15117,7 @@
      "severity": "INFO",
      "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-20"
+     "evidence": "最後推送 2026-12-22"
     }
    ]
   },
@@ -15230,7 +15223,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 37 天內有更新",
+     "title": "最近 38 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-11-13"
     }
@@ -15242,7 +15235,7 @@
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "Notion MCP server with token auth: connect Claude Code, Claude Desktop, Cursor, VS Code and Codex to Notion pages, databases, comments and files. 3 tools, 94% less context than the official server, works on any plan, runs headless.",
    "stars": 186,
-   "pushed": "2026-12-20",
+   "pushed": "2026-12-21",
    "lang": "TypeScript",
    "profile": "browser",
    "profile_zh": "瀏覽器／網頁自動化",
@@ -15318,7 +15311,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 186｜fork 44｜語言 TypeScript｜建立 2025-03-18｜最後推送 2026-12-20",
+     "detail": "⭐ 186｜fork 44｜語言 TypeScript｜建立 2025-03-18｜最後推送 2026-12-21",
      "evidence": ""
     },
     {
@@ -15354,7 +15347,7 @@
      "severity": "INFO",
      "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-20"
+     "evidence": "最後推送 2026-12-21"
     }
    ]
   },
@@ -15363,8 +15356,8 @@
    "verdict": "🟢 未發現明顯風險",
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "Email MCP server with full IMAP + SMTP support — read, search, send, manage, and organize email from any AI assistant via the Model Context Protocol",
-   "stars": 185,
-   "pushed": "2026-11-16",
+   "stars": 186,
+   "pushed": "2026-12-21",
    "lang": "TypeScript",
    "profile": "devtool",
    "profile_zh": "開發框架／工具鏈",
@@ -15447,7 +15440,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 185｜fork 80｜語言 TypeScript｜建立 2026-02-18｜最後推送 2026-11-16",
+     "detail": "⭐ 186｜fork 80｜語言 TypeScript｜建立 2026-02-18｜最後推送 2026-12-21",
      "evidence": ""
     },
     {
@@ -15481,9 +15474,9 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 34 天內有更新",
+     "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-11-16"
+     "evidence": "最後推送 2026-12-21"
     }
    ]
   },
@@ -15492,7 +15485,7 @@
    "verdict": "🟢 未發現明顯風險",
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "Indian stock market MCP server for NSE & BSE — 62 tools (69 with aliases) for about 8,000 stocks: live quotes, financials, technicals, 346-ratio screener, FII/DII flows, option chains & IV, filings, IPOs & portfolio. Remote (OAuth) or npx. Works with Claude, ChatGPT, Cursor, VS Code, Codex & Gemini CLI",
-   "stars": 159,
+   "stars": 160,
    "pushed": "2026-11-25",
    "lang": "TypeScript",
    "profile": "devtool",
@@ -15548,7 +15541,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 159｜fork 35｜語言 TypeScript｜建立 2026-03-29｜最後推送 2026-11-25",
+     "detail": "⭐ 160｜fork 35｜語言 TypeScript｜建立 2026-03-29｜最後推送 2026-11-25",
      "evidence": ""
     },
     {
@@ -15582,7 +15575,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 26 天內有更新",
+     "title": "最近 27 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-11-25"
     }
@@ -15667,7 +15660,7 @@
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "Official Norman Finance MCP server for ChatGPT, Claude and other assistants. Find missing receipts, manage invoices, check DATEV and ELSTER workflows in Germany, and review KSeF and JPK in Poland.",
    "stars": 67,
-   "pushed": "2026-12-20",
+   "pushed": "2026-12-21",
    "lang": "",
    "profile": "filesystem",
    "profile_zh": "檔案系統存取",
@@ -15683,7 +15676,7 @@
    ],
    "pub": "網域驗證",
    "pub_kind": "domain",
-   "files": 88,
+   "files": 89,
    "crit": 0,
    "high": 0,
    "med": 1,
@@ -15708,7 +15701,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 67｜fork 13｜語言 未標示｜建立 2025-04-16｜最後推送 2026-12-20",
+     "detail": "⭐ 67｜fork 13｜語言 未標示｜建立 2025-04-16｜最後推送 2026-12-21",
      "evidence": ""
     },
     {
@@ -15728,7 +15721,7 @@
     {
      "check": "代理指令檔",
      "severity": "INFO",
-     "title": "已掃描 59 個代理指令檔",
+     "title": "已掃描 60 個代理指令檔",
      "detail": "這些檔案會被 AI 客戶端自動讀進模型上下文，內容等同於一段你不會逐字讀、模型卻完全服從的提示詞。即使本次沒有命中，安裝前也值得親自看過。",
      "evidence": "GEMINI.md（Gemini CLI 指令）、skills/accounting-cutover/SKILL.md（Agent Skill 指令（SKILL.md））、skills/approve-bills/SKILL.md（Agent Skill 指令（SKILL.md））、skills/automation-setup/SKILL.md（Agent Skill 指令（SKILL.md））、skills/bookkeeping-bot-run/SKILL.md（Agent Skill 指令（SKILL.md））、skills/bookkeeping-rules/SKILL.md（Agent Skill 指令（SKILL.md））…"
     },
@@ -15737,7 +15730,7 @@
      "severity": "INFO",
      "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-20"
+     "evidence": "最後推送 2026-12-21"
     }
    ]
   },
@@ -15850,7 +15843,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 0 天內有更新",
+     "title": "最近 1 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-12-21"
     }
@@ -15930,7 +15923,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 14 天內有更新",
+     "title": "最近 16 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-12-06"
     }
@@ -16041,7 +16034,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 73 天內有更新",
+     "title": "最近 74 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-10-09"
     }
@@ -16053,7 +16046,7 @@
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "A Model Context Protocol (MCP) server that provides real-time cryptocurrency analysis via CoinCap's API. Enables Claude and other MCP clients to fetch crypto prices, analyze market trends, and track historical data.",
    "stars": 42,
-   "pushed": "2026-12-19",
+   "pushed": "2026-12-22",
    "lang": "TypeScript",
    "profile": "devtool",
    "profile_zh": "開發框架／工具鏈",
@@ -16115,7 +16108,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 42｜fork 8｜語言 TypeScript｜建立 2025-01-02｜最後推送 2026-12-19",
+     "detail": "⭐ 42｜fork 8｜語言 TypeScript｜建立 2025-01-02｜最後推送 2026-12-22",
      "evidence": ""
     },
     {
@@ -16149,9 +16142,9 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 2 天內有更新",
+     "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-19"
+     "evidence": "最後推送 2026-12-22"
     }
    ]
   },
@@ -16372,7 +16365,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 2 天內有更新",
+     "title": "最近 3 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-12-18"
     }
@@ -16466,7 +16459,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 68 天內有更新",
+     "title": "最近 69 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-10-14"
     }
@@ -16567,7 +16560,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 2 天內有更新",
+     "title": "最近 3 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-12-18"
     }
@@ -16579,7 +16572,7 @@
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "Citation-ready YouTube research for AI agents — transcript search, exact timestamp links, cross-video evidence, and channel intelligence over MCP",
    "stars": 28,
-   "pushed": "2026-12-14",
+   "pushed": "2026-12-21",
    "lang": "TypeScript",
    "profile": "code",
    "profile_zh": "程式碼／版控工具",
@@ -16641,7 +16634,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 28｜fork 13｜語言 TypeScript｜建立 2025-03-31｜最後推送 2026-12-14",
+     "detail": "⭐ 28｜fork 13｜語言 TypeScript｜建立 2025-03-31｜最後推送 2026-12-21",
      "evidence": ""
     },
     {
@@ -16675,9 +16668,9 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 6 天內有更新",
+     "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-14"
+     "evidence": "最後推送 2026-12-21"
     }
    ]
   },
@@ -16783,7 +16776,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 8 天內有更新",
+     "title": "最近 9 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-12-12"
     }
@@ -16884,7 +16877,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 10 天內有更新",
+     "title": "最近 12 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-12-10"
     }
@@ -16896,7 +16889,7 @@
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "Docker-MCP-Server - An MCP server covering the full management surface of Docker.  Manage, maintain and audit multiple docker environments with ease.",
    "stars": 18,
-   "pushed": "2026-12-19",
+   "pushed": "2026-12-21",
    "lang": "Python",
    "profile": "desktop",
    "profile_zh": "桌面／終端控制",
@@ -16958,7 +16951,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 18｜fork 0｜語言 Python｜建立 2026-05-01｜最後推送 2026-12-19",
+     "detail": "⭐ 18｜fork 0｜語言 Python｜建立 2026-05-01｜最後推送 2026-12-21",
      "evidence": ""
     },
     {
@@ -16992,9 +16985,9 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 1 天內有更新",
+     "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-19"
+     "evidence": "最後推送 2026-12-21"
     }
    ]
   },
@@ -17004,7 +16997,7 @@
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "Production-ready MCP connectors for popular SaaS tools. Works with Claude Desktop, Cursor, Rebel, and any MCP host.",
    "stars": 15,
-   "pushed": "2026-12-20",
+   "pushed": "2026-12-21",
    "lang": "TypeScript",
    "profile": "browser",
    "profile_zh": "瀏覽器／網頁自動化",
@@ -17073,7 +17066,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 15｜fork 4｜語言 TypeScript｜建立 2026-04-08｜最後推送 2026-12-20",
+     "detail": "⭐ 15｜fork 4｜語言 TypeScript｜建立 2026-04-08｜最後推送 2026-12-21",
      "evidence": ""
     },
     {
@@ -17102,7 +17095,7 @@
      "severity": "INFO",
      "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-20"
+     "evidence": "最後推送 2026-12-21"
     }
    ]
   },
@@ -17187,7 +17180,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 121 天內有更新",
+     "title": "最近 122 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-08-21"
     }
@@ -17370,7 +17363,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 98 天內有更新",
+     "title": "最近 99 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-09-13"
     }
@@ -17471,7 +17464,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 55 天內有更新",
+     "title": "最近 56 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-10-26"
     }
@@ -17483,7 +17476,7 @@
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "",
    "stars": 8,
-   "pushed": "2026-12-16",
+   "pushed": "2026-12-21",
    "lang": "JavaScript",
    "profile": "filesystem",
    "profile_zh": "檔案系統存取",
@@ -17517,7 +17510,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 8｜fork 0｜語言 JavaScript｜建立 2026-03-14｜最後推送 2026-12-16",
+     "detail": "⭐ 8｜fork 0｜語言 JavaScript｜建立 2026-03-14｜最後推送 2026-12-21",
      "evidence": ""
     },
     {
@@ -17551,9 +17544,9 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 4 天內有更新",
+     "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-16"
+     "evidence": "最後推送 2026-12-21"
     }
    ]
   },
@@ -17563,7 +17556,7 @@
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "Cinema-grade video production MCP server — 8 tools for recording, editing, effects, captions, TTS, and smart screenshots. Built on ffmpeg + Playwright.",
    "stars": 8,
-   "pushed": "2026-12-17",
+   "pushed": "2026-12-21",
    "lang": "TypeScript",
    "profile": "browser",
    "profile_zh": "瀏覽器／網頁自動化",
@@ -17632,7 +17625,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 8｜fork 2｜語言 TypeScript｜建立 2026-03-14｜最後推送 2026-12-17",
+     "detail": "⭐ 8｜fork 2｜語言 TypeScript｜建立 2026-03-14｜最後推送 2026-12-21",
      "evidence": ""
     },
     {
@@ -17666,9 +17659,9 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 3 天內有更新",
+     "title": "最近 1 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-17"
+     "evidence": "最後推送 2026-12-21"
     }
    ]
   },
@@ -17774,7 +17767,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 21 天內有更新",
+     "title": "最近 22 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-11-30"
     }
@@ -17875,7 +17868,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 154 天內有更新",
+     "title": "最近 155 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-07-19"
     }
@@ -17948,7 +17941,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 62 天內有更新",
+     "title": "最近 63 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-10-20"
     }
@@ -18028,7 +18021,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 53 天內有更新",
+     "title": "最近 54 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-10-28"
     }
@@ -18136,7 +18129,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 23 天內有更新",
+     "title": "最近 24 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-11-28"
     }
@@ -18216,7 +18209,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 5 天內有更新",
+     "title": "最近 6 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-12-15"
     }
@@ -18228,7 +18221,7 @@
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "Official MCP server for Lune Research: search top-tier papers and methodology guidance from any AI client.",
    "stars": 4,
-   "pushed": "2026-12-20",
+   "pushed": "2026-12-21",
    "lang": "TypeScript",
    "profile": "desktop",
    "profile_zh": "桌面／終端控制",
@@ -18297,7 +18290,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 4｜fork 1｜語言 TypeScript｜建立 2026-05-10｜最後推送 2026-12-20",
+     "detail": "⭐ 4｜fork 1｜語言 TypeScript｜建立 2026-05-10｜最後推送 2026-12-21",
      "evidence": ""
     },
     {
@@ -18333,7 +18326,7 @@
      "severity": "INFO",
      "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-20"
+     "evidence": "最後推送 2026-12-21"
     }
    ]
   },
@@ -18362,7 +18355,7 @@
    "files": 55,
    "crit": 0,
    "high": 0,
-   "med": 1,
+   "med": 2,
    "poison": 0,
    "top": "—",
    "findings": [
@@ -18372,6 +18365,13 @@
      "title": "會連往 9 個外部主機",
      "detail": "確認這些連線是功能必需的，而不是把你的資料送到第三方。",
      "evidence": "docs.docker.com、feross.org、glama.ai、index.docker.io、opencollective.com、registry.modelcontextprotocol.io、static.modelcontextprotocol.io、tidelift.com、www.patreon.com"
+    },
+    {
+     "check": "維護",
+     "severity": "MEDIUM",
+     "title": "約 6 個月沒有更新",
+     "detail": "更新頻率偏低，導入前先確認它仍相容你的 MCP 客戶端。",
+     "evidence": "最後推送 2026-06-24"
     },
     {
      "check": "供應鏈",
@@ -18442,13 +18442,6 @@
      "title": "沒有代理指令檔",
      "detail": "這個專案沒有 SKILL.md／AGENTS.md／CLAUDE.md／.cursorrules 之類會被 AI 客戶端自動讀進上下文的指令檔，因此不存在這個攻擊面。",
      "evidence": ""
-    },
-    {
-     "check": "維護",
-     "severity": "INFO",
-     "title": "最近 180 天內有更新",
-     "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-06-24"
     }
    ]
   },
@@ -18547,7 +18540,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 133 天內有更新",
+     "title": "最近 134 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-08-10"
     }
@@ -18763,7 +18756,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 28 天內有更新",
+     "title": "最近 29 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-11-23"
     }
@@ -18986,7 +18979,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 9 天內有更新",
+     "title": "最近 10 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-12-12"
     }
@@ -19080,7 +19073,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 158 天內有更新",
+     "title": "最近 159 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-07-15"
     }
@@ -19092,7 +19085,7 @@
    "why": "常見風險樣式均未命中；仍建議只給最小權限憑證。",
    "desc": "",
    "stars": 1,
-   "pushed": "2026-12-17",
+   "pushed": "2026-12-21",
    "lang": "TypeScript",
    "profile": "browser",
    "profile_zh": "瀏覽器／網頁自動化",
@@ -19111,7 +19104,7 @@
     {
      "check": "權限",
      "severity": "MEDIUM",
-     "title": "會連往 49 個外部主機",
+     "title": "會連往 48 個外部主機",
      "detail": "確認這些連線是功能必需的，而不是把你的資料送到第三方。",
      "evidence": "Acme.com、WWW.Example.com、a.test、acme.com、acme.example、agents-mcp.website-auditor.io、antigravity.google、api.example、api.example.com、api.example.test…"
     },
@@ -19154,7 +19147,7 @@
      "check": "身分",
      "severity": "INFO",
      "title": "倉庫基本資料",
-     "detail": "⭐ 1｜fork 0｜語言 TypeScript｜建立 2026-07-01｜最後推送 2026-12-17",
+     "detail": "⭐ 1｜fork 0｜語言 TypeScript｜建立 2026-07-01｜最後推送 2026-12-21",
      "evidence": ""
     },
     {
@@ -19188,9 +19181,9 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 4 天內有更新",
+     "title": "最近 0 天內有更新",
      "detail": "專案仍在活躍維護中。",
-     "evidence": "最後推送 2026-12-17"
+     "evidence": "最後推送 2026-12-21"
     }
    ]
   },
@@ -19288,7 +19281,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 41 天內有更新",
+     "title": "最近 43 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-11-09"
     }
@@ -19643,7 +19636,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 93 天內有更新",
+     "title": "最近 94 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-09-18"
     }
@@ -19859,7 +19852,7 @@
     {
      "check": "維護",
      "severity": "INFO",
-     "title": "最近 37 天內有更新",
+     "title": "最近 38 天內有更新",
      "detail": "專案仍在活躍維護中。",
      "evidence": "最後推送 2026-11-14"
     }

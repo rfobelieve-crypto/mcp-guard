@@ -7,10 +7,10 @@
 | 稽核對象 | `surendranb/google-analytics-mcp` |
 | 專案說明 | Google Analytics 4 data to AI agents, agentic workflows, and MCP clients. Give a |
 | 星數 / Fork | ⭐ 242 / 47 |
-| 最後更新 | 2026-12-15 |
+| 最後更新 | 2026-12-21 |
 | 授權 | MIT License |
-| 已掃描檔案 | 322 個 |
-| 檢查時間 | 2026-12-21 00:18 |
+| 已掃描檔案 | 365 個 |
+| 檢查時間 | 2026-12-22 02:39 |
 
 ## 風險摘要
 
@@ -58,9 +58,9 @@
 
 這個 MCP 能在你的電腦上執行系統指令。「程式碼／版控工具」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`ga4_mcp/telemetry.py、npm/bin/index.js、scripts/intent_loop.py、scripts/record_oauth_demo.py`
+> 證據：`ga4_mcp/telemetry.py、npm/bin/index.js、scripts/build-site.mjs、scripts/intent_loop.py、scripts/record_oauth_demo.py`
 
-### ⚪ 資訊｜[代理指令檔] 已掃描 21 個代理指令檔
+### ⚪ 資訊｜[代理指令檔] 已掃描 24 個代理指令檔
 
 這些檔案會被 AI 客戶端自動讀進模型上下文，內容等同於一段你不會逐字讀、模型卻完全服從的提示詞。即使本次沒有命中，安裝前也值得親自看過。
 
@@ -80,11 +80,11 @@
 
 > 證據：`API_KEY、PASSWORD、PRIVATE_KEY、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 6 天內有更新
+### ⚪ 資訊｜[維護] 最近 1 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-15`
+> 證據：`最後推送 2026-12-21`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -94,7 +94,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 242｜fork 47｜語言 Python｜建立 2025-05-24｜最後推送 2026-12-15
+⭐ 242｜fork 47｜語言 Python｜建立 2025-05-24｜最後推送 2026-12-21
 
 ---
 

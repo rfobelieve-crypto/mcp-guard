@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `upstash/context7` |
 | 專案說明 | Context7 Platform -- Up-to-date docs for AI agents |
-| 星數 / Fork | ⭐ 66739 / 3417 |
-| 最後更新 | 2026-12-20 |
+| 星數 / Fork | ⭐ 66789 / 3428 |
+| 最後更新 | 2026-12-21 |
 | 授權 | MIT License |
 | npm 套件 | `@upstash/context7`（registry 查無） |
-| 已掃描檔案 | 361 個 |
-| 檢查時間 | 2026-12-21 00:14 |
+| 已掃描檔案 | 370 個 |
+| 檢查時間 | 2026-12-22 02:34 |
 
 ## 風險摘要
 
@@ -73,7 +73,7 @@ You MUST call Context7 BEFORE you write ANY code, configuration, or command that
 
 > 證據：`packages/admin-mcp/src/ui/console-html.ts、packages/admin-mcp/test/admin-mcp.test.ts、packages/admin-mcp/ui/demo/host.ts、packages/admin-mcp/ui/src/host.ts、packages/cli/src/__tests__/auth-utils.test.ts`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（180 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（181 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -101,7 +101,7 @@ You MUST call Context7 BEFORE you write ANY code, configuration, or command that
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-20`
+> 證據：`最後推送 2026-12-21`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -111,7 +111,7 @@ You MUST call Context7 BEFORE you write ANY code, configuration, or command that
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 66739｜fork 3417｜語言 TypeScript｜建立 2025-03-26｜最後推送 2026-12-20
+⭐ 66789｜fork 3428｜語言 TypeScript｜建立 2025-03-26｜最後推送 2026-12-21
 
 ---
 

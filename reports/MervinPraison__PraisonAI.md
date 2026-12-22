@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `MervinPraison/PraisonAI` |
 | 專案說明 | Open-source Python framework for AI agent teams. Run them in Telegram, Discord,  |
-| 星數 / Fork | ⭐ 10564 / 1741 |
-| 最後更新 | 2026-12-20 |
+| 星數 / Fork | ⭐ 10602 / 1746 |
+| 最後更新 | 2026-12-21 |
 | 授權 | MIT License |
 | 已掃描檔案 | 446 個 |
-| 檢查時間 | 2026-12-21 00:14 |
+| 檢查時間 | 2026-12-22 02:35 |
 
 ## 風險摘要
 
@@ -58,7 +58,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`.github/scripts/claude-owner-selftest.py、.github/scripts/outsider-review.js、.github/scripts/release-gate.js、examples/catalog/run_all_catalog_examples.py、examples/doctor/ci_integration.py`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（283 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（263 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -86,7 +86,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-20`
+> 證據：`最後推送 2026-12-21`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -96,7 +96,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 10564｜fork 1741｜語言 Python｜建立 2024-03-19｜最後推送 2026-12-20
+⭐ 10602｜fork 1746｜語言 Python｜建立 2024-03-19｜最後推送 2026-12-21
 
 ---
 

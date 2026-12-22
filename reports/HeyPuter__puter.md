@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `HeyPuter/puter` |
 | 專案說明 | 🌐 The Internet Computer! Free, Open-Source, and Self-Hostable. |
-| 星數 / Fork | ⭐ 44404 / 4176 |
-| 最後更新 | 2026-12-20 |
+| 星數 / Fork | ⭐ 44406 / 4177 |
+| 最後更新 | 2026-12-22 |
 | 授權 | GNU Affero General Public License v3.0 |
 | npm 套件 | `puter.com` |
 | 已掃描檔案 | 409 個 |
-| 檢查時間 | 2026-12-21 00:14 |
+| 檢查時間 | 2026-12-22 02:34 |
 
 ## 風險摘要
 
@@ -47,11 +47,11 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`Puter.example、SUB.app.puter.localhost、a.notes.example.test、a.sheets.example.test、a.test、ace-app.test、an-app.puter.site、anything.test、api.anthropic.com、api.deepseek.com…`
 
-### 🔵 低｜[供應鏈] 有 35 個依賴未鎖定版本
+### 🔵 低｜[供應鏈] 有 30 個依賴未鎖定版本
 
 依賴用浮動版號，代表未來自動拉到的新版可能與你稽核過的內容不同。
 
-> 證據：`@aws-sdk/client-s3@^3.1020.0、@aws-sdk/s3-request-presigner@^3.1028.0、dedent@^1.5.3、javascript-time-ago@^2.5.11、miniflare@^4.20260617.1、open@^10.1.0…`
+> 證據：`@aws-sdk/client-s3@^3.1020.0、@aws-sdk/s3-request-presigner@^3.1028.0、javascript-time-ago@^2.5.11、miniflare@^4.20260617.1、open@^10.1.0、sharp@^0.35.5…`
 
 ### 🔵 低｜[權限] 會讀取環境變數（符合宣稱用途）
 
@@ -95,7 +95,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-20`
+> 證據：`最後推送 2026-12-22`
 
 ### ⚪ 資訊｜[身分] 官方 registry：網域驗證
 
@@ -105,7 +105,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 44404｜fork 4176｜語言 TypeScript｜建立 2024-03-03｜最後推送 2026-12-20
+⭐ 44406｜fork 4177｜語言 TypeScript｜建立 2024-03-03｜最後推送 2026-12-22
 
 ---
 
