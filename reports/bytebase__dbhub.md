@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `bytebase/dbhub` |
 | 專案說明 | Token conscious database MCP server for Postgres, MySQL, SQL Server, Oracle, Mar |
-| 星數 / Fork | ⭐ 4174 / 393 |
-| 最後更新 | 2026-12-21 |
+| 星數 / Fork | ⭐ 4177 / 395 |
+| 最後更新 | 2026-12-22 |
 | 授權 | MIT License |
 | npm 套件 | `dbhub` |
-| 已掃描檔案 | 327 個 |
-| 檢查時間 | 2026-12-22 02:37 |
+| 已掃描檔案 | 335 個 |
+| 檢查時間 | 2026-12-23 01:06 |
 
 ## 風險摘要
 
@@ -25,7 +25,7 @@
 
 > 證據：`scripts/build-mcpb.mjs、scripts/smoke-test-mcpb.mjs、src/__tests__/spawn-http-server.ts、src/connectors/__tests__/clickhouse.test.ts、src/connectors/__tests__/postgres-client-cert.integration.test.ts`
 
-### 🟡 中｜[權限] 會連往 30 個外部主機
+### 🟡 中｜[權限] 會連往 31 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
@@ -87,7 +87,7 @@
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-21`
+> 證據：`最後推送 2026-12-22`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -97,7 +97,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 4174｜fork 393｜語言 TypeScript｜建立 2025-03-09｜最後推送 2026-12-21
+⭐ 4177｜fork 395｜語言 TypeScript｜建立 2025-03-09｜最後推送 2026-12-22
 
 ---
 

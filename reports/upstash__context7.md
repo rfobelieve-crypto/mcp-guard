@@ -6,16 +6,16 @@
 |---|---|
 | 稽核對象 | `upstash/context7` |
 | 專案說明 | Context7 Platform -- Up-to-date docs for AI agents |
-| 星數 / Fork | ⭐ 66789 / 3428 |
-| 最後更新 | 2026-12-21 |
+| 星數 / Fork | ⭐ 66831 / 3425 |
+| 最後更新 | 2026-12-22 |
 | 授權 | MIT License |
 | npm 套件 | `@upstash/context7`（registry 查無） |
-| 已掃描檔案 | 370 個 |
-| 檢查時間 | 2026-12-22 02:34 |
+| 已掃描檔案 | 379 個 |
+| 檢查時間 | 2026-12-23 01:04 |
 
 ## 風險摘要
 
-🟠 高 2　🟡 中 2　🔵 低 6　⚪ 資訊 7
+🟠 高 2　🟡 中 2　🔵 低 5　⚪ 資訊 7
 
 ## 詳細發現
 
@@ -35,7 +35,7 @@
 
 eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻可能來自外部輸入。請確認被執行的字串不可被使用者或遠端資料操控。
 
-### 🟡 中｜[權限] 會連往 59 個外部主機
+### 🟡 中｜[權限] 會連往 61 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
@@ -51,15 +51,14 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 這在正常 MCP 中很常見（引導模型選對工具），但也是投毒用來搶奪呼叫權的手法。請確認它引導的方向合理、且沒有附帶額外指令。
 
-> 證據：`packages/mcp/src/lib/server-instructions.ts｜「${CODEX_FIRST_LINE}
+> 證據：`packages/mcp/src/lib/server-instructions.ts｜「${CALL_RULE}
 
-You MUST call Context7 BEFORE you write ANY code, configuration, or command that uses a library, an」`
+${DOCS_PREFERENCE}
 
-### 🔵 低｜[工具描述投毒] 工具描述異常冗長
+${SKIP_RULES}
 
-長描述在功能複雜的工具上很常見，但也是把指令埋在人不會滑到的位置的手法。若前面沒有其他命中，通常不必緊張。
-
-> 證據：`packages/mcp/src/lib/server-instructions.ts｜長度 1543 字`
+Always call for these cases. Agents often skip them:
+- Porting code to 」`
 
 ### 🔵 低｜[權限] 會讀取環境變數（符合宣稱用途）
 
@@ -73,7 +72,7 @@ You MUST call Context7 BEFORE you write ANY code, configuration, or command that
 
 > 證據：`packages/admin-mcp/src/ui/console-html.ts、packages/admin-mcp/test/admin-mcp.test.ts、packages/admin-mcp/ui/demo/host.ts、packages/admin-mcp/ui/src/host.ts、packages/cli/src/__tests__/auth-utils.test.ts`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（181 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（177 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -101,7 +100,7 @@ You MUST call Context7 BEFORE you write ANY code, configuration, or command that
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-21`
+> 證據：`最後推送 2026-12-22`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -111,7 +110,7 @@ You MUST call Context7 BEFORE you write ANY code, configuration, or command that
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 66789｜fork 3428｜語言 TypeScript｜建立 2025-03-26｜最後推送 2026-12-21
+⭐ 66831｜fork 3425｜語言 TypeScript｜建立 2025-03-26｜最後推送 2026-12-22
 
 ---
 

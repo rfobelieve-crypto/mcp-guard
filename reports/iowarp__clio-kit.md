@@ -7,10 +7,10 @@
 | 稽核對象 | `iowarp/clio-kit` |
 | 專案說明 | Bringing AI practically to science! |
 | 星數 / Fork | ⭐ 35 / 25 |
-| 最後更新 | 2026-12-19 |
+| 最後更新 | 2026-12-22 |
 | 授權 | BSD 3-Clause "New" or "Revised" License |
-| 已掃描檔案 | 473 個 |
-| 檢查時間 | 2026-12-22 02:41 |
+| 已掃描檔案 | 470 個 |
+| 檢查時間 | 2026-12-23 01:10 |
 
 ## 風險摘要
 
@@ -22,7 +22,7 @@
 
 確認它存取的路徑範圍，避免它能讀到憑證、金鑰或私人文件。但它自述是「第三方 API 串接」，這類用途通常**不需要**這個能力。請確認這是必要功能，而不是多餘或被夾帶的權限。
 
-> 證據：`.github/workflows/quality_control.yml、clio-agentic-search/src/clio_agentic_search/indexing/lexical.py、clio-agentic-search/src/clio_agentic_search/storage/duckdb_store.py、evals/claude_planner_eval.py、evals/codex_eval.py`
+> 證據：`clio-agentic-search/src/clio_agentic_search/indexing/lexical.py、clio-agentic-search/src/clio_agentic_search/storage/duckdb_store.py、evals/claude_planner_eval.py、evals/codex_eval.py、evals/codex_fixtures.py`
 
 ### 🟠 高｜[權限] ⚠ 會執行外部指令 / 開子行程（超出宣稱用途）
 
@@ -30,11 +30,11 @@
 
 > 證據：`clio-agentic-search/src/clio_agentic_search/tasks.py、clio-agentic-search/tests/unit/test_mvp_gaps.py、evals/claude_planner_eval.py、evals/codex_eval.py、evals/codex_fixtures.py`
 
-### 🟡 中｜[權限] 會連往 16 個外部主機
+### 🟡 中｜[權限] 會連往 22 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`arxiv.org、bugs.chromium.org、bugs.webkit.org、bugzilla.mozilla.org、developer.mozilla.org、docs.astral.sh、download.pytorch.org、evil.example、export.arxiv.org、hg.mozilla.org…`
+> 證據：`api.materialsproject.org、arxiv.org、bugs.chromium.org、bugs.webkit.org、bugzilla.mozilla.org、cesium.com、developer.mozilla.org、docs.astral.sh、download.pytorch.org、evil.example…`
 
 ### 🔵 低｜[代理指令檔] 指令檔提及金鑰或 SSH 路徑（疑為引述或警告）
 
@@ -62,7 +62,7 @@
 
 > 證據：`AGENTS.md（Agent 指令（AGENTS.md 慣例））、CLAUDE.md（Claude Code 專案指令（CLAUDE.md））、plugins/clio-dataset-report/skills/dataset-report/SKILL.md（Agent Skill 指令（SKILL.md））、plugins/clio-slicer/skills/slicing/SKILL.md（Agent Skill 指令（SKILL.md））、skills/clio-analysis-skills/skills/chart-select/SKILL.md（Agent Skill 指令（SKILL.md））、skills/clio-analysis-skills/skills/data-clean/SKILL.md（Agent Skill 指令（SKILL.md））…`
 
-### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 134 段 description）
+### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 192 段 description）
 
 沒有偵測到已知的注入樣式與隱藏字元。這不等於絕對安全，但常見的 tool poisoning 手法都沒有命中。
 
@@ -76,11 +76,11 @@
 
 > 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 3 天內有更新
+### ⚪ 資訊｜[維護] 最近 0 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-19`
+> 證據：`最後推送 2026-12-22`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -90,7 +90,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 35｜fork 25｜語言 Python｜建立 2025-04-30｜最後推送 2026-12-19
+⭐ 35｜fork 25｜語言 Python｜建立 2025-04-30｜最後推送 2026-12-22
 
 ---
 

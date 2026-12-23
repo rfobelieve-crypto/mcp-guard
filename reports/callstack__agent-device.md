@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `callstack/agent-device` |
 | 專案說明 | Open source device layer for AI coding agents: a CLI, MCP server, and typed Node |
-| 星數 / Fork | ⭐ 5843 / 475 |
+| 星數 / Fork | ⭐ 5852 / 479 |
 | 最後更新 | 2026-12-22 |
 | 授權 | MIT License |
 | npm 套件 | `agent-device` |
 | 已掃描檔案 | 453 個 |
-| 檢查時間 | 2026-12-22 02:36 |
+| 檢查時間 | 2026-12-23 01:06 |
 
 ## 風險摘要
 
@@ -41,7 +41,7 @@
 
 依賴用浮動版號，代表未來自動拉到的新版可能與你稽核過的內容不同。
 
-> 證據：`@arethetypeswrong/cli@^0.18.5、@chenglou/freerange@^0.0.4、@limrun/api@^0.102.0、@nkzw/eslint-plugin@^2.0.0、@nkzw/oxlint-config@^1.3.0、@types/node@^22.20.1…`
+> 證據：`@arethetypeswrong/cli@^0.18.5、@chenglou/freerange@^0.0.4、@limrun/api@^0.105.0、@nkzw/eslint-plugin@^2.0.0、@nkzw/oxlint-config@^1.3.0、@types/node@^22.20.1…`
 
 ### 🔵 低｜[權限] 會讀取環境變數（符合宣稱用途）
 
@@ -49,7 +49,7 @@
 
 > 證據：`.github/actions/boot-ios-test-simulator/action.yml、.github/actions/setup-fixture-app/trusted-artifact.mjs、.github/actions/smoke-ios-run/action.yml、docs/evidence/ios-other-paths-latency-2026-10-19.json、examples/test-app/foldable/duo-pose-semantic.mjs`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（188 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（192 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -85,7 +85,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 5843｜fork 475｜語言 TypeScript｜建立 2026-01-30｜最後推送 2026-12-22
+⭐ 5852｜fork 479｜語言 TypeScript｜建立 2026-01-30｜最後推送 2026-12-22
 
 ---
 

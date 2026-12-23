@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `PrefectHQ/fastmcp` |
 | 專案說明 | 🚀 The fast, Pythonic way to build MCP servers and clients. |
-| 星數 / Fork | ⭐ 29078 / 2780 |
-| 最後更新 | 2026-12-22 |
+| 星數 / Fork | ⭐ 29086 / 2793 |
+| 最後更新 | 2026-12-23 |
 | 授權 | Apache License 2.0 |
 | npm 套件 | `fastmcp-workspace`（registry 查無） |
 | 已掃描檔案 | 413 個 |
-| 檢查時間 | 2026-12-22 02:34 |
+| 檢查時間 | 2026-12-23 01:04 |
 
 ## 風險摘要
 
@@ -45,15 +45,15 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 確認它存取的路徑範圍，避免它能讀到憑證、金鑰或私人文件。「開發框架／工具鏈」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`.agents/skills/release/scripts/smoke.py、.github/agentic/code-plans/backlog.json、.github/agentic/code-plans/digest.json、.github/agentic/code-plans/item.json、.github/agentic/flows/backlog.py`
+> 證據：`.agents/skills/release/scripts/smoke.py、.github/agentic/code-plans/backlog.json、.github/agentic/code-plans/digest.json、.github/agentic/code-plans/fix-batch.json、.github/agentic/code-plans/item.json`
 
 ### 🔵 低｜[權限] 會讀取環境變數（符合宣稱用途）
 
 環境變數常存放 API 金鑰。確認它只讀自己需要的那幾個。「開發框架／工具鏈」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`.agents/skills/release/scripts/smoke.py、.github/agentic/contributor_graph/main.py、.github/agentic/flows/backlog.py、.github/agentic/flows/item.py、.github/agentic/flows/verification.py`
+> 證據：`.agents/skills/release/scripts/smoke.py、.github/agentic/contributor_graph/main.py、.github/agentic/flows/backlog.py、.github/agentic/flows/fix_batch.py、.github/agentic/flows/item.py`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（205 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（168 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -89,11 +89,11 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-22`
+> 證據：`最後推送 2026-12-23`
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 29078｜fork 2780｜語言 Python｜建立 2024-11-30｜最後推送 2026-12-22
+⭐ 29086｜fork 2793｜語言 Python｜建立 2024-11-30｜最後推送 2026-12-23
 
 ---
 

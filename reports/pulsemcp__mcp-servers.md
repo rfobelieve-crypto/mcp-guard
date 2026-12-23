@@ -7,15 +7,15 @@
 | 稽核對象 | `pulsemcp/mcp-servers` |
 | 專案說明 | MCP (Model Context Protocol) Servers authored and maintained by the PulseMCP tea |
 | 星數 / Fork | ⭐ 79 / 10 |
-| 最後更新 | 2026-11-25 |
+| 最後更新 | 2026-12-22 |
 | 授權 | MIT License |
 | npm 套件 | `mcp-servers-monorepo`（registry 查無） |
 | 已掃描檔案 | 476 個 |
-| 檢查時間 | 2026-12-22 02:41 |
+| 檢查時間 | 2026-12-23 01:10 |
 
 ## 風險摘要
 
-🟠 高 1　🟡 中 4　🔵 低 5　⚪ 資訊 7
+🟠 高 1　🟡 中 4　🔵 低 4　⚪ 資訊 7
 
 ## 詳細發現
 
@@ -71,10 +71,6 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`experimental/agent-orchestrator/local/prepare-publish.js、experimental/appsignal/local/prepare-publish.js、experimental/claude-code-agent/local/prepare-publish.js、experimental/claude-code-agent/shared/src/claude-code-client/claude-code-client.ts、experimental/claude-code-agent/shared/src/server-installer/claude-client-adapter.ts`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（55 則）
-
-可能代表維護者回應不及，遇到問題時求助無門。
-
 ### ⚪ 資訊｜[代理指令檔] 已掃描 4 個代理指令檔
 
 這些檔案會被 AI 客戶端自動讀進模型上下文，內容等同於一段你不會逐字讀、模型卻完全服從的提示詞。即使本次沒有命中，安裝前也值得親自看過。
@@ -95,11 +91,11 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`API_KEY、PASSWORD、PRIVATE_KEY、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 27 天內有更新
+### ⚪ 資訊｜[維護] 最近 0 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-11-25`
+> 證據：`最後推送 2026-12-22`
 
 ### ⚪ 資訊｜[身分] 官方 registry：網域驗證
 
@@ -109,7 +105,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 79｜fork 10｜語言 TypeScript｜建立 2025-05-12｜最後推送 2026-11-25
+⭐ 79｜fork 10｜語言 TypeScript｜建立 2025-05-12｜最後推送 2026-12-22
 
 ---
 

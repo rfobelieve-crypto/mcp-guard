@@ -7,15 +7,15 @@
 | 稽核對象 | `amcharts/amcharts5-mcp` |
 | 專案說明 | （無） |
 | 星數 / Fork | ⭐ 8 / 0 |
-| 最後更新 | 2026-12-21 |
+| 最後更新 | 2026-12-22 |
 | 授權 | MIT License |
 | npm 套件 | `@amcharts/amcharts5-mcp` |
 | 已掃描檔案 | 402 個 |
-| 檢查時間 | 2026-12-22 02:40 |
+| 檢查時間 | 2026-12-23 01:09 |
 
 ## 風險摘要
 
-🔵 低 1　⚪ 資訊 7
+🔵 低 2　⚪ 資訊 7
 
 ## 詳細發現
 
@@ -25,11 +25,17 @@
 
 > 證據：`@modelcontextprotocol/sdk@^1.32.1、zod@^3.25 || ^4.0、agents@^0.28.1、jsdom@^29.0.0、playwright@^1.66.0、turndown@^7.2.2…`
 
-### ⚪ 資訊｜[代理指令檔] 已掃描 3 個代理指令檔
+### 🔵 低｜[權限] 會連往 2 個外部主機
+
+確認這些連線是功能必需的，而不是把你的資料送到第三方。
+
+> 證據：`docs.amcharts.com、mcp.amcharts.com`
+
+### ⚪ 資訊｜[代理指令檔] 已掃描 4 個代理指令檔
 
 這些檔案會被 AI 客戶端自動讀進模型上下文，內容等同於一段你不會逐字讀、模型卻完全服從的提示詞。即使本次沒有命中，安裝前也值得親自看過。
 
-> 證據：`AGENTS.md（Agent 指令（AGENTS.md 慣例））、CLAUDE.md（Claude Code 專案指令（CLAUDE.md））、plugin/skills/amcharts5/SKILL.md（Agent Skill 指令（SKILL.md））`
+> 證據：`AGENTS.md（Agent 指令（AGENTS.md 慣例））、CLAUDE.md（Claude Code 專案指令（CLAUDE.md））、cursor-plugin/skills/amcharts5/SKILL.md（Agent Skill 指令（SKILL.md））、plugin/skills/amcharts5/SKILL.md（Agent Skill 指令（SKILL.md））`
 
 ### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 0 段 description）
 
@@ -49,7 +55,7 @@
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-21`
+> 證據：`最後推送 2026-12-22`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -59,7 +65,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 8｜fork 0｜語言 JavaScript｜建立 2026-03-14｜最後推送 2026-12-21
+⭐ 8｜fork 0｜語言 JavaScript｜建立 2026-03-14｜最後推送 2026-12-22
 
 ---
 

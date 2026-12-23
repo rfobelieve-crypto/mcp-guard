@@ -7,11 +7,11 @@
 | 稽核對象 | `freema/mcp-design-system-extractor` |
 | 專案說明 | MCP (Model Context Protocol) server that enables AI assistants to interact with  |
 | 星數 / Fork | ⭐ 73 / 14 |
-| 最後更新 | 2026-11-06 |
+| 最後更新 | 2026-12-22 |
 | 授權 | MIT License |
 | npm 套件 | `mcp-design-system-extractor` |
-| 已掃描檔案 | 71 個 |
-| 檢查時間 | 2026-12-22 02:40 |
+| 已掃描檔案 | 75 個 |
+| 檢查時間 | 2026-12-23 01:09 |
 
 ## 風險摘要
 
@@ -29,11 +29,11 @@
 
 eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻可能來自外部輸入。請確認被執行的字串不可被使用者或遠端資料操控。
 
-### 🟡 中｜[權限] 會連往 13 個外部主機
+### 🟡 中｜[權限] 會連往 14 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`arg.example.com、cdn.example.com、env.example.com、eslint.org、evil.test、internal.example.com、notexample.com、opencollective.com、paulmillr.com、static.modelcontextprotocol.io…`
+> 證據：`arg.example.com、cdn.example.com、elsewhere.test、env.example.com、eslint.org、evil.test、internal.example.com、notexample.com、opencollective.com、paulmillr.com…`
 
 ### 🔵 低｜[供應鏈] 有 18 個依賴未鎖定版本
 
@@ -79,11 +79,11 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 46 天內有更新
+### ⚪ 資訊｜[維護] 最近 1 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-11-06`
+> 證據：`最後推送 2026-12-22`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -93,7 +93,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 73｜fork 14｜語言 TypeScript｜建立 2025-06-04｜最後推送 2026-11-06
+⭐ 73｜fork 14｜語言 TypeScript｜建立 2025-06-04｜最後推送 2026-12-22
 
 ---
 
