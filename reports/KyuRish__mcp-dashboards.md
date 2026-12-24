@@ -5,13 +5,13 @@
 | 項目 | 內容 |
 |---|---|
 | 稽核對象 | `KyuRish/mcp-dashboards` |
-| 專案說明 | Turn your data into interactive dashboards inside any AI client - MCP Apps power |
+| 專案說明 | A project board your AI agents and you share: they claim tickets and show proof, |
 | 星數 / Fork | ⭐ 54 / 12 |
 | 最後更新 | 2026-12-21 |
 | 授權 | Other |
 | npm 套件 | `mcp-dashboards` |
 | 已掃描檔案 | 150 個 |
-| 檢查時間 | 2026-12-23 01:09 |
+| 檢查時間 | 2026-12-24 01:16 |
 
 ## 風險摘要
 
@@ -67,7 +67,7 @@
 
 > 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 2 天內有更新
+### ⚪ 資訊｜[維護] 最近 3 天內有更新
 
 專案仍在活躍維護中。
 

@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `IvanMurzak/Unity-MCP` |
 | 專案說明 | AI Skills, MCP Tools, and CLI for Unity Engine. Full AI develop and test loop. U |
-| 星數 / Fork | ⭐ 4886 / 437 |
+| 星數 / Fork | ⭐ 4887 / 438 |
 | 最後更新 | 2026-12-23 |
 | 授權 | Apache License 2.0 |
-| 已掃描檔案 | 427 個 |
-| 檢查時間 | 2026-12-23 01:06 |
+| 已掃描檔案 | 430 個 |
+| 檢查時間 | 2026-12-24 01:14 |
 
 ## 風險摘要
 
@@ -56,13 +56,13 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
-### ⚪ 資訊｜[代理指令檔] 已掃描 22 個代理指令檔
+### ⚪ 資訊｜[代理指令檔] 已掃描 23 個代理指令檔
 
 這些檔案會被 AI 客戶端自動讀進模型上下文，內容等同於一段你不會逐字讀、模型卻完全服從的提示詞。即使本次沒有命中，安裝前也值得親自看過。
 
 > 證據：`.github/copilot-instructions.md（GitHub Copilot 指令）、AGENTS.md（Agent 指令（AGENTS.md 慣例））、Unity-MCP-Plugin/AGENTS.md（Agent 指令（AGENTS.md 慣例））、cli/AGENTS.md（Agent 指令（AGENTS.md 慣例））、extensions/AGENTS.md（Agent 指令（AGENTS.md 慣例））、extensions/Animation/AGENTS.md（Agent 指令（AGENTS.md 慣例））…`
 
-### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 75 段 description）
+### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 80 段 description）
 
 沒有偵測到已知的注入樣式與隱藏字元。這不等於絕對安全，但常見的 tool poisoning 手法都沒有命中。
 
@@ -90,7 +90,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 4886｜fork 437｜語言 C#｜建立 2025-04-02｜最後推送 2026-12-23
+⭐ 4887｜fork 438｜語言 C#｜建立 2025-04-02｜最後推送 2026-12-23
 
 ---
 

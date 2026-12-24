@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `WenyuChiou/research-hub` |
 | 專案說明 | Local-first AI research workstation connecting Claude, Codex, Gemini & Antigravi |
-| 星數 / Fork | ⭐ 77 / 19 |
-| 最後更新 | 2026-12-22 |
+| 星數 / Fork | ⭐ 77 / 18 |
+| 最後更新 | 2026-12-23 |
 | 授權 | MIT License |
 | 已掃描檔案 | 416 個 |
-| 檢查時間 | 2026-12-23 01:10 |
+| 檢查時間 | 2026-12-24 01:18 |
 
 ## 風險摘要
 
@@ -28,11 +28,11 @@
 
 eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻可能來自外部輸入。請確認被執行的字串不可被使用者或遠端資料操控。
 
-### 🟡 中｜[權限] 會連往 30 個外部主機
+### 🟡 中｜[權限] 會連往 29 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`api.biorxiv.org、api.crossref.org、api.figshare.com、api.openalex.org、api.semanticscholar.org、api.unpaywall.org、api.zotero.org、arxiv.org、cursor.sh、docs.oracle.com…`
+> 證據：`api.biorxiv.org、api.crossref.org、api.openalex.org、api.semanticscholar.org、api.unpaywall.org、api.zotero.org、arxiv.org、cursor.sh、docs.oracle.com、docs.python.org…`
 
 ### 🔵 低｜[供應鏈] 有 9 個依賴未鎖定版本
 
@@ -78,11 +78,11 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 0 天內有更新
+### ⚪ 資訊｜[維護] 最近 1 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-22`
+> 證據：`最後推送 2026-12-23`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -92,7 +92,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 77｜fork 19｜語言 Python｜建立 2026-04-06｜最後推送 2026-12-22
+⭐ 77｜fork 18｜語言 Python｜建立 2026-04-06｜最後推送 2026-12-23
 
 ---
 

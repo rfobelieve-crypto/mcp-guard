@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `blazickjp/arxiv-mcp-server` |
 | 專案說明 | A local MCP server for agent literature work. Original-LaTeX section reads, BibT |
-| 星數 / Fork | ⭐ 3354 / 275 |
+| 星數 / Fork | ⭐ 3356 / 276 |
 | 最後更新 | 2026-12-11 |
 | 授權 | Apache License 2.0 |
 | 已掃描檔案 | 109 個 |
-| 檢查時間 | 2026-12-23 01:06 |
+| 檢查時間 | 2026-12-24 01:14 |
 
 ## 風險摘要
 
@@ -68,7 +68,7 @@
 
 > 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 11 天內有更新
+### ⚪ 資訊｜[維護] 最近 12 天內有更新
 
 專案仍在活躍維護中。
 
@@ -82,7 +82,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 3354｜fork 275｜語言 Python｜建立 2024-11-29｜最後推送 2026-12-11
+⭐ 3356｜fork 276｜語言 Python｜建立 2024-11-29｜最後推送 2026-12-11
 
 ---
 

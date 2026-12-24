@@ -7,10 +7,10 @@
 | 稽核對象 | `jpicklyk/task-orchestrator` |
 | 專案說明 | Server-enforced workflow discipline for AI agents. An MCP server providing persi |
 | 星數 / Fork | ⭐ 216 / 27 |
-| 最後更新 | 2026-12-22 |
+| 最後更新 | 2026-12-24 |
 | 授權 | MIT License |
-| 已掃描檔案 | 461 個 |
-| 檢查時間 | 2026-12-23 01:09 |
+| 已掃描檔案 | 454 個 |
+| 檢查時間 | 2026-12-24 01:17 |
 
 ## 風險摘要
 
@@ -52,7 +52,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`.claude/skills/implement/references/test_patch_anchored.py、claude-plugins/stage-kernel/adapter.mjs、claude-plugins/stage-kernel/test/plugin.test.ts、claude-plugins/stage-kernel/test/shell.test.ts、claude-plugins/task-orchestrator/evals/accept/run-live.mjs`
 
-### ⚪ 資訊｜[代理指令檔] 已掃描 84 個代理指令檔
+### ⚪ 資訊｜[代理指令檔] 已掃描 76 個代理指令檔
 
 這些檔案會被 AI 客戶端自動讀進模型上下文，內容等同於一段你不會逐字讀、模型卻完全服從的提示詞。即使本次沒有命中，安裝前也值得親自看過。
 
@@ -76,7 +76,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-22`
+> 證據：`最後推送 2026-12-24`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -86,7 +86,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 216｜fork 27｜語言 Kotlin｜建立 2025-05-22｜最後推送 2026-12-22
+⭐ 216｜fork 27｜語言 Kotlin｜建立 2025-05-22｜最後推送 2026-12-24
 
 ---
 

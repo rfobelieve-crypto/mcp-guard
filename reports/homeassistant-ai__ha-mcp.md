@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `homeassistant-ai/ha-mcp` |
 | 專案說明 | Configure and automate Home Assistant with Claude, ChatGPT, and other AI assista |
-| 星數 / Fork | ⭐ 8541 / 456 |
+| 星數 / Fork | ⭐ 8553 / 456 |
 | 最後更新 | 2026-12-23 |
 | 授權 | MIT License |
 | 已掃描檔案 | 412 個 |
-| 檢查時間 | 2026-12-23 01:05 |
+| 檢查時間 | 2026-12-24 01:13 |
 
 ## 風險摘要
 
@@ -60,11 +60,11 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`chatgpt.com、claude.ai、claude.com、coderabbit.ai、docs.renovatebot.com、example.customurl.com、ghcr.io、ha.example.com、homeassistant-ai.github.io、libguestfs.org…`
 
-### 🔵 低｜[供應鏈] 有 15 個依賴未鎖定版本
+### 🔵 低｜[供應鏈] 有 16 個依賴未鎖定版本
 
 依賴沒有釘死版本，代表未來安裝時拉到的新版可能與你稽核過的內容不同。
 
-> 證據：`anyio>=4.10、authlib>=1.9.5、certifi>=2026.10.19、cyclopts>=4.0.0、exceptiongroup>=1.2.2、griffelib>=2.0.0…`
+> 證據：`anyio>=4.10、authlib>=1.9.5、certifi>=2026.10.19、cyclopts>=4.0.0、email-validator>=2.0.0、exceptiongroup>=1.2.2…`
 
 ### 🔵 低｜[權限] 會讀取環境變數（符合宣稱用途）
 
@@ -106,7 +106,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 8541｜fork 456｜語言 Python｜建立 2025-09-14｜最後推送 2026-12-23
+⭐ 8553｜fork 456｜語言 Python｜建立 2025-09-14｜最後推送 2026-12-23
 
 ---
 

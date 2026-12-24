@@ -6,53 +6,29 @@
 |---|---|
 | 稽核對象 | `DeusData/codebase-memory-mcp` |
 | 專案說明 | Local code intelligence for developers and AI agents. Connect code, docs and inf |
-| 星數 / Fork | ⭐ 50281 / 4181 |
-| 最後更新 | 2026-12-22 |
+| 星數 / Fork | ⭐ 50318 / 4179 |
+| 最後更新 | 2026-12-24 |
 | 授權 | MIT License |
-| 已掃描檔案 | 417 個 |
-| 檢查時間 | 2026-12-23 01:03 |
+| 已掃描檔案 | 0 個 |
+| 檢查時間 | 2026-12-24 01:11 |
+
+> ⚠️ 倉庫過大（約 407 MB），已略過原始碼掃描：權限、投毒、供應鏈這幾項因此不完整，請自行檢視原始碼。
 
 ## 風險摘要
 
-🟡 中 1　🔵 低 4　⚪ 資訊 7
+🔵 低 1　⚪ 資訊 6
 
 ## 詳細發現
 
-### 🟡 中｜[權限] 會連往 15 個外部主機
-
-確認這些連線是功能必需的，而不是把你的資料送到第三方。
-
-> 證據：`127.0.0.1.evil.test、apt.llvm.org、editorconfig.org、example.invalid、feross.org、glama.ai、huggingface.co、huggingface.co.attacker.test、opencollective.com、tidelift.com…`
-
-### 🔵 低｜[權限] 會讀寫本機檔案（符合宣稱用途）
-
-確認它存取的路徑範圍，避免它能讀到憑證、金鑰或私人文件。「程式碼／版控工具」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
-
-> 證據：`.github/workflows/issue-labeler.yml、graph-ui/agents/hooks/atlas-trace.py、graph-ui/agents/hooks/test_atlas_trace.py、graph-ui/src/agents/AgentSetup.test.tsx、graph-ui/src/app/project-windows.test.tsx`
-
-### 🔵 低｜[權限] 會讀取環境變數（符合宣稱用途）
-
-環境變數常存放 API 金鑰。確認它只讀自己需要的那幾個。「程式碼／版控工具」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
-
-> 證據：`graph-ui/agents/hooks/atlas-trace-watch.mjs、graph-ui/agents/hooks/atlas-trace.py、graph-ui/agents/hooks/test_atlas_trace.py、graph-ui/fixtures/atlas-sample/src/config.ts、graph-ui/fixtures/atlas-sample/src/services/userService.ts`
-
-### 🔵 低｜[權限] 會執行外部指令 / 開子行程（符合宣稱用途）
-
-這個 MCP 能在你的電腦上執行系統指令。「程式碼／版控工具」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
-
-> 證據：`graph-ui/src/browser-ai/BrowserChatDock.test.tsx、graph-ui/src/browser-ai/embedded-model-assets.test.ts、graph-ui/src/browser-ai/explanation-response.test.ts、graph-ui/src/browser-ai/security-download-origins.test.ts、graph-ui/src/browser-ai/security-ui-model-policy.test.ts`
-
-### 🔵 低｜[維護] 未處理 issue 偏多（541 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（517 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
-### ⚪ 資訊｜[代理指令檔] 已掃描 1 個代理指令檔
+### ⚪ 資訊｜[代理指令檔] 沒有代理指令檔
 
-這些檔案會被 AI 客戶端自動讀進模型上下文，內容等同於一段你不會逐字讀、模型卻完全服從的提示詞。即使本次沒有命中，安裝前也值得親自看過。
+這個專案沒有 SKILL.md／AGENTS.md／CLAUDE.md／.cursorrules 之類會被 AI 客戶端自動讀進上下文的指令檔，因此不存在這個攻擊面。
 
-> 證據：`docs/llms.txt（給模型讀的站點說明（llms.txt））`
-
-### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 7 段 description）
+### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 0 段 description）
 
 沒有偵測到已知的注入樣式與隱藏字元。這不等於絕對安全，但常見的 tool poisoning 手法都沒有命中。
 
@@ -60,17 +36,11 @@
 
 以下權限均以此用途為基準判斷是否合理。這類工具預期會用到：讀取環境變數、執行外部指令、讀寫本機檔案、連線外部主機。
 
-### ⚪ 資訊｜[權限] 需要的憑證類設定
-
-安裝前先確認這些金鑰的權限範圍，盡量給最小權限、可隨時撤銷的憑證。
-
-> 證據：`API_KEY、PASSWORD、PRIVATE_KEY、SECRET、TOKEN`
-
 ### ⚪ 資訊｜[維護] 最近 0 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-22`
+> 證據：`最後推送 2026-12-24`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -80,7 +50,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 50281｜fork 4181｜語言 C｜建立 2026-02-24｜最後推送 2026-12-22
+⭐ 50318｜fork 4179｜語言 C｜建立 2026-02-24｜最後推送 2026-12-24
 
 ---
 

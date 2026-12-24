@@ -7,11 +7,11 @@
 | 稽核對象 | `pulsemcp/mcp-servers` |
 | 專案說明 | MCP (Model Context Protocol) Servers authored and maintained by the PulseMCP tea |
 | 星數 / Fork | ⭐ 79 / 10 |
-| 最後更新 | 2026-12-22 |
+| 最後更新 | 2026-12-24 |
 | 授權 | MIT License |
 | npm 套件 | `mcp-servers-monorepo`（registry 查無） |
-| 已掃描檔案 | 476 個 |
-| 檢查時間 | 2026-12-23 01:10 |
+| 已掃描檔案 | 471 個 |
+| 檢查時間 | 2026-12-24 01:17 |
 
 ## 風險摘要
 
@@ -41,11 +41,11 @@ npm/pnpm 安裝過程就會執行這段指令——你還沒使用它，程式�
 
 eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻可能來自外部輸入。請確認被執行的字串不可被使用者或遠端資料操控。
 
-### 🟡 中｜[權限] 會連往 20 個外部主機
+### 🟡 中｜[權限] 會連往 25 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`accounts.google.com、appsignal.com、console.cloud.google.com、docs.appsignal.com、dotenvx.com、fly.io、gmail.googleapis.com、mail.google.com、my.fetchpet.com、myaccount.google.com…`
+> 證據：`accounts.google.com、appsignal.com、calendar.google.com、console.cloud.google.com、docs.appsignal.com、docs.googleapis.com、dotenvx.com、feross.org、fly.io、gmail.googleapis.com…`
 
 ### 🔵 低｜[供應鏈] 有 8 個依賴未鎖定版本
 
@@ -63,13 +63,13 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 環境變數常存放 API 金鑰。確認它只讀自己需要的那幾個。「開發框架／工具鏈」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`.github/workflows/publish-mcp-servers.yml、experimental/agent-orchestrator/local/src/index.integration-with-mock.ts、experimental/agent-orchestrator/local/src/index.ts、experimental/agent-orchestrator/shared/src/allowed-agent-roots.ts、experimental/agent-orchestrator/shared/src/logging.ts`
+> 證據：`.github/workflows/publish-mcp-servers.yml、experimental/appsignal/local/src/index.integration-with-mock.ts、experimental/appsignal/local/src/index.ts、experimental/appsignal/shared/src/logging.ts、experimental/appsignal/shared/src/resources.ts`
 
 ### 🔵 低｜[權限] 會執行外部指令 / 開子行程（符合宣稱用途）
 
 這個 MCP 能在你的電腦上執行系統指令。「開發框架／工具鏈」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`experimental/agent-orchestrator/local/prepare-publish.js、experimental/appsignal/local/prepare-publish.js、experimental/claude-code-agent/local/prepare-publish.js、experimental/claude-code-agent/shared/src/claude-code-client/claude-code-client.ts、experimental/claude-code-agent/shared/src/server-installer/claude-client-adapter.ts`
+> 證據：`experimental/appsignal/local/prepare-publish.js、experimental/claude-code-agent/local/prepare-publish.js、experimental/claude-code-agent/shared/src/claude-code-client/claude-code-client.ts、experimental/claude-code-agent/shared/src/server-installer/claude-client-adapter.ts、experimental/dynamodb/local/prepare-publish.js`
 
 ### ⚪ 資訊｜[代理指令檔] 已掃描 4 個代理指令檔
 
@@ -95,7 +95,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-22`
+> 證據：`最後推送 2026-12-24`
 
 ### ⚪ 資訊｜[身分] 官方 registry：網域驗證
 
@@ -105,7 +105,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 79｜fork 10｜語言 TypeScript｜建立 2025-05-12｜最後推送 2026-12-22
+⭐ 79｜fork 10｜語言 TypeScript｜建立 2025-05-12｜最後推送 2026-12-24
 
 ---
 

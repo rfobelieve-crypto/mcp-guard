@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `GLips/Figma-Context-MCP` |
 | 專案說明 | MCP server to provide Figma layout information to AI coding agents like Cursor |
-| 星數 / Fork | ⭐ 16475 / 1317 |
+| 星數 / Fork | ⭐ 16476 / 1318 |
 | 最後更新 | 2026-12-20 |
 | 授權 | MIT License |
 | npm 套件 | `figma-developer-mcp` |
 | 已掃描檔案 | 101 個 |
-| 檢查時間 | 2026-12-23 01:02 |
+| 檢查時間 | 2026-12-24 01:10 |
 
 ## 風險摘要
 
@@ -69,7 +69,7 @@
 
 > 證據：`API_KEY、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 3 天內有更新
+### ⚪ 資訊｜[維護] 最近 4 天內有更新
 
 專案仍在活躍維護中。
 
@@ -83,7 +83,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 16475｜fork 1317｜語言 TypeScript｜建立 2025-02-13｜最後推送 2026-12-20
+⭐ 16476｜fork 1318｜語言 TypeScript｜建立 2025-02-13｜最後推送 2026-12-20
 
 ---
 
