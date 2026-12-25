@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `KyuRish/mcp-dashboards` |
 | 專案說明 | A project board your AI agents and you share: they claim tickets and show proof, |
-| 星數 / Fork | ⭐ 54 / 12 |
-| 最後更新 | 2026-12-21 |
+| 星數 / Fork | ⭐ 55 / 12 |
+| 最後更新 | 2026-12-24 |
 | 授權 | Other |
 | npm 套件 | `mcp-dashboards` |
-| 已掃描檔案 | 150 個 |
-| 檢查時間 | 2026-12-24 01:16 |
+| 已掃描檔案 | 154 個 |
+| 檢查時間 | 2026-12-25 01:10 |
 
 ## 風險摘要
 
@@ -35,19 +35,19 @@
 
 確認它存取的路徑範圍，避免它能讀到憑證、金鑰或私人文件。「程式碼／版控工具」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`board-file.ts、board-store.ts、board-watch.ts、preview-server.ts、server.ts`
+> 證據：`src/board/board-file.ts、src/board/board-store.ts、src/board/board-watch.ts、src/board/ui/board.ts、src/server/preview-server.ts`
 
 ### 🔵 低｜[權限] 會讀取環境變數（符合宣稱用途）
 
 環境變數常存放 API 金鑰。確認它只讀自己需要的那幾個。「程式碼／版控工具」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`board-links.ts、board-watch.ts、index.ts、preview-server.ts、server.ts`
+> 證據：`src/board/board-links.ts、src/board/board-watch.ts、src/index.ts、src/server/preview-server.ts、src/server/server.ts`
 
 ### 🔵 低｜[權限] 會執行外部指令 / 開子行程（符合宣稱用途）
 
 這個 MCP 能在你的電腦上執行系統指令。「程式碼／版控工具」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`board-watch.ts、test/board-claim-end.test.mjs、test/board-flow.test.mjs、test/board-input-safety.test.mjs、test/board-owner-setup.test.mjs`
+> 證據：`src/board/board-watch.ts、test/board-claim-end.test.mjs、test/board-flow.test.mjs、test/board-input-safety.test.mjs、test/board-owner-setup.test.mjs`
 
 ### ⚪ 資訊｜[代理指令檔] 沒有代理指令檔
 
@@ -67,11 +67,11 @@
 
 > 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 3 天內有更新
+### ⚪ 資訊｜[維護] 最近 1 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-21`
+> 證據：`最後推送 2026-12-24`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -81,7 +81,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 54｜fork 12｜語言 TypeScript｜建立 2026-02-23｜最後推送 2026-12-21
+⭐ 55｜fork 12｜語言 TypeScript｜建立 2026-02-23｜最後推送 2026-12-24
 
 ---
 

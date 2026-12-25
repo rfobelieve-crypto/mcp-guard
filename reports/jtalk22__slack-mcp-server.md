@@ -5,13 +5,13 @@
 | 項目 | 內容 |
 |---|---|
 | 稽核對象 | `jtalk22/slack-mcp-server` |
-| 專案說明 | Put your agent inside your Slack. Zero bots, zero admin queues, no Business+ upg |
+| 專案說明 | Slack MCP server for Cursor, Claude Code, Claude Desktop, VS Code, Codex, and Ge |
 | 星數 / Fork | ⭐ 33 / 25 |
-| 最後更新 | 2026-12-23 |
+| 最後更新 | 2026-12-24 |
 | 授權 | MIT License |
 | npm 套件 | `@jtalk22/slack-mcp` |
-| 已掃描檔案 | 226 個 |
-| 檢查時間 | 2026-12-24 01:17 |
+| 已掃描檔案 | 232 個 |
+| 檢查時間 | 2026-12-25 01:11 |
 
 ## 風險摘要
 
@@ -41,13 +41,13 @@
 
 環境變數常存放 API 金鑰。確認它只讀自己需要的那幾個。「瀏覽器／網頁自動化」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`.github/workflows/docker-publish.yml、lib/first-run.js、lib/lifeboat.js、lib/message-provenance.js、lib/oauth-refresh.js`
+> 證據：`.github/workflows/docker-publish.yml、lib/first-run.js、lib/hosted-pitch.js、lib/lifeboat.js、lib/message-provenance.js`
 
 ### 🔵 低｜[權限] 會讀寫本機檔案（符合宣稱用途）
 
 確認它存取的路徑範圍，避免它能讀到憑證、金鑰或私人文件。「瀏覽器／網頁自動化」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`lib/app-setup.js、scripts/token-cli.js、test/review-5.1.test.js`
+> 證據：`lib/app-setup.js、scripts/token-cli.js、test/atomic-write.test.js、test/review-5.1.test.js`
 
 ### ⚪ 資訊｜[代理指令檔] 已掃描 5 個代理指令檔
 
@@ -55,7 +55,7 @@
 
 > 證據：`.claude/CLAUDE.md（Claude Code 專案指令（CLAUDE.md））、.claude/REPO.md（AI 客戶端設定目錄下的指令檔）、skills/slack-catch-up/SKILL.md（Agent Skill 指令（SKILL.md））、skills/slack-send-safely/SKILL.md（Agent Skill 指令（SKILL.md））、skills/slack-workflow-profiles/SKILL.md（Agent Skill 指令（SKILL.md））`
 
-### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 172 段 description）
+### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 174 段 description）
 
 沒有偵測到已知的注入樣式與隱藏字元。這不等於絕對安全，但常見的 tool poisoning 手法都沒有命中。
 
@@ -69,11 +69,11 @@
 
 > 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 1 天內有更新
+### ⚪ 資訊｜[維護] 最近 0 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-23`
+> 證據：`最後推送 2026-12-24`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -83,7 +83,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 33｜fork 25｜語言 JavaScript｜建立 2026-01-03｜最後推送 2026-12-23
+⭐ 33｜fork 25｜語言 JavaScript｜建立 2026-01-03｜最後推送 2026-12-24
 
 ---
 

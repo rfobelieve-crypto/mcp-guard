@@ -7,10 +7,10 @@
 | 稽核對象 | `mindstone/mcp-servers` |
 | 專案說明 | Production-ready MCP connectors for popular SaaS tools. Works with Claude Deskto |
 | 星數 / Fork | ⭐ 15 / 4 |
-| 最後更新 | 2026-12-23 |
+| 最後更新 | 2026-12-25 |
 | 授權 | Other |
 | 已掃描檔案 | 440 個 |
-| 檢查時間 | 2026-12-24 01:16 |
+| 檢查時間 | 2026-12-25 01:11 |
 
 ## 風險摘要
 
@@ -70,11 +70,11 @@
 
 > 證據：`API_KEY、PASSWORD、PRIVATE_KEY、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 1 天內有更新
+### ⚪ 資訊｜[維護] 最近 0 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-23`
+> 證據：`最後推送 2026-12-25`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -84,7 +84,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 15｜fork 4｜語言 TypeScript｜建立 2026-04-08｜最後推送 2026-12-23
+⭐ 15｜fork 4｜語言 TypeScript｜建立 2026-04-08｜最後推送 2026-12-25
 
 ---
 

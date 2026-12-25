@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `RetrogradeLabs/lune-mcp-server` |
 | 專案說明 | Official MCP server for Lune Research: search top-tier papers and methodology gu |
-| 星數 / Fork | ⭐ 4 / 1 |
+| 星數 / Fork | ⭐ 4 / 2 |
 | 最後更新 | 2026-12-21 |
 | 授權 | MIT License |
 | npm 套件 | `@retrograde-labs/lune-mcp-server` |
 | 已掃描檔案 | 88 個 |
-| 檢查時間 | 2026-12-24 01:18 |
+| 檢查時間 | 2026-12-25 01:12 |
 
 ## 風險摘要
 
@@ -67,7 +67,7 @@
 
 > 證據：`API_KEY、PASSWORD、PRIVATE_KEY、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 2 天內有更新
+### ⚪ 資訊｜[維護] 最近 3 天內有更新
 
 專案仍在活躍維護中。
 
@@ -81,7 +81,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 4｜fork 1｜語言 TypeScript｜建立 2026-05-10｜最後推送 2026-12-21
+⭐ 4｜fork 2｜語言 TypeScript｜建立 2026-05-10｜最後推送 2026-12-21
 
 ---
 

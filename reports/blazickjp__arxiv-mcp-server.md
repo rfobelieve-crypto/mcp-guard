@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `blazickjp/arxiv-mcp-server` |
 | 專案說明 | A local MCP server for agent literature work. Original-LaTeX section reads, BibT |
-| 星數 / Fork | ⭐ 3356 / 276 |
-| 最後更新 | 2026-12-11 |
+| 星數 / Fork | ⭐ 3358 / 277 |
+| 最後更新 | 2026-12-24 |
 | 授權 | Apache License 2.0 |
-| 已掃描檔案 | 109 個 |
-| 檢查時間 | 2026-12-24 01:14 |
+| 已掃描檔案 | 111 個 |
+| 檢查時間 | 2026-12-25 01:08 |
 
 ## 風險摘要
 
@@ -18,11 +18,11 @@
 
 ## 詳細發現
 
-### 🟡 中｜[權限] 會連往 11 個外部主機
+### 🟡 中｜[權限] 會連往 12 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`a9.com、api.semanticscholar.org、arxiv.example.com、arxiv.org、doi.org、export.arxiv.org、localhost.attacker.example、static.modelcontextprotocol.io、www.arxiv.org、www.schemastore.org…`
+> 證據：`a9.com、api.semanticscholar.org、arxiv.example.com、arxiv.org、doi.org、example.org、export.arxiv.org、localhost.attacker.example、static.modelcontextprotocol.io、www.arxiv.org…`
 
 ### 🔵 低｜[供應鏈] 有 15 個依賴未鎖定版本
 
@@ -46,7 +46,7 @@
 
 確認它存取的路徑範圍，避免它能讀到憑證、金鑰或私人文件。「開發框架／工具鏈」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`scripts/build-mcpb.sh、src/arxiv_mcp_server/arxiv_api.py、src/arxiv_mcp_server/resources/papers.py、src/arxiv_mcp_server/tools/citation_graph.py、src/arxiv_mcp_server/tools/latex_archive.py`
+> 證據：`scripts/build-mcpb.sh、scripts/smoke_installed_wheel.py、src/arxiv_mcp_server/arxiv_api.py、src/arxiv_mcp_server/resources/papers.py、src/arxiv_mcp_server/tools/citation_graph.py`
 
 ### ⚪ 資訊｜[代理指令檔] 已掃描 2 個代理指令檔
 
@@ -68,11 +68,11 @@
 
 > 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 12 天內有更新
+### ⚪ 資訊｜[維護] 最近 0 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-11`
+> 證據：`最後推送 2026-12-24`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -82,7 +82,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 3356｜fork 276｜語言 Python｜建立 2024-11-29｜最後推送 2026-12-11
+⭐ 3358｜fork 277｜語言 Python｜建立 2024-11-29｜最後推送 2026-12-24
 
 ---
 

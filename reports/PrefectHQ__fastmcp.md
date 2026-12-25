@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `PrefectHQ/fastmcp` |
 | 專案說明 | 🚀 The fast, Pythonic way to build MCP servers and clients. |
-| 星數 / Fork | ⭐ 29099 / 2800 |
-| 最後更新 | 2026-12-24 |
+| 星數 / Fork | ⭐ 29111 / 2810 |
+| 最後更新 | 2026-12-25 |
 | 授權 | Apache License 2.0 |
 | npm 套件 | `fastmcp-workspace`（registry 查無） |
-| 已掃描檔案 | 414 個 |
-| 檢查時間 | 2026-12-24 01:11 |
+| 已掃描檔案 | 415 個 |
+| 檢查時間 | 2026-12-25 01:05 |
 
 ## 風險摘要
 
@@ -29,11 +29,11 @@
 
 eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻可能來自外部輸入。請確認被執行的字串不可被使用者或遠端資料操控。
 
-### 🟡 中｜[權限] 會連往 59 個外部主機
+### 🟡 中｜[權限] 會連往 58 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`a.example、agents-md-generator.fastmcp.app、api.anthropic.com、api.example.com、api.mintlify.com、api.npmjs.org、api.prefect.cloud、api2.amplitude.com、app.example、app.prefect.cloud…`
+> 證據：`a.example、api.anthropic.com、api.example.com、api.mintlify.com、api.npmjs.org、api.prefect.cloud、api2.amplitude.com、app.example、app.prefect.cloud、archive.org…`
 
 ### 🔵 低｜[權限] 會執行外部指令 / 開子行程（符合宣稱用途）
 
@@ -45,7 +45,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 確認它存取的路徑範圍，避免它能讀到憑證、金鑰或私人文件。「開發框架／工具鏈」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`.agents/skills/release/scripts/smoke.py、.github/agentic/code-plans/backlog.json、.github/agentic/code-plans/digest.json、.github/agentic/code-plans/fix-batch.json、.github/agentic/code-plans/item.json`
+> 證據：`.agents/skills/release/scripts/smoke.py、.github/agentic/code-plans/backlog.json、.github/agentic/code-plans/digest.json、.github/agentic/code-plans/fix-batch.json、.github/agentic/code-plans/goals.json`
 
 ### 🔵 低｜[權限] 會讀取環境變數（符合宣稱用途）
 
@@ -53,7 +53,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`.agents/skills/release/scripts/smoke.py、.github/agentic/contributor_graph/main.py、.github/agentic/flows/backlog.py、.github/agentic/flows/fix_batch.py、.github/agentic/flows/item.py`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（178 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（150 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -71,7 +71,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 原始碼宣告了套件名但 registry 查不到，代表尚未發佈或用其他方式散布。
 
-### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 87 段 description）
+### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 123 段 description）
 
 沒有偵測到已知的注入樣式與隱藏字元。這不等於絕對安全，但常見的 tool poisoning 手法都沒有命中。
 
@@ -89,11 +89,11 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-24`
+> 證據：`最後推送 2026-12-25`
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 29099｜fork 2800｜語言 Python｜建立 2024-11-30｜最後推送 2026-12-24
+⭐ 29111｜fork 2810｜語言 Python｜建立 2024-11-30｜最後推送 2026-12-25
 
 ---
 

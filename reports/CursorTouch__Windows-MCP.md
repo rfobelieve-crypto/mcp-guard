@@ -6,35 +6,35 @@
 |---|---|
 | 稽核對象 | `CursorTouch/Windows-MCP` |
 | 專案說明 | MCP Server for Computer Use in Windows |
-| 星數 / Fork | ⭐ 13176 / 1411 |
+| 星數 / Fork | ⭐ 13208 / 1417 |
 | 最後更新 | 2026-12-24 |
 | 授權 | MIT License |
-| 已掃描檔案 | 299 個 |
-| 檢查時間 | 2026-12-24 01:11 |
+| 已掃描檔案 | 337 個 |
+| 檢查時間 | 2026-12-25 01:05 |
 
 ## 風險摘要
 
-🟡 中 1　🔵 低 5　⚪ 資訊 7
+🟡 中 1　🔵 低 4　⚪ 資訊 7
 
 ## 詳細發現
 
-### 🟡 中｜[權限] 會連往 14 個外部主機
+### 🟡 中｜[權限] 會連往 30 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`composio.dev、cursortouch.com、docs.github.com、docs.microsoft.com、internal.example、learn.microsoft.com、my-client.example.com、proxied.example、public.example、rebind.example…`
+> 證據：`127.0.0.1.example、a.example.com、b.example.com、chatgpt.com、claude.ai、cli.example.com、client.example、client.example.com、composio.dev、cursortouch.com…`
 
 ### 🔵 低｜[供應鏈] 有 17 個依賴未鎖定版本
 
 依賴沒有釘死版本，代表未來安裝時拉到的新版可能與你稽核過的內容不同。
 
-> 證據：`click>=8.2.1、comtypes>=1.4.15、dxcam>=0.3.0、fastmcp>=3.0、fuzzywuzzy>=0.18.0、markdownify>=1.1.0…`
+> 證據：`click>=8.2.1、comtypes>=1.4.15、dxcam>=0.3.0、fastmcp>=4.2、fuzzywuzzy>=0.18.0、markdownify>=1.1.0…`
 
 ### 🔵 低｜[權限] 會執行外部指令 / 開子行程（符合宣稱用途）
 
 這個 MCP 能在你的電腦上執行系統指令。「桌面／終端控制」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`src/windows_mcp/__main__.py、src/windows_mcp/desktop/control_consent.py、src/windows_mcp/powershell/service.py、src/windows_mcp/powershell/utils.py、src/windows_mcp/tools/app.py`
+> 證據：`src/windows_mcp/__main__.py、src/windows_mcp/desktop/control_consent.py、src/windows_mcp/powershell/jobs.py、src/windows_mcp/powershell/service.py、src/windows_mcp/powershell/utils.py`
 
 ### 🔵 低｜[權限] 會讀寫本機檔案（符合宣稱用途）
 
@@ -48,15 +48,11 @@
 
 > 證據：`src/windows_mcp/__main__.py、src/windows_mcp/config.py、src/windows_mcp/desktop/control_overlay_art.py、src/windows_mcp/desktop/flash_overlay.py、src/windows_mcp/desktop/screenshot.py`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（56 則）
-
-可能代表維護者回應不及，遇到問題時求助無門。
-
-### ⚪ 資訊｜[代理指令檔] 已掃描 2 個代理指令檔
+### ⚪ 資訊｜[代理指令檔] 已掃描 6 個代理指令檔
 
 這些檔案會被 AI 客戶端自動讀進模型上下文，內容等同於一段你不會逐字讀、模型卻完全服從的提示詞。即使本次沒有命中，安裝前也值得親自看過。
 
-> 證據：`.claude/skills/windows-mcp-tool-tester/SKILL.md（Agent Skill 指令（SKILL.md））、CLAUDE.md（Claude Code 專案指令（CLAUDE.md））`
+> 證據：`.claude/skills/windows-mcp-tool-tester/SKILL.md（Agent Skill 指令（SKILL.md））、CLAUDE.md（Claude Code 專案指令（CLAUDE.md））、plugins/windows-mcp/skills/windows-desktop-control/SKILL.md（Agent Skill 指令（SKILL.md））、plugins/windows-mcp/skills/windows-mcp-setup/SKILL.md（Agent Skill 指令（SKILL.md））、plugins/windows-mcp/skills/windows-mcp-troubleshooting/SKILL.md（Agent Skill 指令（SKILL.md））、src/windows_mcp/skills/windows-desktop-control/SKILL.md（Agent Skill 指令（SKILL.md））`
 
 ### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 20 段 description）
 
@@ -86,7 +82,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 13176｜fork 1411｜語言 Python｜建立 2025-05-13｜最後推送 2026-12-24
+⭐ 13208｜fork 1417｜語言 Python｜建立 2025-05-13｜最後推送 2026-12-24
 
 ---
 

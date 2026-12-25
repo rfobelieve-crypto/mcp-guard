@@ -5,12 +5,12 @@
 | 項目 | 內容 |
 |---|---|
 | 稽核對象 | `norman-finance/norman-mcp-server` |
-| 專案說明 | Official Norman Finance MCP server for ChatGPT, Claude and other assistants. Fin |
+| 專案說明 | Official Norman Finance MCP server for ChatGPT, Claude and other assistants. Inv |
 | 星數 / Fork | ⭐ 67 / 14 |
-| 最後更新 | 2026-12-23 |
+| 最後更新 | 2026-12-24 |
 | 授權 | MIT License |
-| 已掃描檔案 | 89 個 |
-| 檢查時間 | 2026-12-24 01:15 |
+| 已掃描檔案 | 93 個 |
+| 檢查時間 | 2026-12-25 01:10 |
 
 ## 風險摘要
 
@@ -42,7 +42,7 @@
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-23`
+> 證據：`最後推送 2026-12-24`
 
 ### ⚪ 資訊｜[身分] 官方 registry：網域驗證
 
@@ -52,7 +52,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 67｜fork 14｜語言 未標示｜建立 2025-04-16｜最後推送 2026-12-23
+⭐ 67｜fork 14｜語言 未標示｜建立 2025-04-16｜最後推送 2026-12-24
 
 ---
 
