@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `upstash/context7` |
 | 專案說明 | Context7 Platform -- Up-to-date docs for AI agents |
-| 星數 / Fork | ⭐ 66925 / 3426 |
-| 最後更新 | 2026-12-24 |
+| 星數 / Fork | ⭐ 66962 / 3427 |
+| 最後更新 | 2026-12-25 |
 | 授權 | MIT License |
 | npm 套件 | `@upstash/context7`（registry 查無） |
-| 已掃描檔案 | 393 個 |
-| 檢查時間 | 2026-12-25 01:05 |
+| 已掃描檔案 | 383 個 |
+| 檢查時間 | 2026-12-26 00:56 |
 
 ## 風險摘要
 
@@ -100,7 +100,7 @@ Always call for these cases. Agents often skip them:
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-24`
+> 證據：`最後推送 2026-12-25`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -110,7 +110,7 @@ Always call for these cases. Agents often skip them:
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 66925｜fork 3426｜語言 TypeScript｜建立 2025-03-26｜最後推送 2026-12-24
+⭐ 66962｜fork 3427｜語言 TypeScript｜建立 2025-03-26｜最後推送 2026-12-25
 
 ---
 

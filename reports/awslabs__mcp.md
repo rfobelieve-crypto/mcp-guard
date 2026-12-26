@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `awslabs/mcp` |
 | 專案說明 | Open source MCP Servers for AWS |
-| 星數 / Fork | ⭐ 10063 / 1984 |
+| 星數 / Fork | ⭐ 10065 / 1987 |
 | 最後更新 | 2026-12-24 |
 | 授權 | Apache License 2.0 |
 | 已掃描檔案 | 469 個 |
-| 檢查時間 | 2026-12-25 01:05 |
+| 檢查時間 | 2026-12-26 00:55 |
 
 ## 風險摘要
 
@@ -36,7 +36,7 @@
 
 > 證據：`.github/workflows/pull-request-lint.yml、samples/mcp-integration-with-kb/clients/client_server.py、samples/mcp-integration-with-nova-canvas/clients/client_server.py、src/amazon-bedrock-agentcore-mcp-server/awslabs/amazon_bedrock_agentcore_mcp_server/server.py、src/amazon-bedrock-agentcore-mcp-server/awslabs/amazon_bedrock_agentcore_mcp_server/tools/browser/browser_client.py`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（393 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（399 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -64,7 +64,7 @@
 
 > 證據：`API_KEY、PASSWORD、PRIVATE_KEY、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 1 天內有更新
+### ⚪ 資訊｜[維護] 最近 2 天內有更新
 
 專案仍在活躍維護中。
 
@@ -72,7 +72,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 10063｜fork 1984｜語言 Python｜建立 2025-03-21｜最後推送 2026-12-24
+⭐ 10065｜fork 1987｜語言 Python｜建立 2025-03-21｜最後推送 2026-12-24
 
 ---
 

@@ -7,11 +7,11 @@
 | 稽核對象 | `DIALLOUBE-RESEARCH/hypernatt-terminal` |
 | 專案說明 | Liquidation radar, Hyperliquid execution context and Li.Fi swap for AI agents. 6 |
 | 星數 / Fork | ⭐ 3 / 0 |
-| 最後更新 | 2026-11-23 |
+| 最後更新 | 2026-12-25 |
 | 授權 | MIT License |
 | npm 套件 | `natt-node-mcp`（registry 查無） |
-| 已掃描檔案 | 81 個 |
-| 檢查時間 | 2026-12-25 01:12 |
+| 已掃描檔案 | 82 個 |
+| 檢查時間 | 2026-12-26 01:03 |
 
 ## 風險摘要
 
@@ -67,11 +67,11 @@
 
 > 證據：`API_KEY、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 32 天內有更新
+### ⚪ 資訊｜[維護] 最近 1 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-11-23`
+> 證據：`最後推送 2026-12-25`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -81,7 +81,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 3｜fork 0｜語言 JavaScript｜建立 2026-05-30｜最後推送 2026-11-23
+⭐ 3｜fork 0｜語言 JavaScript｜建立 2026-05-30｜最後推送 2026-12-25
 
 ---
 

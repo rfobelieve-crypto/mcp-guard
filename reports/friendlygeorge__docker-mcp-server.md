@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `friendlygeorge/docker-mcp-server` |
 | 專案說明 | Docker MCP server designed for agents that need their containers to stay running |
-| 星數 / Fork | ⭐ 4 / 1 |
+| 星數 / Fork | ⭐ 4 / 2 |
 | 最後更新 | 2026-06-24 |
 | 授權 | MIT License |
 | npm 套件 | `@supernova123/docker-mcp-server` |
 | 已掃描檔案 | 55 個 |
-| 檢查時間 | 2026-12-25 01:12 |
+| 檢查時間 | 2026-12-26 01:03 |
 
 ## 風險摘要
 
@@ -81,7 +81,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 4｜fork 1｜語言 TypeScript｜建立 2026-06-10｜最後推送 2026-06-24
+⭐ 4｜fork 2｜語言 TypeScript｜建立 2026-06-10｜最後推送 2026-06-24
 
 ---
 

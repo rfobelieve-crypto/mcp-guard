@@ -6,15 +6,15 @@
 |---|---|
 | 稽核對象 | `mims-harvard/ToolUniverse` |
 | 專案說明 | Democratizing AI scientists with ToolUniverse |
-| 星數 / Fork | ⭐ 1961 / 310 |
-| 最後更新 | 2026-12-24 |
+| 星數 / Fork | ⭐ 1963 / 311 |
+| 最後更新 | 2026-12-25 |
 | 授權 | Apache License 2.0 |
 | 已掃描檔案 | 964 個 |
-| 檢查時間 | 2026-12-25 01:09 |
+| 檢查時間 | 2026-12-26 00:59 |
 
 ## 風險摘要
 
-🟠 高 6　🟡 中 4　🔵 低 4　⚪ 資訊 7
+🟠 高 6　🟡 中 4　🔵 低 5　⚪ 資訊 7
 
 ## 詳細發現
 
@@ -106,6 +106,10 @@
 
 > 證據：`benchmarks/bixbench/scripts/probe_tool_call.py、examples/agentic_streaming_example.py、examples/azure_openai_models_example.py、examples/benchmark_batch_vs_single.py、examples/benchmarks/labbench/cli_runtime.py`
 
+### 🔵 低｜[維護] 未處理 issue 偏多（72 則）
+
+可能代表維護者回應不及，遇到問題時求助無門。
+
 ### ⚪ 資訊｜[代理指令檔] 已掃描 566 個代理指令檔
 
 這些檔案會被 AI 客戶端自動讀進模型上下文，內容等同於一段你不會逐字讀、模型卻完全服從的提示詞。即使本次沒有命中，安裝前也值得親自看過。
@@ -126,11 +130,11 @@
 
 > 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 0 天內有更新
+### ⚪ 資訊｜[維護] 最近 1 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-24`
+> 證據：`最後推送 2026-12-25`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -140,7 +144,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 1961｜fork 310｜語言 Python｜建立 2025-03-03｜最後推送 2026-12-24
+⭐ 1963｜fork 311｜語言 Python｜建立 2025-03-03｜最後推送 2026-12-25
 
 ---
 

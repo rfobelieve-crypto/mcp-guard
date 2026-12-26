@@ -7,11 +7,11 @@
 | 稽核對象 | `davidmosiah/samsung-health-mcp` |
 | 專案說明 | Unofficial local-first MCP server for Samsung Health CSV/ZIP exports — activity, |
 | 星數 / Fork | ⭐ 25 / 5 |
-| 最後更新 | 2026-12-24 |
+| 最後更新 | 2026-12-25 |
 | 授權 | MIT License |
 | npm 套件 | `samsung-health-mcp-unofficial` |
-| 已掃描檔案 | 91 個 |
-| 檢查時間 | 2026-12-25 01:10 |
+| 已掃描檔案 | 92 個 |
+| 檢查時間 | 2026-12-26 01:01 |
 
 ## 風險摘要
 
@@ -23,7 +23,7 @@
 
 這個 MCP 能在你的電腦上執行系統指令。但它自述是「第三方 API 串接」，這類用途通常**不需要**這個能力。請確認這是必要功能，而不是多餘或被夾帶的權限。
 
-> 證據：`scripts/cli-ux-test.mjs、scripts/hermes-agent-manifest-test.mjs、scripts/incremental-cache-test.mjs、scripts/input-limits-test.mjs、scripts/smoke-http.mjs`
+> 證據：`scripts/claude-config-test.mjs、scripts/cli-ux-test.mjs、scripts/hermes-agent-manifest-test.mjs、scripts/incremental-cache-test.mjs、scripts/input-limits-test.mjs`
 
 ### 🟠 高｜[權限] ⚠ 會讀寫本機檔案（超出宣稱用途）
 
@@ -47,7 +47,7 @@
 
 環境變數常存放 API 金鑰。確認它只讀自己需要的那幾個。「第三方 API 串接」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`scripts/agent-readiness-test.mjs、scripts/cli-ux-test.mjs、scripts/export-parser-test.mjs、scripts/hermes-agent-manifest-test.mjs、scripts/incremental-cache-test.mjs`
+> 證據：`scripts/agent-readiness-test.mjs、scripts/claude-config-test.mjs、scripts/cli-ux-test.mjs、scripts/export-parser-test.mjs、scripts/hermes-agent-manifest-test.mjs`
 
 ### ⚪ 資訊｜[代理指令檔] 已掃描 4 個代理指令檔
 
@@ -73,7 +73,7 @@
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-24`
+> 證據：`最後推送 2026-12-25`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -83,7 +83,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 25｜fork 5｜語言 TypeScript｜建立 2026-05-07｜最後推送 2026-12-24
+⭐ 25｜fork 5｜語言 TypeScript｜建立 2026-05-07｜最後推送 2026-12-25
 
 ---
 

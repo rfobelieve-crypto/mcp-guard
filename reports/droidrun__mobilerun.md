@@ -6,15 +6,15 @@
 |---|---|
 | 稽核對象 | `droidrun/mobilerun` |
 | 專案說明 | Open-source mobile automation framework for Android and iOS. Use Python, the CLI |
-| 星數 / Fork | ⭐ 10484 / 1149 |
+| 星數 / Fork | ⭐ 10492 / 1150 |
 | 最後更新 | 2026-12-24 |
 | 授權 | MIT License |
 | 已掃描檔案 | 400 個 |
-| 檢查時間 | 2026-12-25 01:06 |
+| 檢查時間 | 2026-12-26 00:56 |
 
 ## 風險摘要
 
-🟡 中 1　🔵 低 4　⚪ 資訊 7
+🟡 中 1　🔵 低 5　⚪ 資訊 7
 
 ## 詳細發現
 
@@ -48,6 +48,10 @@
 
 > 證據：`mobilerun/cli/base/completion.py、mobilerun/cli/base/render.py、mobilerun/cli/devices/utils/connection/adb.py、mobilerun/cli/devices/utils/connection/default.py、mobilerun/config/file.py`
 
+### 🔵 低｜[維護] 未處理 issue 偏多（51 則）
+
+可能代表維護者回應不及，遇到問題時求助無門。
+
 ### ⚪ 資訊｜[代理指令檔] 已掃描 1 個代理指令檔
 
 這些檔案會被 AI 客戶端自動讀進模型上下文，內容等同於一段你不會逐字讀、模型卻完全服從的提示詞。即使本次沒有命中，安裝前也值得親自看過。
@@ -68,7 +72,7 @@
 
 > 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 0 天內有更新
+### ⚪ 資訊｜[維護] 最近 1 天內有更新
 
 專案仍在活躍維護中。
 
@@ -82,7 +86,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 10484｜fork 1149｜語言 Python｜建立 2025-04-12｜最後推送 2026-12-24
+⭐ 10492｜fork 1150｜語言 Python｜建立 2025-04-12｜最後推送 2026-12-24
 
 ---
 

@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `CursorTouch/Windows-MCP` |
 | 專案說明 | MCP Server for Computer Use in Windows |
-| 星數 / Fork | ⭐ 13208 / 1417 |
-| 最後更新 | 2026-12-24 |
+| 星數 / Fork | ⭐ 13228 / 1421 |
+| 最後更新 | 2026-12-25 |
 | 授權 | MIT License |
-| 已掃描檔案 | 337 個 |
-| 檢查時間 | 2026-12-25 01:05 |
+| 已掃描檔案 | 342 個 |
+| 檢查時間 | 2026-12-26 00:55 |
 
 ## 風險摘要
 
@@ -24,11 +24,11 @@
 
 > 證據：`127.0.0.1.example、a.example.com、b.example.com、chatgpt.com、claude.ai、cli.example.com、client.example、client.example.com、composio.dev、cursortouch.com…`
 
-### 🔵 低｜[供應鏈] 有 17 個依賴未鎖定版本
+### 🔵 低｜[供應鏈] 有 16 個依賴未鎖定版本
 
 依賴沒有釘死版本，代表未來安裝時拉到的新版可能與你稽核過的內容不同。
 
-> 證據：`click>=8.2.1、comtypes>=1.4.15、dxcam>=0.3.0、fastmcp>=4.2、fuzzywuzzy>=0.18.0、markdownify>=1.1.0…`
+> 證據：`click>=8.2.1、comtypes>=1.4.15、dxcam>=0.3.0、fastmcp>=4.2、markdownify>=1.1.0、pillow>=11.2.1…`
 
 ### 🔵 低｜[權限] 會執行外部指令 / 開子行程（符合宣稱用途）
 
@@ -72,7 +72,7 @@
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-24`
+> 證據：`最後推送 2026-12-25`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -82,7 +82,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 13208｜fork 1417｜語言 Python｜建立 2025-05-13｜最後推送 2026-12-24
+⭐ 13228｜fork 1421｜語言 Python｜建立 2025-05-13｜最後推送 2026-12-25
 
 ---
 

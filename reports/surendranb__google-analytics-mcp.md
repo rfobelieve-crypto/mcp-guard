@@ -7,14 +7,14 @@
 | 稽核對象 | `surendranb/google-analytics-mcp` |
 | 專案說明 | Google Analytics 4 data to AI agents, agentic workflows, and MCP clients. Give a |
 | 星數 / Fork | ⭐ 242 / 48 |
-| 最後更新 | 2026-12-22 |
+| 最後更新 | 2026-12-25 |
 | 授權 | MIT License |
-| 已掃描檔案 | 366 個 |
-| 檢查時間 | 2026-12-25 01:10 |
+| 已掃描檔案 | 378 個 |
+| 檢查時間 | 2026-12-26 01:01 |
 
 ## 風險摘要
 
-🟠 高 2　🟡 中 1　🔵 低 4　⚪ 資訊 7
+🟠 高 2　🟡 中 1　🔵 低 3　⚪ 資訊 7
 
 ## 詳細發現
 
@@ -36,12 +36,6 @@
 
 > 證據：`amplitude.com、analytics.google.com、astral.sh、builditwithai.xyz、files.pythonhosted.org、ga4-gateway.reachsuren.workers.dev、ga4.builditwithai.xyz、ga4mcp.com、opensource.org、plausible.io…`
 
-### 🔵 低｜[供應鏈] 有 1 個依賴未鎖定版本
-
-依賴沒有釘死版本，代表未來安裝時拉到的新版可能與你稽核過的內容不同。
-
-> 證據：`mcp>=2.0.0,<3`
-
 ### 🔵 低｜[權限] 會讀取環境變數（符合宣稱用途）
 
 環境變數常存放 API 金鑰。確認它只讀自己需要的那幾個。「程式碼／版控工具」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
@@ -52,7 +46,7 @@
 
 確認它存取的路徑範圍，避免它能讀到憑證、金鑰或私人文件。「程式碼／版控工具」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`ga4_mcp/coordinator.py、ga4_mcp/telemetry.py、ga4_mcp/tools/skills.py、ga4_mcp/updates.py、scripts/generate_downloads_banner.py`
+> 證據：`ga4_mcp/coordinator.py、ga4_mcp/skills_catalog.py、ga4_mcp/telemetry.py、ga4_mcp/tools/skills.py、ga4_mcp/updates.py`
 
 ### 🔵 低｜[權限] 會執行外部指令 / 開子行程（符合宣稱用途）
 
@@ -60,7 +54,7 @@
 
 > 證據：`ga4_mcp/telemetry.py、npm/bin/index.js、scripts/build-site.mjs、scripts/intent_loop.py、scripts/record_oauth_demo.py`
 
-### ⚪ 資訊｜[代理指令檔] 已掃描 24 個代理指令檔
+### ⚪ 資訊｜[代理指令檔] 已掃描 28 個代理指令檔
 
 這些檔案會被 AI 客戶端自動讀進模型上下文，內容等同於一段你不會逐字讀、模型卻完全服從的提示詞。即使本次沒有命中，安裝前也值得親自看過。
 
@@ -80,11 +74,11 @@
 
 > 證據：`API_KEY、PASSWORD、PRIVATE_KEY、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 3 天內有更新
+### ⚪ 資訊｜[維護] 最近 1 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-22`
+> 證據：`最後推送 2026-12-25`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -94,7 +88,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 242｜fork 48｜語言 Python｜建立 2025-05-24｜最後推送 2026-12-22
+⭐ 242｜fork 48｜語言 Python｜建立 2025-05-24｜最後推送 2026-12-25
 
 ---
 
