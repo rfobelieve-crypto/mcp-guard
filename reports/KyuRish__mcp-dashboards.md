@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `KyuRish/mcp-dashboards` |
 | 專案說明 | A project board your AI agents and you share: they claim tickets and show proof, |
-| 星數 / Fork | ⭐ 55 / 12 |
+| 星數 / Fork | ⭐ 56 / 12 |
 | 最後更新 | 2026-12-24 |
 | 授權 | Other |
 | npm 套件 | `mcp-dashboards` |
 | 已掃描檔案 | 154 個 |
-| 檢查時間 | 2026-12-26 01:01 |
+| 檢查時間 | 2026-12-27 00:28 |
 
 ## 風險摘要
 
@@ -67,7 +67,7 @@
 
 > 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 2 天內有更新
+### ⚪ 資訊｜[維護] 最近 3 天內有更新
 
 專案仍在活躍維護中。
 
@@ -81,7 +81,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 55｜fork 12｜語言 TypeScript｜建立 2026-02-23｜最後推送 2026-12-24
+⭐ 56｜fork 12｜語言 TypeScript｜建立 2026-02-23｜最後推送 2026-12-24
 
 ---
 

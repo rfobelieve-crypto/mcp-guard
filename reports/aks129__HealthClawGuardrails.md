@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `aks129/HealthClawGuardrails` |
 | 專案說明 | Open-source guardrails between AI agents and FHIR clinical data — PHI redaction, |
-| 星數 / Fork | ⭐ 37 / 15 |
-| 最後更新 | 2026-12-26 |
+| 星數 / Fork | ⭐ 37 / 14 |
+| 最後更新 | 2026-12-27 |
 | 授權 | MIT License |
 | npm 套件 | `healthclaw-guardrails-mcp`（registry 查無） |
 | 已掃描檔案 | 415 個 |
-| 檢查時間 | 2026-12-26 01:01 |
+| 檢查時間 | 2026-12-27 00:28 |
 
 ## 風險摘要
 
@@ -37,7 +37,7 @@ bidi 覆寫字元會讓「你在畫面上讀到的程式碼」與「編譯器實
 
 > 證據：`deploy/careagents/imessage_relay.py、openclaw/bot.py`
 
-### 🟡 中｜[權限] 會連往 43 個外部主機
+### 🟡 中｜[權限] 會連往 42 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
@@ -55,7 +55,7 @@ bidi 覆寫字元會讓「你在畫面上讀到的程式碼」與「編譯器實
 
 > 證據：`.github/workflows/careagents-deploy.yml、.github/workflows/careagents-drift.yml、.github/workflows/pr-risk.yml、.github/workflows/prod-watch.yml、api/index.py`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（237 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（248 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -87,7 +87,7 @@ bidi 覆寫字元會讓「你在畫面上讀到的程式碼」與「編譯器實
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-26`
+> 證據：`最後推送 2026-12-27`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -97,7 +97,7 @@ bidi 覆寫字元會讓「你在畫面上讀到的程式碼」與「編譯器實
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 37｜fork 15｜語言 Python｜建立 2025-03-31｜最後推送 2026-12-26
+⭐ 37｜fork 14｜語言 Python｜建立 2025-03-31｜最後推送 2026-12-27
 
 ---
 

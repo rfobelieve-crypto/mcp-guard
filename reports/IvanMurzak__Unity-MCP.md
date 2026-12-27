@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `IvanMurzak/Unity-MCP` |
 | 專案說明 | AI Skills, MCP Tools, and CLI for Unity Engine. Full AI develop and test loop. U |
-| 星數 / Fork | ⭐ 4894 / 439 |
+| 星數 / Fork | ⭐ 4896 / 439 |
 | 最後更新 | 2026-12-26 |
 | 授權 | Apache License 2.0 |
-| 已掃描檔案 | 430 個 |
-| 檢查時間 | 2026-12-26 00:58 |
+| 已掃描檔案 | 431 個 |
+| 檢查時間 | 2026-12-27 00:25 |
 
 ## 風險摘要
 
@@ -28,11 +28,11 @@
 
 eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻可能來自外部輸入。請確認被執行的字串不可被使用者或遠端資料操控。
 
-### 🟡 中｜[權限] 會連往 21 個外部主機
+### 🟡 中｜[權限] 會連往 24 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`ai-game.dev、api.nuget.org、cdn.packages.unity.com、discord.com、download.unity3d.com、example.invalid、ivanmurzak.github.io、license.unity3d.com、nodejs.org、old.example.com…`
+> 證據：`MCP.example.com、ai-game.dev、api.nuget.org、cdn.packages.unity.com、discord.com、download.unity3d.com、example.invalid、ivanmurzak.github.io、license.unity3d.com、mcp.example.com…`
 
 ### 🔵 低｜[權限] 會執行外部指令 / 開子行程（符合宣稱用途）
 
@@ -52,7 +52,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`.github/scripts/chain_feed.py、.github/scripts/docs-only.mjs、.github/scripts/docs-only.test.mjs、.github/workflows/test_cli.yml、cli/src/lib/types.ts`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（77 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（79 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -90,7 +90,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 4894｜fork 439｜語言 C#｜建立 2025-04-02｜最後推送 2026-12-26
+⭐ 4896｜fork 439｜語言 C#｜建立 2025-04-02｜最後推送 2026-12-26
 
 ---
 

@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `upstash/context7` |
 | 專案說明 | Context7 Platform -- Up-to-date docs for AI agents |
-| 星數 / Fork | ⭐ 66962 / 3427 |
+| 星數 / Fork | ⭐ 66991 / 3429 |
 | 最後更新 | 2026-12-25 |
 | 授權 | MIT License |
 | npm 套件 | `@upstash/context7`（registry 查無） |
 | 已掃描檔案 | 383 個 |
-| 檢查時間 | 2026-12-26 00:56 |
+| 檢查時間 | 2026-12-27 00:23 |
 
 ## 風險摘要
 
@@ -72,7 +72,7 @@ Always call for these cases. Agents often skip them:
 
 > 證據：`packages/admin-mcp/src/ui/console-html.ts、packages/admin-mcp/test/admin-mcp.test.ts、packages/admin-mcp/ui/demo/host.ts、packages/admin-mcp/ui/src/host.ts、packages/cli/src/__tests__/auth-utils.test.ts`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（100 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（104 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -96,7 +96,7 @@ Always call for these cases. Agents often skip them:
 
 > 證據：`API_KEY、PASSWORD、PRIVATE_KEY、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 0 天內有更新
+### ⚪ 資訊｜[維護] 最近 1 天內有更新
 
 專案仍在活躍維護中。
 
@@ -110,7 +110,7 @@ Always call for these cases. Agents often skip them:
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 66962｜fork 3427｜語言 TypeScript｜建立 2025-03-26｜最後推送 2026-12-25
+⭐ 66991｜fork 3429｜語言 TypeScript｜建立 2025-03-26｜最後推送 2026-12-25
 
 ---
 

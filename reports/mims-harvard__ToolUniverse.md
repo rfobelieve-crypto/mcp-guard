@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `mims-harvard/ToolUniverse` |
 | 專案說明 | Democratizing AI scientists with ToolUniverse |
-| 星數 / Fork | ⭐ 1963 / 311 |
-| 最後更新 | 2026-12-25 |
+| 星數 / Fork | ⭐ 1965 / 311 |
+| 最後更新 | 2026-12-26 |
 | 授權 | Apache License 2.0 |
 | 已掃描檔案 | 964 個 |
-| 檢查時間 | 2026-12-26 00:59 |
+| 檢查時間 | 2026-12-27 00:27 |
 
 ## 風險摘要
 
@@ -106,7 +106,7 @@
 
 > 證據：`benchmarks/bixbench/scripts/probe_tool_call.py、examples/agentic_streaming_example.py、examples/azure_openai_models_example.py、examples/benchmark_batch_vs_single.py、examples/benchmarks/labbench/cli_runtime.py`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（72 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（70 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -130,11 +130,11 @@
 
 > 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 1 天內有更新
+### ⚪ 資訊｜[維護] 最近 0 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-25`
+> 證據：`最後推送 2026-12-26`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -144,7 +144,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 1963｜fork 311｜語言 Python｜建立 2025-03-03｜最後推送 2026-12-25
+⭐ 1965｜fork 311｜語言 Python｜建立 2025-03-03｜最後推送 2026-12-26
 
 ---
 

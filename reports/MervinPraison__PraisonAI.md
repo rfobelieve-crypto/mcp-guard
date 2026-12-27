@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `MervinPraison/PraisonAI` |
 | 專案說明 | Open-source Python framework for AI agent teams. Run them in Telegram, Discord,  |
-| 星數 / Fork | ⭐ 10624 / 1762 |
-| 最後更新 | 2026-12-25 |
+| 星數 / Fork | ⭐ 10625 / 1768 |
+| 最後更新 | 2026-12-26 |
 | 授權 | MIT License |
 | 已掃描檔案 | 446 個 |
-| 檢查時間 | 2026-12-26 00:56 |
+| 檢查時間 | 2026-12-27 00:23 |
 
 ## 風險摘要
 
@@ -44,7 +44,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 環境變數常存放 API 金鑰。確認它只讀自己需要的那幾個。「瀏覽器／網頁自動化」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`.github/actions/claude-code-action/action.yml、.github/scripts/bot-pr-review-chain-selftest.js、.github/scripts/bot-pr-review-chain.js、.github/scripts/claude-owner-selftest.py、.github/scripts/outsider-review.js`
+> 證據：`.github/actions/claude-code-action/action.yml、.github/scripts/bot-pr-review-chain-selftest.js、.github/scripts/bot-pr-review-chain.js、.github/scripts/claude-fork-reviews.py、.github/scripts/claude-owner-selftest.py`
 
 ### 🔵 低｜[權限] 會讀寫本機檔案（符合宣稱用途）
 
@@ -56,9 +56,9 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 這個 MCP 能在你的電腦上執行系統指令。「瀏覽器／網頁自動化」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`.github/scripts/claude-owner-selftest.py、.github/scripts/outsider-review.js、.github/scripts/release-gate.js、examples/catalog/run_all_catalog_examples.py、examples/doctor/ci_integration.py`
+> 證據：`.github/scripts/claude-fork-reviews.py、.github/scripts/claude-owner-selftest.py、.github/scripts/outsider-review.js、.github/scripts/release-gate.js、examples/catalog/run_all_catalog_examples.py`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（94 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（165 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -68,7 +68,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`AGENTS.md（Agent 指令（AGENTS.md 慣例））、examples/cookbooks/release_brief/skills/release-brief/SKILL.md（Agent Skill 指令（SKILL.md））、examples/skills/pdf-processing/SKILL.md（Agent Skill 指令（SKILL.md））、src/praisonai-agents/.cursorrules（Cursor 規則）、src/praisonai-agents/AGENTS.md（Agent 指令（AGENTS.md 慣例））、src/praisonai-agents/tests/.windsurfrules（Windsurf 規則）…`
 
-### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 35 段 description）
+### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 36 段 description）
 
 沒有偵測到已知的注入樣式與隱藏字元。這不等於絕對安全，但常見的 tool poisoning 手法都沒有命中。
 
@@ -86,7 +86,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-25`
+> 證據：`最後推送 2026-12-26`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -96,7 +96,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 10624｜fork 1762｜語言 Python｜建立 2024-03-19｜最後推送 2026-12-25
+⭐ 10625｜fork 1768｜語言 Python｜建立 2024-03-19｜最後推送 2026-12-26
 
 ---
 
