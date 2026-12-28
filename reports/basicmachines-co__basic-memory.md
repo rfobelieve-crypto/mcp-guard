@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `basicmachines-co/basic-memory` |
 | 專案說明 | AI conversations that actually remember. Never re-explain your project to your A |
-| 星數 / Fork | ⭐ 5103 / 425 |
-| 最後更新 | 2026-12-25 |
+| 星數 / Fork | ⭐ 5124 / 429 |
+| 最後更新 | 2026-12-28 |
 | 授權 | GNU Affero General Public License v3.0 |
-| 已掃描檔案 | 439 個 |
-| 檢查時間 | 2026-12-27 00:25 |
+| 已掃描檔案 | 440 個 |
+| 檢查時間 | 2026-12-28 00:38 |
 
 ## 風險摘要
 
@@ -66,7 +66,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`.agents/skills/pythonic-code/scripts/run_evals.py、benchmarks/scripts/read_load_bench.py、benchmarks/scripts/write_load_bench.py、benchmarks/src/basic_memory_benchmarks/bm_runtime.py、benchmarks/src/basic_memory_benchmarks/llm/runners.py`
 
-### ⚪ 資訊｜[代理指令檔] 已掃描 64 個代理指令檔
+### ⚪ 資訊｜[代理指令檔] 已掃描 65 個代理指令檔
 
 這些檔案會被 AI 客戶端自動讀進模型上下文，內容等同於一段你不會逐字讀、模型卻完全服從的提示詞。即使本次沒有命中，安裝前也值得親自看過。
 
@@ -86,11 +86,11 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`API_KEY、PASSWORD、PRIVATE_KEY、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 2 天內有更新
+### ⚪ 資訊｜[維護] 最近 0 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-25`
+> 證據：`最後推送 2026-12-28`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -100,7 +100,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 5103｜fork 425｜語言 Python｜建立 2024-12-02｜最後推送 2026-12-25
+⭐ 5124｜fork 429｜語言 Python｜建立 2024-12-02｜最後推送 2026-12-28
 
 ---
 

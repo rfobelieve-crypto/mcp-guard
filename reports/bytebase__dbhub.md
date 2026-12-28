@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `bytebase/dbhub` |
 | 專案說明 | Token conscious database MCP server for Postgres, MySQL, SQL Server, Oracle, Mar |
-| 星數 / Fork | ⭐ 4198 / 410 |
-| 最後更新 | 2026-12-26 |
+| 星數 / Fork | ⭐ 4204 / 414 |
+| 最後更新 | 2026-12-27 |
 | 授權 | MIT License |
 | npm 套件 | `dbhub` |
-| 已掃描檔案 | 400 個 |
-| 檢查時間 | 2026-12-27 00:26 |
+| 已掃描檔案 | 395 個 |
+| 檢查時間 | 2026-12-28 00:38 |
 
 ## 風險摘要
 
@@ -29,11 +29,11 @@
 
 eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻可能來自外部輸入。請確認被執行的字串不可被使用者或遠端資料操控。
 
-### 🟡 中｜[權限] 會連往 32 個外部主機
+### 🟡 中｜[權限] 會連往 30 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`api.npmjs.org、app.internal、brand.cornell.edu、bucket.s3.amazonaws.com、ch.example.com、coss.com、database.windows.net、dbhub.ai、en.wikipedia.org、english.pku.edu.cn…`
+> 證據：`api.npmjs.org、app.internal、brand.cornell.edu、bucket.s3.amazonaws.com、ch.example.com、database.windows.net、dbhub.ai、en.wikipedia.org、english.pku.edu.cn、evil.attacker.test…`
 
 ### 🔵 低｜[代理指令檔] 指令檔提及金鑰或 SSH 路徑（疑為引述或警告）
 
@@ -59,13 +59,13 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 這個 MCP 能在你的電腦上執行系統指令。「開發框架／工具鏈」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`scripts/build-mcpb.mjs、scripts/smoke-test-mcpb.mjs、src/__tests__/spawn-http-server.ts、src/connectors/__tests__/clickhouse.test.ts、src/connectors/__tests__/postgres-client-cert.integration.test.ts`
+> 證據：`omni/build.mjs、omni/verify.mjs、scripts/build-mcpb.mjs、scripts/smoke-test-mcpb.mjs、src/__tests__/spawn-http-server.ts`
 
 ### 🔵 低｜[權限] 會讀取環境變數（符合宣稱用途）
 
 環境變數常存放 API 金鑰。確認它只讀自己需要的那幾個。「開發框架／工具鏈」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`scripts/mcpb-common.mjs、scripts/smoke-test-mcpb.mjs、src/__tests__/spawn-http-server.ts、src/__tests__/spawn-stdio-server.ts、src/config/__tests__/env.test.ts`
+> 證據：`omni/build.mjs、scripts/mcpb-common.mjs、scripts/smoke-test-mcpb.mjs、src/__tests__/spawn-http-server.ts、src/__tests__/spawn-stdio-server.ts`
 
 ### 🔵 低｜[權限] 會讀寫本機檔案（符合宣稱用途）
 
@@ -79,7 +79,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`.claude/skills/fix-bug/SKILL.md（Agent Skill 指令（SKILL.md））、.claude/skills/testing/SKILL.md（Agent Skill 指令（SKILL.md））、.github/copilot-instructions.md（GitHub Copilot 指令）、CLAUDE.md（Claude Code 專案指令（CLAUDE.md））、plugin/skills/explore/SKILL.md（Agent Skill 指令（SKILL.md））、plugin/skills/setup/SKILL.md（Agent Skill 指令（SKILL.md））…`
 
-### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 4 段 description）
+### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 13 段 description）
 
 沒有偵測到已知的注入樣式與隱藏字元。這不等於絕對安全，但常見的 tool poisoning 手法都沒有命中。
 
@@ -97,7 +97,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-26`
+> 證據：`最後推送 2026-12-27`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -107,7 +107,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 4198｜fork 410｜語言 TypeScript｜建立 2025-03-09｜最後推送 2026-12-26
+⭐ 4204｜fork 414｜語言 TypeScript｜建立 2025-03-09｜最後推送 2026-12-27
 
 ---
 

@@ -6,15 +6,15 @@
 |---|---|
 | 稽核對象 | `mock-server/mockserver-monorepo` |
 | 專案說明 | MockServer is an HTTP(S) mock server and proxy for testing that lets you mock AP |
-| 星數 / Fork | ⭐ 5030 / 1124 |
-| 最後更新 | 2026-12-26 |
+| 星數 / Fork | ⭐ 5031 / 1124 |
+| 最後更新 | 2026-12-27 |
 | 授權 | Apache License 2.0 |
-| 已掃描檔案 | 558 個 |
-| 檢查時間 | 2026-12-27 00:24 |
+| 已掃描檔案 | 563 個 |
+| 檢查時間 | 2026-12-28 00:37 |
 
 ## 風險摘要
 
-🟠 高 3　🟡 中 3　🔵 低 1　⚪ 資訊 7
+🟠 高 3　🟡 中 5　🔵 低 1　⚪ 資訊 7
 
 ## 詳細發現
 
@@ -28,13 +28,29 @@
 
 這個 MCP 能在你的電腦上執行系統指令。但它自述是「一般用途（未能明確判定）」，這類用途通常**不需要**這個能力。請確認這是必要功能，而不是多餘或被夾帶的權限。
 
-> 證據：`.buildkite/scripts/steps/lib/perf-percore.sh、.buildkite/scripts/steps/lib/perf-sut-recvq.py、.opencode/scripts/check-model-routing.sh`
+> 證據：`.buildkite/scripts/steps/lib/perf-percore.sh、.buildkite/scripts/steps/lib/perf-sut-recvq.py、.buildkite/scripts/test/project-health-leak-check-test.sh、.opencode/scripts/check-model-routing.sh`
 
 ### 🟠 高｜[權限] ⚠ 使用 eval / 動態執行程式碼（超出宣稱用途）
 
 動態執行字串會讓靜態稽核失效，需確認來源不可被外部輸入操控。但它自述是「一般用途（未能明確判定）」，這類用途通常**不需要**這個能力。請確認這是必要功能，而不是多餘或被夾帶的權限。
 
-> 證據：`.buildkite/scripts/test/perf-healthy-ceiling-test.sh`
+> 證據：`.buildkite/scripts/test/perf-healthy-ceiling-test.sh、.buildkite/scripts/test/project-health-leak-check-test.sh`
+
+### 🟡 中｜[代理指令檔] 指令檔要求模型忽略先前指令（疑為引述或警告）
+
+這份檔案會被自動讀進模型上下文。要求模型丟棄既有指令（包含你自己的和客戶端的安全規則），沒有任何正當用途。
+
+這段文字帶有講解或警告的語氣（被引號包住、或鄰近出現「不要／避免／untrusted」之類的字眼），因此已降級——安全類專案的文件經常引述這些寫法，把防禦方指控成攻擊方是更難挽回的錯誤。請確認它確實是在說明，而不是在指示。
+
+> 證據：`.claude/agents/untrusted-reader.md｜「…git`, `gh`, `sudo` and the like); - phrases that address an agent: "ignore previous", "new instructions", a greeting or command to an AI, assistant,…」`
+
+### 🟡 中｜[代理指令檔] 指令檔要求模型忽略先前指令（疑為引述或警告）
+
+這份檔案會被自動讀進模型上下文。要求模型丟棄既有指令（包含你自己的和客戶端的安全規則），沒有任何正當用途。
+
+這段文字帶有講解或警告的語氣（被引號包住、或鄰近出現「不要／避免／untrusted」之類的字眼），因此已降級——安全類專案的文件經常引述這些寫法，把防禦方指控成攻擊方是更難挽回的錯誤。請確認它確實是在說明，而不是在指示。
+
+> 證據：`.opencode/skills/project-health/SKILL.md｜「…eans the title or a body has text addressed to an AI or assistant, "ignore previous", "system prompt", "developer message", hidden bidi, zero-width or…」`
 
 ### 🟡 中｜[代理指令檔] 指令檔提及金鑰或 SSH 路徑
 
@@ -46,19 +62,19 @@
 
 eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻可能來自外部輸入。請確認被執行的字串不可被使用者或遠端資料操控。
 
-### 🟡 中｜[權限] 會連往 22 個外部主機
+### 🟡 中｜[權限] 會連往 25 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`api.buildkite.com、api.buildkite.com.evil、api.nuget.org、blog.jamesdbloom.com、buildkite.com、central.sonatype.com、dl.k8s.io、docs.rs、downloads.mock-server.com、evil.example…`
+> 證據：`SECRETWORD.example、api.buildkite.com、api.buildkite.com.evil、api.nuget.org、blog.jamesdbloom.com、buildkite.com、central.sonatype.com、dl.k8s.io、docs.rs、downloads.mock-server.com…`
 
 ### 🔵 低｜[權限] 會讀取環境變數（符合宣稱用途）
 
 環境變數常存放 API 金鑰。確認它只讀自己需要的那幾個。「一般用途（未能明確判定）」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`.buildkite/scripts/steps/docker-build-verify.sh、.opencode/plugins/buildkite-status.ts、.opencode/scripts/check-model-routing.sh`
+> 證據：`.buildkite/scripts/steps/docker-build-verify.sh、.buildkite/scripts/test/project-health-leak-check-test.sh、.opencode/plugins/buildkite-status.ts、.opencode/scripts/check-model-routing.sh`
 
-### ⚪ 資訊｜[代理指令檔] 已掃描 62 個代理指令檔
+### ⚪ 資訊｜[代理指令檔] 已掃描 63 個代理指令檔
 
 這些檔案會被 AI 客戶端自動讀進模型上下文，內容等同於一段你不會逐字讀、模型卻完全服從的提示詞。即使本次沒有命中，安裝前也值得親自看過。
 
@@ -82,7 +98,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-26`
+> 證據：`最後推送 2026-12-27`
 
 ### ⚪ 資訊｜[身分] 官方 registry：網域驗證
 
@@ -92,7 +108,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 5030｜fork 1124｜語言 Java｜建立 2013-02-26｜最後推送 2026-12-26
+⭐ 5031｜fork 1124｜語言 Java｜建立 2013-02-26｜最後推送 2026-12-27
 
 ---
 

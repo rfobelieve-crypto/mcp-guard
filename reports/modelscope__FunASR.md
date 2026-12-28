@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `modelscope/FunASR` |
 | 專案說明 | Open-source speech recognition toolkit for training, inference, streaming ASR, V |
-| 星數 / Fork | ⭐ 21472 / 2210 |
-| 最後更新 | 2026-12-26 |
+| 星數 / Fork | ⭐ 21485 / 2215 |
+| 最後更新 | 2026-12-28 |
 | 授權 | MIT License |
 | 已掃描檔案 | 413 個 |
-| 檢查時間 | 2026-12-27 00:23 |
+| 檢查時間 | 2026-12-28 00:36 |
 
 ## 風險摘要
 
@@ -20,7 +20,7 @@
 
 ### 🟠 高｜[權限] ⚠ 使用 eval / 動態執行程式碼（超出宣稱用途）
 
-動態執行字串會讓靜態稽核失效，需確認來源不可被外部輸入操控。但它自述是「瀏覽器／網頁自動化」，這類用途通常**不需要**這個能力。請確認這是必要功能，而不是多餘或被夾帶的權限。
+動態執行字串會讓靜態稽核失效，需確認來源不可被外部輸入操控。但它自述是「程式碼／版控工具」，這類用途通常**不需要**這個能力。請確認這是必要功能，而不是多餘或被夾帶的權限。
 
 > 證據：`examples/industrial_data_pretraining/fun_asr_nano/demo2.py、examples/industrial_data_pretraining/fun_asr_nano/model.py`
 
@@ -36,19 +36,19 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### 🔵 低｜[權限] 會讀取環境變數（符合宣稱用途）
 
-環境變數常存放 API 金鑰。確認它只讀自己需要的那幾個。「瀏覽器／網頁自動化」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
+環境變數常存放 API 金鑰。確認它只讀自己需要的那幾個。「程式碼／版控工具」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
 > 證據：`.github/workflows/publish-mcp-server.yml、.github/workflows/test-funasr-torch-package.yml、.github/workflows/test-numpy-compatibility.yml、docs/benchmark/vllm_official_native_20260907.json、examples/industrial_data_pretraining/fun_asr_nano/model.py`
 
 ### 🔵 低｜[權限] 會讀寫本機檔案（符合宣稱用途）
 
-確認它存取的路徑範圍，避免它能讀到憑證、金鑰或私人文件。「瀏覽器／網頁自動化」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
+確認它存取的路徑範圍，避免它能讀到憑證、金鑰或私人文件。「程式碼／版控工具」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`benchmark_vllm.py、examples/aishell/e_paraformer/utils/compute_wer.py、examples/aishell/e_paraformer/utils/extract_embeds.py、examples/aishell/e_paraformer/utils/postprocess_text_zh.py、examples/aishell/e_paraformer/utils/text2token.py`
+> 證據：`.github/workflows/test-offline-cpu-docker.yml、.github/workflows/test-online-cpu-docker.yml、benchmark_vllm.py、examples/aishell/e_paraformer/utils/compute_wer.py、examples/aishell/e_paraformer/utils/extract_embeds.py`
 
 ### 🔵 低｜[權限] 會執行外部指令 / 開子行程（符合宣稱用途）
 
-這個 MCP 能在你的電腦上執行系統指令。「瀏覽器／網頁自動化」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
+這個 MCP 能在你的電腦上執行系統指令。「程式碼／版控工具」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
 > 證據：`examples/industrial_data_pretraining/qwen3_asr/transcribe_vllm_offline.py`
 
@@ -60,7 +60,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 沒有偵測到已知的注入樣式與隱藏字元。這不等於絕對安全，但常見的 tool poisoning 手法都沒有命中。
 
-### ⚪ 資訊｜[權限] 判定用途：瀏覽器／網頁自動化
+### ⚪ 資訊｜[權限] 判定用途：程式碼／版控工具
 
 以下權限均以此用途為基準判斷是否合理。這類工具預期會用到：讀取環境變數、執行外部指令、讀寫本機檔案、連線外部主機。
 
@@ -74,7 +74,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-26`
+> 證據：`最後推送 2026-12-28`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -84,7 +84,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 21472｜fork 2210｜語言 Python｜建立 2022-11-24｜最後推送 2026-12-26
+⭐ 21485｜fork 2215｜語言 Python｜建立 2022-11-24｜最後推送 2026-12-28
 
 ---
 

@@ -7,11 +7,11 @@
 | 稽核對象 | `studiomeyer-io/mcp-video` |
 | 專案說明 | Cinema-grade video production MCP server — 8 tools for recording, editing, effec |
 | 星數 / Fork | ⭐ 8 / 2 |
-| 最後更新 | 2026-12-24 |
+| 最後更新 | 2026-12-28 |
 | 授權 | MIT License |
 | npm 套件 | `@studiomeyer/mcp-video` |
-| 已掃描檔案 | 78 個 |
-| 檢查時間 | 2026-12-27 00:29 |
+| 已掃描檔案 | 80 個 |
+| 檢查時間 | 2026-12-28 00:42 |
 
 ## 風險摘要
 
@@ -65,13 +65,13 @@
 
 安裝前先確認這些金鑰的權限範圍，盡量給最小權限、可隨時撤銷的憑證。
 
-> 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
+> 證據：`API_KEY、PASSWORD、PRIVATE_KEY、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 2 天內有更新
+### ⚪ 資訊｜[維護] 最近 0 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-24`
+> 證據：`最後推送 2026-12-28`
 
 ### ⚪ 資訊｜[身分] 官方 registry：網域驗證
 
@@ -81,7 +81,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 8｜fork 2｜語言 TypeScript｜建立 2026-03-14｜最後推送 2026-12-24
+⭐ 8｜fork 2｜語言 TypeScript｜建立 2026-03-14｜最後推送 2026-12-28
 
 ---
 

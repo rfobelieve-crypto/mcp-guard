@@ -7,11 +7,11 @@
 | 稽核對象 | `AIops-tools/Monitoring-AIops` |
 | 專案說明 | Governed SolarWinds Orion + PRTG ops: canned SWQL, alert rollup, 31 MCP tools (p |
 | 星數 / Fork | ⭐ 0 / 1 |
-| 最後更新 | 2026-11-14 |
+| 最後更新 | 2026-12-27 |
 | 授權 | MIT License |
 | npm 套件 | `@zw008/monitoring-aiops`（registry 查無） |
-| 已掃描檔案 | 102 個 |
-| 檢查時間 | 2026-12-27 00:30 |
+| 已掃描檔案 | 111 個 |
+| 檢查時間 | 2026-12-28 00:45 |
 
 ## 風險摘要
 
@@ -19,11 +19,11 @@
 
 ## 詳細發現
 
-### 🟡 中｜[權限] 會連往 4 個外部主機
+### 🟡 中｜[權限] 會連往 5 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`anthropic.com、glama.ai、smithery.ai、static.modelcontextprotocol.io`
+> 證據：`anthropic.com、example.invalid、glama.ai、smithery.ai、static.modelcontextprotocol.io`
 
 ### 🔵 低｜[供應鏈] 有 5 個依賴未鎖定版本
 
@@ -41,7 +41,7 @@
 
 確認它存取的路徑範圍，避免它能讀到憑證、金鑰或私人文件。「開發框架／工具鏈」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`.github/workflows/mcp-publish.yml、monitoring_aiops/config.py、monitoring_aiops/governance/audit.py、monitoring_aiops/governance/patterns.py、tests/test_cli_audited.py`
+> 證據：`monitoring_aiops/config.py、monitoring_aiops/governance/audit.py、monitoring_aiops/governance/patterns.py、scripts/ci.py、scripts/verify_ci_wheel.py`
 
 ### 🔵 低｜[權限] 會讀取環境變數（符合宣稱用途）
 
@@ -53,7 +53,7 @@
 
 這個 MCP 能在你的電腦上執行系統指令。「開發框架／工具鏈」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`tests/test_undo_executor.py`
+> 證據：`scripts/ci.py、scripts/verify_ci_wheel.py、tests/test_ci.py、tests/test_undo_executor.py`
 
 ### ⚪ 資訊｜[代理指令檔] 已掃描 1 個代理指令檔
 
@@ -79,11 +79,11 @@
 
 > 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 43 天內有更新
+### ⚪ 資訊｜[維護] 最近 1 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-11-14`
+> 證據：`最後推送 2026-12-27`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -93,7 +93,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 0｜fork 1｜語言 Python｜建立 2026-07-12｜最後推送 2026-11-14
+⭐ 0｜fork 1｜語言 Python｜建立 2026-07-12｜最後推送 2026-12-27
 
 ---
 
