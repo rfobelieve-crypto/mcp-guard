@@ -7,10 +7,10 @@
 | 稽核對象 | `mindstone/mcp-servers` |
 | 專案說明 | Production-ready MCP connectors for popular SaaS tools. Works with Claude Deskto |
 | 星數 / Fork | ⭐ 15 / 4 |
-| 最後更新 | 2026-12-27 |
+| 最後更新 | 2026-12-29 |
 | 授權 | Other |
 | 已掃描檔案 | 440 個 |
-| 檢查時間 | 2026-12-28 00:42 |
+| 檢查時間 | 2026-12-29 03:33 |
 
 ## 風險摘要
 
@@ -24,11 +24,11 @@
 
 > 證據：`connectors/browserbase/src/tools/agent-runs.ts｜「Start an agent run: an AI agent drives a cloud browser to accomplish a natural-language task (extract data, fill forms, 」`
 
-### 🟡 中｜[權限] 會連往 46 個外部主機
+### 🟡 中｜[權限] 會連往 48 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`COMPUTE.googleapis.com、acme.zendesk.com、api.browserbase.com、api.elevenlabs.io、api.example.com、api.machines.dev、app.example.com、auth.example.com、callback.example.com、callbacks.example.com…`
+> 證據：`COMPUTE.googleapis.com、a.test、acme.zendesk.com、api.browserbase.com、api.elevenlabs.io、api.example.com、api.machines.dev、app.example.com、auth.example.com、b.test…`
 
 ### 🔵 低｜[工具描述投毒] 工具描述異常冗長
 
@@ -46,7 +46,7 @@
 
 確認它存取的路徑範圍，避免它能讀到憑證、金鑰或私人文件。「瀏覽器／網頁自動化」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`connectors/apple-shortcuts/__tests__/run-input-path.test.ts、connectors/apple-shortcuts/src/index.ts、connectors/browser-automation/src/path-safety.ts、connectors/browser-automation/test/central-file-reads.test.ts、connectors/browser-automation/test/central-file-writes.test.ts`
+> 證據：`connectors/apple-shortcuts/__tests__/run-input-path.test.ts、connectors/apple-shortcuts/src/index.ts、connectors/browser-automation/src/path-safety.ts、connectors/browser-automation/src/saved-sign-ins.ts、connectors/browser-automation/test/central-file-reads.test.ts`
 
 ### 🔵 低｜[權限] 會執行外部指令 / 開子行程（符合宣稱用途）
 
@@ -74,7 +74,7 @@
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-27`
+> 證據：`最後推送 2026-12-29`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -84,7 +84,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 15｜fork 4｜語言 TypeScript｜建立 2026-04-08｜最後推送 2026-12-27
+⭐ 15｜fork 4｜語言 TypeScript｜建立 2026-04-08｜最後推送 2026-12-29
 
 ---
 

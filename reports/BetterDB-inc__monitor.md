@@ -7,11 +7,11 @@
 | 稽核對象 | `BetterDB-inc/monitor` |
 | 專案說明 | The Valkey and Redis monitor that fixes what it finds. Detects the problem, prop |
 | 星數 / Fork | ⭐ 2010 / 90 |
-| 最後更新 | 2026-12-27 |
+| 最後更新 | 2026-12-28 |
 | 授權 | Other |
 | npm 套件 | `betterdb-monitor`（registry 查無） |
 | 已掃描檔案 | 460 個 |
-| 檢查時間 | 2026-12-28 00:41 |
+| 檢查時間 | 2026-12-29 03:32 |
 
 ## 風險摘要
 
@@ -83,11 +83,11 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`API_KEY、PASSWORD、PRIVATE_KEY、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 0 天內有更新
+### ⚪ 資訊｜[維護] 最近 1 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-27`
+> 證據：`最後推送 2026-12-28`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -97,7 +97,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 2010｜fork 90｜語言 TypeScript｜建立 2025-12-29｜最後推送 2026-12-27
+⭐ 2010｜fork 90｜語言 TypeScript｜建立 2025-12-29｜最後推送 2026-12-28
 
 ---
 

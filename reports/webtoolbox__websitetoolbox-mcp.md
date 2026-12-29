@@ -7,11 +7,11 @@
 | 稽核對象 | `webtoolbox/websitetoolbox-mcp` |
 | 專案說明 | MCP server for Website Toolbox forum — exposes Categories, Topics, Posts, Users, |
 | 星數 / Fork | ⭐ 1 / 0 |
-| 最後更新 | 2026-12-12 |
+| 最後更新 | 2026-12-28 |
 | 授權 | 無 |
 | npm 套件 | `websitetoolbox-mcp` |
 | 已掃描檔案 | 12 個 |
-| 檢查時間 | 2026-12-28 00:42 |
+| 檢查時間 | 2026-12-29 03:34 |
 
 ## 風險摘要
 
@@ -29,7 +29,7 @@
 
 依賴用浮動版號，代表未來自動拉到的新版可能與你稽核過的內容不同。
 
-> 證據：`@modelcontextprotocol/sdk@^1.12.1、zod@^3.24.0、@types/node@^22.0.0、typescript@^5.7.0`
+> 證據：`@modelcontextprotocol/sdk@^1.12.1、zod@^4.6.7、@types/node@^22.0.0、typescript@^5.7.0`
 
 ### 🔵 低｜[權限] 會讀取環境變數（符合宣稱用途）
 
@@ -59,11 +59,11 @@
 
 > 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 16 天內有更新
+### ⚪ 資訊｜[維護] 最近 1 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-12`
+> 證據：`最後推送 2026-12-28`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -73,7 +73,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 1｜fork 0｜語言 TypeScript｜建立 2026-06-26｜最後推送 2026-12-12
+⭐ 1｜fork 0｜語言 TypeScript｜建立 2026-06-26｜最後推送 2026-12-28
 
 ---
 

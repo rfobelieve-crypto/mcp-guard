@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `arcadia-finance/mcp-server` |
 | 專案說明 | MCP server for Arcadia Finance. Manage concentrated liquidity positions with bui |
-| 星數 / Fork | ⭐ 5 / 1 |
+| 星數 / Fork | ⭐ 5 / 2 |
 | 最後更新 | 2026-12-14 |
 | 授權 | GNU Affero General Public License v3.0 |
 | npm 套件 | `@arcadia-finance/mcp-server` |
 | 已掃描檔案 | 137 個 |
-| 檢查時間 | 2026-12-28 00:41 |
+| 檢查時間 | 2026-12-29 03:33 |
 
 ## 風險摘要
 
@@ -63,7 +63,7 @@
 
 > 證據：`SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 13 天內有更新
+### ⚪ 資訊｜[維護] 最近 14 天內有更新
 
 專案仍在活躍維護中。
 
@@ -77,7 +77,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 5｜fork 1｜語言 TypeScript｜建立 2026-03-03｜最後推送 2026-12-14
+⭐ 5｜fork 2｜語言 TypeScript｜建立 2026-03-03｜最後推送 2026-12-14
 
 ---
 

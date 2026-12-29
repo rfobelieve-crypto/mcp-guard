@@ -7,10 +7,10 @@
 | 稽核對象 | `mock-server/mockserver-monorepo` |
 | 專案說明 | MockServer is an HTTP(S) mock server and proxy for testing that lets you mock AP |
 | 星數 / Fork | ⭐ 5031 / 1124 |
-| 最後更新 | 2026-12-27 |
+| 最後更新 | 2026-12-28 |
 | 授權 | Apache License 2.0 |
-| 已掃描檔案 | 563 個 |
-| 檢查時間 | 2026-12-28 00:37 |
+| 已掃描檔案 | 566 個 |
+| 檢查時間 | 2026-12-29 03:30 |
 
 ## 風險摘要
 
@@ -28,7 +28,7 @@
 
 這個 MCP 能在你的電腦上執行系統指令。但它自述是「一般用途（未能明確判定）」，這類用途通常**不需要**這個能力。請確認這是必要功能，而不是多餘或被夾帶的權限。
 
-> 證據：`.buildkite/scripts/steps/lib/perf-percore.sh、.buildkite/scripts/steps/lib/perf-sut-recvq.py、.buildkite/scripts/test/project-health-leak-check-test.sh、.opencode/scripts/check-model-routing.sh`
+> 證據：`.buildkite/scripts/steps/lib/perf-percore.sh、.buildkite/scripts/steps/lib/perf-sut-recvq.py、.buildkite/scripts/test/project-health-leak-check-test.sh`
 
 ### 🟠 高｜[權限] ⚠ 使用 eval / 動態執行程式碼（超出宣稱用途）
 
@@ -72,7 +72,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 環境變數常存放 API 金鑰。確認它只讀自己需要的那幾個。「一般用途（未能明確判定）」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`.buildkite/scripts/steps/docker-build-verify.sh、.buildkite/scripts/test/project-health-leak-check-test.sh、.opencode/plugins/buildkite-status.ts、.opencode/scripts/check-model-routing.sh`
+> 證據：`.buildkite/scripts/steps/docker-build-verify.sh、.buildkite/scripts/test/project-health-leak-check-test.sh、.opencode/plugins/buildkite-status.ts`
 
 ### ⚪ 資訊｜[代理指令檔] 已掃描 63 個代理指令檔
 
@@ -98,7 +98,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-27`
+> 證據：`最後推送 2026-12-28`
 
 ### ⚪ 資訊｜[身分] 官方 registry：網域驗證
 
@@ -108,7 +108,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 5031｜fork 1124｜語言 Java｜建立 2013-02-26｜最後推送 2026-12-27
+⭐ 5031｜fork 1124｜語言 Java｜建立 2013-02-26｜最後推送 2026-12-28
 
 ---
 

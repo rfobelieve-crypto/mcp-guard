@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `BeehiveInnovations/pal-mcp-server` |
 | 專案說明 | The power of Claude Code / GeminiCLI / CodexCLI + [Gemini / OpenAI / OpenRouter  |
-| 星數 / Fork | ⭐ 11936 / 1041 |
+| 星數 / Fork | ⭐ 11937 / 1042 |
 | 最後更新 | 2026-11-23 |
 | 授權 | Other |
 | 已掃描檔案 | 348 個 |
-| 檢查時間 | 2026-12-28 00:36 |
+| 檢查時間 | 2026-12-29 03:29 |
 
 ## 風險摘要
 
@@ -54,7 +54,7 @@
 
 > 證據：`clink/agents/base.py、run-server.sh、simulator_tests/test_analyze_validation.py、simulator_tests/test_codereview_validation.py、simulator_tests/test_debug_validation.py`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（155 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（156 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -82,7 +82,7 @@
 
 > 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 35 天內有更新
+### ⚪ 資訊｜[維護] 最近 36 天內有更新
 
 專案仍在活躍維護中。
 
@@ -90,7 +90,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 11936｜fork 1041｜語言 Python｜建立 2025-06-08｜最後推送 2026-11-23
+⭐ 11937｜fork 1042｜語言 Python｜建立 2025-06-08｜最後推送 2026-11-23
 
 ---
 

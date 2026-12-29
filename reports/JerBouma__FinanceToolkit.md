@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `JerBouma/FinanceToolkit` |
 | 專案說明 | Transparent, open-source financial analysis in Python with 1,400+ metrics for ra |
-| 星數 / Fork | ⭐ 5707 / 689 |
-| 最後更新 | 2026-12-27 |
+| 星數 / Fork | ⭐ 5716 / 693 |
+| 最後更新 | 2026-12-28 |
 | 授權 | MIT License |
 | 已掃描檔案 | 404 個 |
-| 檢查時間 | 2026-12-28 00:37 |
+| 檢查時間 | 2026-12-29 03:30 |
 
 ## 風險摘要
 
@@ -24,11 +24,11 @@
 
 > 證據：`.github/scripts/release.py、financetoolkit/mcp_server/mcp_controller.py`
 
-### 🟡 中｜[權限] 會連往 139 個外部主機
+### 🟡 中｜[權限] 會連往 155 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`api.bls.gov、api.finra.org、api.fiscaldata.treasury.gov、api.imf.org、api.manager.ece.iiasa.ac.at、api.riksbank.se、api.statistiken.bundesbank.de、api.stlouisfed.org、api.worldbank.org、apisidra.ibge.gov.br…`
+> 證據：`announcements.asx.com.au、api.bls.gov、api.finra.org、api.fiscaldata.treasury.gov、api.imf.org、api.manager.ece.iiasa.ac.at、api.riksbank.se、api.statistiken.bundesbank.de、api.stlouisfed.org、api.worldbank.org…`
 
 ### 🔵 低｜[供應鏈] 有 8 個依賴未鎖定版本
 
@@ -54,7 +54,7 @@
 
 > 證據：`assets/skills/GEMINI.md（Gemini CLI 指令）、plugins/chatgpt/skills/get-started/SKILL.md（Agent Skill 指令（SKILL.md））、plugins/claude/skills/financial-analysis/SKILL.md（Agent Skill 指令（SKILL.md））`
 
-### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 67 段 description）
+### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 68 段 description）
 
 沒有偵測到已知的注入樣式與隱藏字元。這不等於絕對安全，但常見的 tool poisoning 手法都沒有命中。
 
@@ -72,7 +72,7 @@
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-27`
+> 證據：`最後推送 2026-12-28`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -82,7 +82,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 5707｜fork 689｜語言 Python｜建立 2019-04-08｜最後推送 2026-12-27
+⭐ 5716｜fork 693｜語言 Python｜建立 2019-04-08｜最後推送 2026-12-28
 
 ---
 

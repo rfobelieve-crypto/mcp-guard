@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `repowise-dev/repowise` |
 | 專案說明 | More than a code graph - an open source index that joins your code to its past b |
-| 星數 / Fork | ⭐ 8702 / 1312 |
+| 星數 / Fork | ⭐ 8715 / 1312 |
 | 最後更新 | 2026-12-28 |
 | 授權 | GNU Affero General Public License v3.0 |
 | npm 套件 | `repowise-root`（registry 查無） |
 | 已掃描檔案 | 472 個 |
-| 檢查時間 | 2026-12-28 00:37 |
+| 檢查時間 | 2026-12-29 03:30 |
 
 ## 風險摘要
 
@@ -49,7 +49,7 @@
 
 > 證據：`packages/cli/src/repowise/cli/_helpers/markers.py、packages/cli/src/repowise/cli/agent_targets/types.py、packages/cli/src/repowise/cli/ci.py、packages/cli/src/repowise/cli/commands/augment_cmd/bash_staleness.py、packages/cli/src/repowise/cli/commands/augment_cmd/decision_capture.py`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（642 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（579 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -91,7 +91,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 8702｜fork 1312｜語言 Python｜建立 2026-03-23｜最後推送 2026-12-28
+⭐ 8715｜fork 1312｜語言 Python｜建立 2026-03-23｜最後推送 2026-12-28
 
 ---
 

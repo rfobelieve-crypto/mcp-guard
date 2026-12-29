@@ -1,21 +1,21 @@
 # MCP 安檢報告：akutishevsky/nutrition-mcp
 
-> **結論：🟡 需人工複核**　發現 2 項高風險項目，請逐項讀懂後再決定。
+> **結論：🟡 需人工複核**　發現 3 項高風險項目，請逐項讀懂後再決定。
 
 | 項目 | 內容 |
 |---|---|
 | 稽核對象 | `akutishevsky/nutrition-mcp` |
 | 專案說明 | A remote MCP server for personal nutrition tracking — log meals, track macros, a |
-| 星數 / Fork | ⭐ 129 / 41 |
-| 最後更新 | 2026-12-26 |
+| 星數 / Fork | ⭐ 133 / 41 |
+| 最後更新 | 2026-12-28 |
 | 授權 | MIT License |
 | npm 套件 | `nutrition-mcp` |
-| 已掃描檔案 | 316 個 |
-| 檢查時間 | 2026-12-28 00:41 |
+| 已掃描檔案 | 341 個 |
+| 檢查時間 | 2026-12-29 03:33 |
 
 ## 風險摘要
 
-🟠 高 2　🟡 中 2　🔵 低 3　⚪ 資訊 7
+🟠 高 3　🟡 中 2　🔵 低 3　⚪ 資訊 7
 
 ## 詳細發現
 
@@ -31,21 +31,27 @@
 
 > 證據：`public/widgets/activity-credit.test.ts、public/widgets/activity-widgets.test.ts、public/widgets/i18n-plural.test.ts、public/widgets/import-energy.test.ts、public/widgets/import-provenance.test.ts`
 
+### 🟠 高｜[權限] ⚠ 會執行外部指令 / 開子行程（超出宣稱用途）
+
+這個 MCP 能在你的電腦上執行系統指令。但它自述是「檔案系統存取」，這類用途通常**不需要**這個能力。請確認這是必要功能，而不是多餘或被夾帶的權限。
+
+> 證據：`scripts/smoke-image.ts`
+
 ### 🟡 中｜[權限] 使用動態執行（eval）需額外留意
 
 eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻可能來自外部輸入。請確認被執行的字串不可被使用者或遠端資料操控。
 
-### 🟡 中｜[權限] 會連往 54 個外部主機
+### 🟡 中｜[權限] 會連往 57 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`-a.example、a-.example、a-b.example、a.example、accounts.google.com、analytics.google.com、api.nal.usda.gov、c.bing.com、cdn.jsdelivr.net、chatgpt.com…`
+> 證據：`-a.example、a-.example、a-b.example、a.example、accounts.google.com、analytics.google.com、api.nal.usda.gov、blog.myfitnesspal.com、c.bing.com、cdn.jsdelivr.net…`
 
-### 🔵 低｜[供應鏈] 有 5 個依賴未鎖定版本
+### 🔵 低｜[供應鏈] 有 7 個依賴未鎖定版本
 
 依賴用浮動版號，代表未來自動拉到的新版可能與你稽核過的內容不同。
 
-> 證據：`@modelcontextprotocol/client@^2.4.0、@modelcontextprotocol/server@^2.4.0、@supabase/supabase-js@^2.119.0、hono@^4.13.17、zod@^4.6.7`
+> 證據：`@hono/zod-openapi@^1.7.0、@modelcontextprotocol/client@^2.6.0、@modelcontextprotocol/server@^2.6.0、@supabase/supabase-js@^2.121.0、hono@^4.13.28、zod@^4.6.7…`
 
 ### 🔵 低｜[權限] 會讀取環境變數（符合宣稱用途）
 
@@ -65,7 +71,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`CLAUDE.md（Claude Code 專案指令（CLAUDE.md））、public/llms.txt（給模型讀的站點說明（llms.txt））`
 
-### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 308 段 description）
+### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 314 段 description）
 
 沒有偵測到已知的注入樣式與隱藏字元。這不等於絕對安全，但常見的 tool poisoning 手法都沒有命中。
 
@@ -83,7 +89,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-26`
+> 證據：`最後推送 2026-12-28`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -93,7 +99,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 129｜fork 41｜語言 TypeScript｜建立 2026-03-08｜最後推送 2026-12-26
+⭐ 133｜fork 41｜語言 TypeScript｜建立 2026-03-08｜最後推送 2026-12-28
 
 ---
 
