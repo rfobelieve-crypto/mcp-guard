@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `ChromeDevTools/chrome-devtools-mcp` |
 | 專案說明 | Chrome DevTools for coding agents |
-| 星數 / Fork | ⭐ 64921 / 4622 |
-| 最後更新 | 2026-12-28 |
+| 星數 / Fork | ⭐ 64967 / 4623 |
+| 最後更新 | 2026-12-29 |
 | 授權 | BSD 3-Clause "New" or "Revised" License |
 | npm 套件 | `chrome-devtools-mcp` |
-| 已掃描檔案 | 385 個 |
-| 檢查時間 | 2026-12-29 03:29 |
+| 已掃描檔案 | 387 個 |
+| 檢查時間 | 2026-12-30 01:46 |
 
 ## 風險摘要
 
@@ -37,11 +37,11 @@
 
 eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻可能來自外部輸入。請確認被執行的字串不可被使用者或遠端資料操控。
 
-### 🟡 中｜[權限] 會連往 53 個外部主機
+### 🟡 中｜[權限] 會連往 54 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`127.0.0.1.example.com、a.com、a.example、agent-plugins.org、allowed.example、allowed.example.com、app.dev.localhost、b.com、b.example、blocked.example…`
+> 證據：`127.0.0.1.example.com、a.com、a.example、agent-plugins.org、ajv.js.org、allowed.example、allowed.example.com、app.dev.localhost、b.com、b.example…`
 
 ### 🔵 低｜[權限] 會讀寫本機檔案（符合宣稱用途）
 
@@ -67,7 +67,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`AGENTS.md（Agent 指令（AGENTS.md 慣例））、skills/a11y-debugging/SKILL.md（Agent Skill 指令（SKILL.md））、skills/chrome-devtools-cli/SKILL.md（Agent Skill 指令（SKILL.md））、skills/chrome-devtools/SKILL.md（Agent Skill 指令（SKILL.md））、skills/cookie-debugging/SKILL.md（Agent Skill 指令（SKILL.md））、skills/debug-optimize-lcp/SKILL.md（Agent Skill 指令（SKILL.md））…`
 
-### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 99 段 description）
+### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 100 段 description）
 
 沒有偵測到已知的注入樣式與隱藏字元。這不等於絕對安全，但常見的 tool poisoning 手法都沒有命中。
 
@@ -81,11 +81,11 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 1 天內有更新
+### ⚪ 資訊｜[維護] 最近 0 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-28`
+> 證據：`最後推送 2026-12-29`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -95,7 +95,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 64921｜fork 4622｜語言 TypeScript｜建立 2025-09-11｜最後推送 2026-12-28
+⭐ 64967｜fork 4623｜語言 TypeScript｜建立 2025-09-11｜最後推送 2026-12-29
 
 ---
 

@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `bytebase/dbhub` |
 | 專案說明 | Token conscious database MCP server for Postgres, MySQL, SQL Server, Oracle, Mar |
-| 星數 / Fork | ⭐ 4211 / 415 |
+| 星數 / Fork | ⭐ 4222 / 419 |
 | 最後更新 | 2026-12-29 |
 | 授權 | MIT License |
 | npm 套件 | `dbhub` |
 | 已掃描檔案 | 400 個 |
-| 檢查時間 | 2026-12-29 03:31 |
+| 檢查時間 | 2026-12-30 01:49 |
 
 ## 風險摘要
 
@@ -29,7 +29,7 @@
 
 eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻可能來自外部輸入。請確認被執行的字串不可被使用者或遠端資料操控。
 
-### 🟡 中｜[權限] 會連往 30 個外部主機
+### 🟡 中｜[權限] 會連往 29 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
@@ -41,7 +41,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 這段文字帶有講解或警告的語氣（被引號包住、或鄰近出現「不要／避免／untrusted」之類的字眼），因此已降級——安全類專案的文件經常引述這些寫法，把防禦方指控成攻擊方是更難挽回的錯誤。請確認它確實是在說明，而不是在指示。
 
-> 證據：`CLAUDE.md｜「…Y_FINGERPRINT` - SSH config file support: Automatically reads from `~/.ssh/config` when using host aliases - Implementation in `src/utils/ssh-tun…」`
+> 證據：`CLAUDE.md｜「…Y_FINGERPRINT` - SSH config file support: Automatically reads from `~/.ssh/config` when using host aliases - `src/config/ssh.ts` merges host alia…」`
 
 ### 🔵 低｜[供應鏈] 有 32 個依賴未鎖定版本
 
@@ -59,19 +59,19 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 這個 MCP 能在你的電腦上執行系統指令。「開發框架／工具鏈」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`omni/build.mjs、omni/verify.mjs、scripts/build-mcpb.mjs、scripts/smoke-test-mcpb.mjs、src/__tests__/spawn-http-server.ts`
+> 證據：`omni/build.mjs、omni/verify.mjs、scripts/build-mcpb.mjs、scripts/smoke-test-mcpb.mjs、scripts/sync-version.mjs`
 
 ### 🔵 低｜[權限] 會讀取環境變數（符合宣稱用途）
 
 環境變數常存放 API 金鑰。確認它只讀自己需要的那幾個。「開發框架／工具鏈」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`omni/build.mjs、scripts/mcpb-common.mjs、scripts/smoke-test-mcpb.mjs、src/__tests__/spawn-http-server.ts、src/__tests__/spawn-stdio-server.ts`
+> 證據：`omni/build.mjs、scripts/mcpb-common.mjs、scripts/smoke-test-mcpb.mjs、src/__tests__/plugin-consistency.test.ts、src/__tests__/spawn-http-server.ts`
 
 ### 🔵 低｜[權限] 會讀寫本機檔案（符合宣稱用途）
 
 確認它存取的路徑範圍，避免它能讀到憑證、金鑰或私人文件。「開發框架／工具鏈」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`scripts/sync-version.mjs、src/__tests__/config-file-reload.ts、src/__tests__/plugin-consistency.test.ts、src/__tests__/spawn-http-server.ts、src/__tests__/spawn-stdio-server.ts`
+> 證據：`scripts/sync-version.mjs、src/__fixtures__/helpers.ts、src/__tests__/config-file-reload.ts、src/__tests__/plugin-consistency.test.ts、src/__tests__/spawn-http-server.ts`
 
 ### ⚪ 資訊｜[代理指令檔] 已掃描 7 個代理指令檔
 
@@ -79,7 +79,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`.claude/skills/fix-bug/SKILL.md（Agent Skill 指令（SKILL.md））、.claude/skills/testing/SKILL.md（Agent Skill 指令（SKILL.md））、.github/copilot-instructions.md（GitHub Copilot 指令）、CLAUDE.md（Claude Code 專案指令（CLAUDE.md））、plugin/skills/explore/SKILL.md（Agent Skill 指令（SKILL.md））、plugin/skills/setup/SKILL.md（Agent Skill 指令（SKILL.md））…`
 
-### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 14 段 description）
+### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 9 段 description）
 
 沒有偵測到已知的注入樣式與隱藏字元。這不等於絕對安全，但常見的 tool poisoning 手法都沒有命中。
 
@@ -91,7 +91,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 安裝前先確認這些金鑰的權限範圍，盡量給最小權限、可隨時撤銷的憑證。
 
-> 證據：`PASSWORD、SECRET、TOKEN`
+> 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
 ### ⚪ 資訊｜[維護] 最近 0 天內有更新
 
@@ -107,7 +107,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 4211｜fork 415｜語言 TypeScript｜建立 2025-03-09｜最後推送 2026-12-29
+⭐ 4222｜fork 419｜語言 TypeScript｜建立 2025-03-09｜最後推送 2026-12-29
 
 ---
 

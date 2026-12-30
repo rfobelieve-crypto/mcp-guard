@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `repowise-dev/repowise` |
 | 專案說明 | More than a code graph - an open source index that joins your code to its past b |
-| 星數 / Fork | ⭐ 8715 / 1312 |
-| 最後更新 | 2026-12-28 |
+| 星數 / Fork | ⭐ 8719 / 1313 |
+| 最後更新 | 2026-12-29 |
 | 授權 | GNU Affero General Public License v3.0 |
 | npm 套件 | `repowise-root`（registry 查無） |
 | 已掃描檔案 | 472 個 |
-| 檢查時間 | 2026-12-29 03:30 |
+| 檢查時間 | 2026-12-30 01:48 |
 
 ## 風險摘要
 
@@ -49,7 +49,7 @@
 
 > 證據：`packages/cli/src/repowise/cli/_helpers/markers.py、packages/cli/src/repowise/cli/agent_targets/types.py、packages/cli/src/repowise/cli/ci.py、packages/cli/src/repowise/cli/commands/augment_cmd/bash_staleness.py、packages/cli/src/repowise/cli/commands/augment_cmd/decision_capture.py`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（579 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（589 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -77,11 +77,11 @@
 
 > 證據：`API_KEY、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 0 天內有更新
+### ⚪ 資訊｜[維護] 最近 1 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-28`
+> 證據：`最後推送 2026-12-29`
 
 ### ⚪ 資訊｜[身分] 官方 registry：網域驗證
 
@@ -91,7 +91,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 8715｜fork 1312｜語言 Python｜建立 2026-03-23｜最後推送 2026-12-28
+⭐ 8719｜fork 1313｜語言 Python｜建立 2026-03-23｜最後推送 2026-12-29
 
 ---
 

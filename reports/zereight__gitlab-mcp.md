@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `zereight/gitlab-mcp` |
 | 專案說明 | MCP server for GitLab: 294 tools for projects, MRs, issues, pipelines, wikis and |
-| 星數 / Fork | ⭐ 2172 / 392 |
-| 最後更新 | 2026-12-29 |
+| 星數 / Fork | ⭐ 2174 / 393 |
+| 最後更新 | 2026-12-30 |
 | 授權 | MIT License |
 | npm 套件 | `@zereight/mcp-gitlab` |
 | 已掃描檔案 | 400 個 |
-| 檢查時間 | 2026-12-29 03:32 |
+| 檢查時間 | 2026-12-30 01:50 |
 
 ## 風險摘要
 
@@ -37,11 +37,11 @@ npm/pnpm 安裝過程就會執行這段指令——你還沒使用它，程式�
 
 > 證據：`"prepare": "npm run build"`
 
-### 🟡 中｜[權限] 會連往 60 個外部主機
+### 🟡 中｜[權限] 會連往 51 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`GITLAB.INTERNAL.COM、a.com、a.example、about.gitlab.com、admin.internal.example、anything.example、api.internal.com、api.securityscorecards.dev、attacker.example、b.com…`
+> 證據：`a.com、a.example、about.gitlab.com、admin.internal.example、api.securityscorecards.dev、approvals.example.com、attacker.example、b.com、b.example、chatgpt.com…`
 
 ### 🔵 低｜[供應鏈] 有 37 個依賴未鎖定版本
 
@@ -79,7 +79,7 @@ npm/pnpm 安裝過程就會執行這段指令——你還沒使用它，程式�
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-29`
+> 證據：`最後推送 2026-12-30`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -89,7 +89,7 @@ npm/pnpm 安裝過程就會執行這段指令——你還沒使用它，程式�
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 2172｜fork 392｜語言 TypeScript｜建立 2025-02-11｜最後推送 2026-12-29
+⭐ 2174｜fork 393｜語言 TypeScript｜建立 2025-02-11｜最後推送 2026-12-30
 
 ---
 

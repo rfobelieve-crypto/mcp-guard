@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `CursorTouch/Windows-MCP` |
 | 專案說明 | MCP Server for Computer Use in Windows |
-| 星數 / Fork | ⭐ 13306 / 1426 |
-| 最後更新 | 2026-12-28 |
+| 星數 / Fork | ⭐ 13333 / 1430 |
+| 最後更新 | 2026-12-29 |
 | 授權 | MIT License |
-| 已掃描檔案 | 344 個 |
-| 檢查時間 | 2026-12-29 03:28 |
+| 已掃描檔案 | 352 個 |
+| 檢查時間 | 2026-12-30 01:46 |
 
 ## 風險摘要
 
@@ -34,7 +34,7 @@
 
 這個 MCP 能在你的電腦上執行系統指令。「桌面／終端控制」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`src/windows_mcp/__main__.py、src/windows_mcp/desktop/control_consent.py、src/windows_mcp/powershell/jobs.py、src/windows_mcp/powershell/service.py、src/windows_mcp/powershell/utils.py`
+> 證據：`src/windows_mcp/__main__.py、src/windows_mcp/desktop/control_consent.py、src/windows_mcp/desktop/window_capture.py、src/windows_mcp/powershell/jobs.py、src/windows_mcp/powershell/service.py`
 
 ### 🔵 低｜[權限] 會讀寫本機檔案（符合宣稱用途）
 
@@ -72,7 +72,7 @@
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-28`
+> 證據：`最後推送 2026-12-29`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -82,7 +82,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 13306｜fork 1426｜語言 Python｜建立 2025-05-13｜最後推送 2026-12-28
+⭐ 13333｜fork 1430｜語言 Python｜建立 2025-05-13｜最後推送 2026-12-29
 
 ---
 

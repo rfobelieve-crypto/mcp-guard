@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `modelscope/FunASR` |
 | 專案說明 | Open-source speech recognition toolkit for training, inference, streaming ASR, V |
-| 星數 / Fork | ⭐ 21501 / 2224 |
-| 最後更新 | 2026-12-29 |
+| 星數 / Fork | ⭐ 21511 / 2229 |
+| 最後更新 | 2026-12-30 |
 | 授權 | MIT License |
-| 已掃描檔案 | 413 個 |
-| 檢查時間 | 2026-12-29 03:29 |
+| 已掃描檔案 | 415 個 |
+| 檢查時間 | 2026-12-30 01:47 |
 
 ## 風險摘要
 
@@ -28,11 +28,11 @@
 
 eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻可能來自外部輸入。請確認被執行的字串不可被使用者或遠端資料操控。
 
-### 🟡 中｜[權限] 會連往 17 個外部主機
+### 🟡 中｜[權限] 會連往 16 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`download.pytorch.org、ghcr.io、huggingface.co、isv-data.oss-cn-hangzhou.aliyuncs.com、modelscope.cn、modelscope.github.io、modelscope.oss-cn-beijing.aliyuncs.com、opensource.org、qianwen-res.oss-cn-beijing.aliyuncs.com、registry.modelcontextprotocol.io…`
+> 證據：`download.pytorch.org、ghcr.io、huggingface.co、isv-data.oss-cn-hangzhou.aliyuncs.com、modelscope.github.io、modelscope.oss-cn-beijing.aliyuncs.com、opensource.org、qianwen-res.oss-cn-beijing.aliyuncs.com、registry.modelcontextprotocol.io、unicodebook.readthedocs.io…`
 
 ### 🔵 低｜[權限] 會讀取環境變數（符合宣稱用途）
 
@@ -74,7 +74,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-29`
+> 證據：`最後推送 2026-12-30`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -84,7 +84,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 21501｜fork 2224｜語言 Python｜建立 2022-11-24｜最後推送 2026-12-29
+⭐ 21511｜fork 2229｜語言 Python｜建立 2022-11-24｜最後推送 2026-12-30
 
 ---
 

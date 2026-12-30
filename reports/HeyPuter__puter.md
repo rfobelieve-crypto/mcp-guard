@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `HeyPuter/puter` |
 | 專案說明 | 🌐 The Internet Computer! Free, Open-Source, and Self-Hostable. |
-| 星數 / Fork | ⭐ 44462 / 4177 |
+| 星數 / Fork | ⭐ 44493 / 4178 |
 | 最後更新 | 2026-12-29 |
 | 授權 | GNU Affero General Public License v3.0 |
 | npm 套件 | `puter.com` |
 | 已掃描檔案 | 409 個 |
-| 檢查時間 | 2026-12-29 03:29 |
+| 檢查時間 | 2026-12-30 01:46 |
 
 ## 風險摘要
 
@@ -41,11 +41,11 @@ npm/pnpm 安裝過程就會執行這段指令——你還沒使用它，程式�
 
 eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻可能來自外部輸入。請確認被執行的字串不可被使用者或遠端資料操控。
 
-### 🟡 中｜[權限] 會連往 120 個外部主機
+### 🟡 中｜[權限] 會連往 125 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`Puter.example、SUB.app.puter.localhost、a.notes.example.test、a.sheets.example.test、a.test、ace-app.test、an-app.puter.site、anything.test、api.anthropic.com、api.deepseek.com…`
+> 證據：`Puter.example、SUB.app.puter.localhost、a.notes.example.test、a.sheets.example.test、a.test、accounts.google.com、ace-app.test、an-app.puter.site、anything.test、api.anthropic.com…`
 
 ### 🔵 低｜[供應鏈] 有 30 個依賴未鎖定版本
 
@@ -89,7 +89,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 安裝前先確認這些金鑰的權限範圍，盡量給最小權限、可隨時撤銷的憑證。
 
-> 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
+> 證據：`API_KEY、PASSWORD、PRIVATE_KEY、SECRET、TOKEN`
 
 ### ⚪ 資訊｜[維護] 最近 0 天內有更新
 
@@ -105,7 +105,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 44462｜fork 4177｜語言 TypeScript｜建立 2024-03-03｜最後推送 2026-12-29
+⭐ 44493｜fork 4178｜語言 TypeScript｜建立 2024-03-03｜最後推送 2026-12-29
 
 ---
 

@@ -7,11 +7,11 @@
 | 稽核對象 | `AIops-tools/Monitoring-AIops` |
 | 專案說明 | Governed SolarWinds Orion + PRTG ops: canned SWQL, alert rollup, 31 MCP tools (p |
 | 星數 / Fork | ⭐ 0 / 1 |
-| 最後更新 | 2026-12-27 |
+| 最後更新 | 2026-12-29 |
 | 授權 | MIT License |
 | npm 套件 | `@zw008/monitoring-aiops`（registry 查無） |
-| 已掃描檔案 | 111 個 |
-| 檢查時間 | 2026-12-29 03:35 |
+| 已掃描檔案 | 116 個 |
+| 檢查時間 | 2026-12-30 01:53 |
 
 ## 風險摘要
 
@@ -19,11 +19,11 @@
 
 ## 詳細發現
 
-### 🟡 中｜[權限] 會連往 5 個外部主機
+### 🟡 中｜[權限] 會連往 6 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`anthropic.com、example.invalid、glama.ai、smithery.ai、static.modelcontextprotocol.io`
+> 證據：`anthropic.com、api.test、example.invalid、glama.ai、smithery.ai、static.modelcontextprotocol.io`
 
 ### 🔵 低｜[供應鏈] 有 5 個依賴未鎖定版本
 
@@ -79,11 +79,11 @@
 
 > 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 2 天內有更新
+### ⚪ 資訊｜[維護] 最近 0 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-27`
+> 證據：`最後推送 2026-12-29`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -93,7 +93,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 0｜fork 1｜語言 Python｜建立 2026-07-12｜最後推送 2026-12-27
+⭐ 0｜fork 1｜語言 Python｜建立 2026-07-12｜最後推送 2026-12-29
 
 ---
 

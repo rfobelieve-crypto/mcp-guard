@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `codefuturist/email-mcp` |
 | 專案說明 | Email MCP server with full IMAP + SMTP support — read, search, send, manage, and |
-| 星數 / Fork | ⭐ 190 / 81 |
+| 星數 / Fork | ⭐ 190 / 82 |
 | 最後更新 | 2026-12-21 |
 | 授權 | GNU Lesser General Public License v3.0 |
 | npm 套件 | `@codefuturist/email-mcp` |
 | 已掃描檔案 | 250 個 |
-| 檢查時間 | 2026-12-29 03:34 |
+| 檢查時間 | 2026-12-30 01:52 |
 
 ## 風險摘要
 
@@ -55,7 +55,7 @@ npm/pnpm 安裝過程就會執行這段指令——你還沒使用它，程式�
 
 > 證據：`src/cli/keychain-store.ts、src/cli/open-command.ts、src/cli/scheduler.ts、src/cli/server-commands.ts、src/cli/update.ts`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（59 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（61 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -93,7 +93,7 @@ npm/pnpm 安裝過程就會執行這段指令——你還沒使用它，程式�
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 190｜fork 81｜語言 TypeScript｜建立 2026-02-18｜最後推送 2026-12-21
+⭐ 190｜fork 82｜語言 TypeScript｜建立 2026-02-18｜最後推送 2026-12-21
 
 ---
 
