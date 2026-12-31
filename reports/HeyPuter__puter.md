@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `HeyPuter/puter` |
 | 專案說明 | 🌐 The Internet Computer! Free, Open-Source, and Self-Hostable. |
-| 星數 / Fork | ⭐ 44493 / 4178 |
-| 最後更新 | 2026-12-29 |
+| 星數 / Fork | ⭐ 44519 / 4184 |
+| 最後更新 | 2026-12-31 |
 | 授權 | GNU Affero General Public License v3.0 |
 | npm 套件 | `puter.com` |
 | 已掃描檔案 | 409 個 |
-| 檢查時間 | 2026-12-30 01:46 |
+| 檢查時間 | 2026-12-31 01:30 |
 
 ## 風險摘要
 
@@ -29,7 +29,7 @@
 
 動態執行字串會讓靜態稽核失效，需確認來源不可被外部輸入操控。但它自述是「程式碼／版控工具」，這類用途通常**不需要**這個能力。請確認這是必要功能，而不是多餘或被夾帶的權限。
 
-> 證據：`src/backend/clients/redis/RedisClient.test.ts、src/backend/core/http/middleware/privateAppGate.test.ts、src/backend/core/http/middleware/puterSite.ts`
+> 證據：`src/backend/clients/redis/RedisClient.test.ts`
 
 ### 🟡 中｜[供應鏈] 安裝時會自動執行腳本：prepare
 
@@ -41,11 +41,11 @@ npm/pnpm 安裝過程就會執行這段指令——你還沒使用它，程式�
 
 eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻可能來自外部輸入。請確認被執行的字串不可被使用者或遠端資料操控。
 
-### 🟡 中｜[權限] 會連往 125 個外部主機
+### 🟡 中｜[權限] 會連往 141 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`Puter.example、SUB.app.puter.localhost、a.notes.example.test、a.sheets.example.test、a.test、accounts.google.com、ace-app.test、an-app.puter.site、anything.test、api.anthropic.com…`
+> 證據：`Puter.example、a.notes.example.test、a.sheets.example.test、a.test、accounts.google.com、ace-app.test、acme.example、adobe.com.acme.example、an-app.puter.site、anything.test…`
 
 ### 🔵 低｜[供應鏈] 有 30 個依賴未鎖定版本
 
@@ -57,7 +57,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 環境變數常存放 API 金鑰。確認它只讀自己需要的那幾個。「程式碼／版控工具」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`extensions/devWatcher.test.ts、extensions/devWatcher.ts、src/backend/benchUtil.ts、src/backend/clients/database/PostgresDatabaseClient.integration.test.ts、src/backend/clients/database/migrationRunner.mysql.test.ts`
+> 證據：`extensions/devWatcher.test.ts、extensions/devWatcher.ts、src/backend/benchUtil.ts、src/backend/clients/database/MySQLDatabaseClient.mysql.test.ts、src/backend/clients/database/PostgresDatabaseClient.integration.test.ts`
 
 ### 🔵 低｜[權限] 會執行外部指令 / 開子行程（符合宣稱用途）
 
@@ -69,7 +69,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 確認它存取的路徑範圍，避免它能讀到憑證、金鑰或私人文件。「程式碼／版控工具」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`src/backend/clients/database/migrationRunner.test.ts、src/backend/clients/s3/S3Client.ts、src/backend/controllers/apps/AppController.test.ts、src/backend/core/http/middleware/rateLimit.test.js`
+> 證據：`src/backend/clients/database/migrationRunner.test.ts、src/backend/clients/s3/S3Client.ts、src/backend/controllers/apps/AppController.test.ts、src/backend/controllers/share/PublicLinkController.ts`
 
 ### ⚪ 資訊｜[代理指令檔] 已掃描 2 個代理指令檔
 
@@ -95,7 +95,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-29`
+> 證據：`最後推送 2026-12-31`
 
 ### ⚪ 資訊｜[身分] 官方 registry：網域驗證
 
@@ -105,7 +105,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 44493｜fork 4178｜語言 TypeScript｜建立 2024-03-03｜最後推送 2026-12-29
+⭐ 44519｜fork 4184｜語言 TypeScript｜建立 2024-03-03｜最後推送 2026-12-31
 
 ---
 

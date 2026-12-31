@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `modelscope/FunASR` |
 | 專案說明 | Open-source speech recognition toolkit for training, inference, streaming ASR, V |
-| 星數 / Fork | ⭐ 21511 / 2229 |
-| 最後更新 | 2026-12-30 |
+| 星數 / Fork | ⭐ 21523 / 2236 |
+| 最後更新 | 2026-12-31 |
 | 授權 | MIT License |
 | 已掃描檔案 | 415 個 |
-| 檢查時間 | 2026-12-30 01:47 |
+| 檢查時間 | 2026-12-31 01:31 |
 
 ## 風險摘要
 
@@ -38,19 +38,19 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 環境變數常存放 API 金鑰。確認它只讀自己需要的那幾個。「程式碼／版控工具」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`.github/workflows/publish-mcp-server.yml、.github/workflows/test-funasr-torch-package.yml、.github/workflows/test-numpy-compatibility.yml、docs/benchmark/vllm_official_native_20260907.json、examples/industrial_data_pretraining/fun_asr_nano/model.py`
+> 證據：`.github/workflows/publish-mcp-server.yml、.github/workflows/test-autogpt.yml、.github/workflows/test-funasr-torch-package.yml、.github/workflows/test-numpy-compatibility.yml、docs/benchmark/vllm_official_native_20260907.json`
+
+### 🔵 低｜[權限] 會執行外部指令 / 開子行程（符合宣稱用途）
+
+這個 MCP 能在你的電腦上執行系統指令。「程式碼／版控工具」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
+
+> 證據：`.github/workflows/test-autogpt.yml、examples/industrial_data_pretraining/qwen3_asr/transcribe_vllm_offline.py`
 
 ### 🔵 低｜[權限] 會讀寫本機檔案（符合宣稱用途）
 
 確認它存取的路徑範圍，避免它能讀到憑證、金鑰或私人文件。「程式碼／版控工具」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
 > 證據：`.github/workflows/test-offline-cpu-docker.yml、.github/workflows/test-online-cpu-docker.yml、benchmark_vllm.py、examples/aishell/e_paraformer/utils/compute_wer.py、examples/aishell/e_paraformer/utils/extract_embeds.py`
-
-### 🔵 低｜[權限] 會執行外部指令 / 開子行程（符合宣稱用途）
-
-這個 MCP 能在你的電腦上執行系統指令。「程式碼／版控工具」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
-
-> 證據：`examples/industrial_data_pretraining/qwen3_asr/transcribe_vllm_offline.py`
 
 ### ⚪ 資訊｜[代理指令檔] 沒有代理指令檔
 
@@ -74,7 +74,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-30`
+> 證據：`最後推送 2026-12-31`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -84,7 +84,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 21511｜fork 2229｜語言 Python｜建立 2022-11-24｜最後推送 2026-12-30
+⭐ 21523｜fork 2236｜語言 Python｜建立 2022-11-24｜最後推送 2026-12-31
 
 ---
 

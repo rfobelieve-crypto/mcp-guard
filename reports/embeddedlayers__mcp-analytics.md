@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `embeddedlayers/mcp-analytics` |
 | 專案說明 | A statistical analyst in your AI chat. Bring a dataset and a question, get back  |
-| 星數 / Fork | ⭐ 9 / 1 |
+| 星數 / Fork | ⭐ 9 / 2 |
 | 最後更新 | 2026-10-26 |
 | 授權 | MIT License |
 | npm 套件 | `@mcp-analytics/mcp-analytics` |
 | 已掃描檔案 | 34 個 |
-| 檢查時間 | 2026-12-30 01:51 |
+| 檢查時間 | 2026-12-31 01:35 |
 
 ## 風險摘要
 
@@ -55,7 +55,7 @@
 
 > 證據：`API_KEY、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 64 天內有更新
+### ⚪ 資訊｜[維護] 最近 65 天內有更新
 
 專案仍在活躍維護中。
 
@@ -69,7 +69,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 9｜fork 1｜語言 未標示｜建立 2025-09-17｜最後推送 2026-10-26
+⭐ 9｜fork 2｜語言 未標示｜建立 2025-09-17｜最後推送 2026-10-26
 
 ---
 

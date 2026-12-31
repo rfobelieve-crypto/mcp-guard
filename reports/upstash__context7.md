@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `upstash/context7` |
 | 專案說明 | Context7 Platform -- Up-to-date docs for AI agents |
-| 星數 / Fork | ⭐ 67135 / 3443 |
-| 最後更新 | 2026-12-29 |
+| 星數 / Fork | ⭐ 67182 / 3446 |
+| 最後更新 | 2026-12-30 |
 | 授權 | MIT License |
 | npm 套件 | `@upstash/context7`（registry 查無） |
-| 已掃描檔案 | 386 個 |
-| 檢查時間 | 2026-12-30 01:46 |
+| 已掃描檔案 | 390 個 |
+| 檢查時間 | 2026-12-31 01:30 |
 
 ## 風險摘要
 
@@ -72,7 +72,7 @@ Always call for these cases. Agents often skip them:
 
 > 證據：`packages/admin-mcp/src/ui/console-html.ts、packages/admin-mcp/test/admin-mcp.test.ts、packages/admin-mcp/ui/demo/host.ts、packages/admin-mcp/ui/src/host.ts、packages/cli/src/__tests__/auth-utils.test.ts`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（116 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（111 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -96,11 +96,11 @@ Always call for these cases. Agents often skip them:
 
 > 證據：`API_KEY、PASSWORD、PRIVATE_KEY、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 1 天內有更新
+### ⚪ 資訊｜[維護] 最近 0 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-29`
+> 證據：`最後推送 2026-12-30`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -110,7 +110,7 @@ Always call for these cases. Agents often skip them:
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 67135｜fork 3443｜語言 TypeScript｜建立 2025-03-26｜最後推送 2026-12-29
+⭐ 67182｜fork 3446｜語言 TypeScript｜建立 2025-03-26｜最後推送 2026-12-30
 
 ---
 

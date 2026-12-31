@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `MervinPraison/PraisonAI` |
 | 專案說明 | Open-source Python framework for AI agent teams. Run them in Telegram, Discord,  |
-| 星數 / Fork | ⭐ 10642 / 1779 |
-| 最後更新 | 2026-12-29 |
+| 星數 / Fork | ⭐ 10652 / 1781 |
+| 最後更新 | 2026-12-31 |
 | 授權 | MIT License |
 | 已掃描檔案 | 446 個 |
-| 檢查時間 | 2026-12-30 01:47 |
+| 檢查時間 | 2026-12-31 01:31 |
 
 ## 風險摘要
 
@@ -58,7 +58,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`.github/scripts/claude-fork-reviews.py、.github/scripts/claude-owner-selftest.py、.github/scripts/outsider-review.js、.github/scripts/release-gate.js、examples/catalog/run_all_catalog_examples.py`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（158 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（87 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -68,7 +68,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`AGENTS.md（Agent 指令（AGENTS.md 慣例））、examples/cookbooks/release_brief/skills/release-brief/SKILL.md（Agent Skill 指令（SKILL.md））、examples/skills/pdf-processing/SKILL.md（Agent Skill 指令（SKILL.md））、src/praisonai-agents/.cursorrules（Cursor 規則）、src/praisonai-agents/AGENTS.md（Agent 指令（AGENTS.md 慣例））、src/praisonai-agents/tests/.windsurfrules（Windsurf 規則）…`
 
-### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 36 段 description）
+### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 35 段 description）
 
 沒有偵測到已知的注入樣式與隱藏字元。這不等於絕對安全，但常見的 tool poisoning 手法都沒有命中。
 
@@ -86,7 +86,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-29`
+> 證據：`最後推送 2026-12-31`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -96,7 +96,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 10642｜fork 1779｜語言 Python｜建立 2024-03-19｜最後推送 2026-12-29
+⭐ 10652｜fork 1781｜語言 Python｜建立 2024-03-19｜最後推送 2026-12-31
 
 ---
 

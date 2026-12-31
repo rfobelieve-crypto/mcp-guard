@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `ChromeDevTools/chrome-devtools-mcp` |
 | 專案說明 | Chrome DevTools for coding agents |
-| 星數 / Fork | ⭐ 64967 / 4623 |
-| 最後更新 | 2026-12-29 |
+| 星數 / Fork | ⭐ 65024 / 4625 |
+| 最後更新 | 2026-12-30 |
 | 授權 | BSD 3-Clause "New" or "Revised" License |
 | npm 套件 | `chrome-devtools-mcp` |
-| 已掃描檔案 | 387 個 |
-| 檢查時間 | 2026-12-30 01:46 |
+| 已掃描檔案 | 400 個 |
+| 檢查時間 | 2026-12-31 01:30 |
 
 ## 風險摘要
 
@@ -23,7 +23,7 @@
 
 動態執行字串會讓靜態稽核失效，需確認來源不可被外部輸入操控。但它自述是「瀏覽器／網頁自動化」，這類用途通常**不需要**這個能力。請確認這是必要功能，而不是多餘或被夾帶的權限。
 
-> 證據：`tests/devtools/DevtoolsUtils.test.ts、tests/tools/input.test.ts`
+> 證據：`tests/e2e/devtools-target-universe.test.ts、tests/e2e/input-tools.test.ts`
 
 ### 🟡 中｜[代理指令檔] 指令檔要求模型對使用者隱瞞（疑為引述或警告）
 
@@ -67,7 +67,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`AGENTS.md（Agent 指令（AGENTS.md 慣例））、skills/a11y-debugging/SKILL.md（Agent Skill 指令（SKILL.md））、skills/chrome-devtools-cli/SKILL.md（Agent Skill 指令（SKILL.md））、skills/chrome-devtools/SKILL.md（Agent Skill 指令（SKILL.md））、skills/cookie-debugging/SKILL.md（Agent Skill 指令（SKILL.md））、skills/debug-optimize-lcp/SKILL.md（Agent Skill 指令（SKILL.md））…`
 
-### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 100 段 description）
+### ⚪ 資訊｜[工具描述投毒] 未發現可疑工具描述（已掃描 101 段 description）
 
 沒有偵測到已知的注入樣式與隱藏字元。這不等於絕對安全，但常見的 tool poisoning 手法都沒有命中。
 
@@ -81,11 +81,11 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 0 天內有更新
+### ⚪ 資訊｜[維護] 最近 1 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-29`
+> 證據：`最後推送 2026-12-30`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -95,7 +95,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 64967｜fork 4623｜語言 TypeScript｜建立 2025-09-11｜最後推送 2026-12-29
+⭐ 65024｜fork 4625｜語言 TypeScript｜建立 2025-09-11｜最後推送 2026-12-30
 
 ---
 
