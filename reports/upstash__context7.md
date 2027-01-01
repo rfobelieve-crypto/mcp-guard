@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `upstash/context7` |
 | 專案說明 | Context7 Platform -- Up-to-date docs for AI agents |
-| 星數 / Fork | ⭐ 67182 / 3446 |
-| 最後更新 | 2026-12-30 |
+| 星數 / Fork | ⭐ 67218 / 3455 |
+| 最後更新 | 2026-12-31 |
 | 授權 | MIT License |
 | npm 套件 | `@upstash/context7`（registry 查無） |
-| 已掃描檔案 | 390 個 |
-| 檢查時間 | 2026-12-31 01:30 |
+| 已掃描檔案 | 391 個 |
+| 檢查時間 | 2027-01-01 01:48 |
 
 ## 風險摘要
 
@@ -51,14 +51,9 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 這在正常 MCP 中很常見（引導模型選對工具），但也是投毒用來搶奪呼叫權的手法。請確認它引導的方向合理、且沒有附帶額外指令。
 
-> 證據：`packages/mcp/src/lib/server-instructions.ts｜「${CALL_RULE}
+> 證據：`packages/mcp/src/lib/server-instructions.ts｜「${CODEX_FIRST_LINE}
 
-${DOCS_PREFERENCE}
-
-${SKIP_RULES}
-
-Always call for these cases. Agents often skip them:
-- Porting code to 」`
+Call Context7 when you are not sure of a detail of a library or tool: its API, options, defaults, l」`
 
 ### 🔵 低｜[權限] 會讀取環境變數（符合宣稱用途）
 
@@ -72,7 +67,7 @@ Always call for these cases. Agents often skip them:
 
 > 證據：`packages/admin-mcp/src/ui/console-html.ts、packages/admin-mcp/test/admin-mcp.test.ts、packages/admin-mcp/ui/demo/host.ts、packages/admin-mcp/ui/src/host.ts、packages/cli/src/__tests__/auth-utils.test.ts`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（111 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（124 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -96,11 +91,11 @@ Always call for these cases. Agents often skip them:
 
 > 證據：`API_KEY、PASSWORD、PRIVATE_KEY、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 0 天內有更新
+### ⚪ 資訊｜[維護] 最近 1 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-30`
+> 證據：`最後推送 2026-12-31`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -110,7 +105,7 @@ Always call for these cases. Agents often skip them:
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 67182｜fork 3446｜語言 TypeScript｜建立 2025-03-26｜最後推送 2026-12-30
+⭐ 67218｜fork 3455｜語言 TypeScript｜建立 2025-03-26｜最後推送 2026-12-31
 
 ---
 

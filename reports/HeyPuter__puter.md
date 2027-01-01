@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `HeyPuter/puter` |
 | 專案說明 | 🌐 The Internet Computer! Free, Open-Source, and Self-Hostable. |
-| 星數 / Fork | ⭐ 44519 / 4184 |
+| 星數 / Fork | ⭐ 44527 / 4183 |
 | 最後更新 | 2026-12-31 |
 | 授權 | GNU Affero General Public License v3.0 |
 | npm 套件 | `puter.com` |
 | 已掃描檔案 | 409 個 |
-| 檢查時間 | 2026-12-31 01:30 |
+| 檢查時間 | 2027-01-01 01:48 |
 
 ## 風險摘要
 
@@ -105,7 +105,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 44519｜fork 4184｜語言 TypeScript｜建立 2024-03-03｜最後推送 2026-12-31
+⭐ 44527｜fork 4183｜語言 TypeScript｜建立 2024-03-03｜最後推送 2026-12-31
 
 ---
 

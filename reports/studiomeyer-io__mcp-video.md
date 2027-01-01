@@ -1,23 +1,33 @@
 # MCP 安檢報告：studiomeyer-io/mcp-video
 
-> **結論：🟢 未發現明顯風險**　常見風險樣式均未命中；仍建議只給最小權限憑證。
+> **結論：🟡 需人工複核**　有 1 項高風險項目，確認它是功能必需後才安裝。
 
 | 項目 | 內容 |
 |---|---|
 | 稽核對象 | `studiomeyer-io/mcp-video` |
 | 專案說明 | Cinema-grade video production MCP server — 8 tools for recording, editing, effec |
 | 星數 / Fork | ⭐ 8 / 3 |
-| 最後更新 | 2026-12-29 |
+| 最後更新 | 2027-01-01 |
 | 授權 | MIT License |
 | npm 套件 | `@studiomeyer/mcp-video` |
-| 已掃描檔案 | 80 個 |
-| 檢查時間 | 2026-12-31 01:36 |
+| 已掃描檔案 | 85 個 |
+| 檢查時間 | 2027-01-01 01:52 |
 
 ## 風險摘要
 
-🟡 中 1　🔵 低 4　⚪ 資訊 7
+🟠 高 1　🟡 中 2　🔵 低 4　⚪ 資訊 7
 
 ## 詳細發現
+
+### 🟠 高｜[權限] ⚠ 使用 eval / 動態執行程式碼（超出宣稱用途）
+
+動態執行字串會讓靜態稽核失效，需確認來源不可被外部輸入操控。但它自述是「瀏覽器／網頁自動化」，這類用途通常**不需要**這個能力。請確認這是必要功能，而不是多餘或被夾帶的權限。
+
+> 證據：`src/tools/engine/editing.test.ts`
+
+### 🟡 中｜[權限] 使用動態執行（eval）需額外留意
+
+eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻可能來自外部輸入。請確認被執行的字串不可被使用者或遠端資料操控。
 
 ### 🟡 中｜[權限] 會連往 17 個外部主機
 
@@ -35,7 +45,7 @@
 
 這個 MCP 能在你的電腦上執行系統指令。「瀏覽器／網頁自動化」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`scripts/check-deps.js、src/lib/ffmpeg-bin.ts、src/lib/ffmpeg-run.test.ts、src/lib/ffmpeg-run.ts`
+> 證據：`scripts/check-deps.js、src/lib/ffmpeg-bin.ts、src/lib/ffmpeg-filter.test.ts、src/lib/ffmpeg-run.test.ts、src/lib/ffmpeg-run.ts`
 
 ### 🔵 低｜[權限] 會讀取環境變數（符合宣稱用途）
 
@@ -67,11 +77,11 @@
 
 > 證據：`API_KEY、PASSWORD、PRIVATE_KEY、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 1 天內有更新
+### ⚪ 資訊｜[維護] 最近 0 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-29`
+> 證據：`最後推送 2027-01-01`
 
 ### ⚪ 資訊｜[身分] 官方 registry：網域驗證
 
@@ -81,7 +91,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 8｜fork 3｜語言 TypeScript｜建立 2026-03-14｜最後推送 2026-12-29
+⭐ 8｜fork 3｜語言 TypeScript｜建立 2026-03-14｜最後推送 2027-01-01
 
 ---
 

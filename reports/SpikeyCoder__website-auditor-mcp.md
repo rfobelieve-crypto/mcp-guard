@@ -7,11 +7,11 @@
 | 稽核對象 | `SpikeyCoder/website-auditor-mcp` |
 | 專案說明 | （無） |
 | 星數 / Fork | ⭐ 1 / 0 |
-| 最後更新 | 2026-12-29 |
+| 最後更新 | 2026-12-31 |
 | 授權 | MIT License |
 | npm 套件 | `website-auditor-mcp` |
-| 已掃描檔案 | 192 個 |
-| 檢查時間 | 2026-12-31 01:36 |
+| 已掃描檔案 | 181 個 |
+| 檢查時間 | 2027-01-01 01:52 |
 
 ## 風險摘要
 
@@ -47,7 +47,7 @@
 
 這個 MCP 能在你的電腦上執行系統指令。「瀏覽器／網頁自動化」類工具本來就需要這個能力，屬預期範圍；重點是你**知情**並給予對應的信任。
 
-> 證據：`tests/checkHosted.test.ts、tests/codexPluginPack.test.ts、tests/codexPluginVersion.test.ts、tests/docs/theHostedDeployRunsInTheMcpFolder.test.ts、tests/docs/theSwitchOverDocsSayOneThing.test.ts`
+> 證據：`tests/checkHosted.test.ts、tests/codexPluginPack.test.ts、tests/codexPluginVersion.test.ts、tests/docs/theSwitchOverDocsSayOneThing.test.ts、tests/releaseFinishesWhatItStarts.test.ts`
 
 ### ⚪ 資訊｜[代理指令檔] 已掃描 16 個代理指令檔
 
@@ -69,11 +69,11 @@
 
 > 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 1 天內有更新
+### ⚪ 資訊｜[維護] 最近 0 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-29`
+> 證據：`最後推送 2026-12-31`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -83,7 +83,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 1｜fork 0｜語言 TypeScript｜建立 2026-07-01｜最後推送 2026-12-29
+⭐ 1｜fork 0｜語言 TypeScript｜建立 2026-07-01｜最後推送 2026-12-31
 
 ---
 

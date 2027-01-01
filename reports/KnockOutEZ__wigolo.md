@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `KnockOutEZ/wigolo` |
 | 專案說明 | The go-to web for your AI coding agent — local-first search, fetch, crawl & rese |
-| 星數 / Fork | ⭐ 5757 / 498 |
-| 最後更新 | 2026-12-30 |
+| 星數 / Fork | ⭐ 5759 / 500 |
+| 最後更新 | 2026-12-31 |
 | 授權 | Other |
 | npm 套件 | `wigolo` |
 | 已掃描檔案 | 420 個 |
-| 檢查時間 | 2026-12-31 01:32 |
+| 檢查時間 | 2027-01-01 01:49 |
 
 ## 風險摘要
 
@@ -29,7 +29,7 @@
 
 依賴用浮動版號，代表未來自動拉到的新版可能與你稽核過的內容不同。
 
-> 證據：`@anthropic-ai/sdk@^0.91.1、@google/genai@^1.51.0、@iarna/toml@^2.2.5、@inkjs/ui@^2.0.0、@inquirer/prompts@^7.10.1、@modelcontextprotocol/sdk@^1.29.0…`
+> 證據：`@anthropic-ai/sdk@^0.91.1、@google/genai@^1.51.0、@iarna/toml@^2.2.5、@inkjs/ui@^2.0.0、@inquirer/prompts@^7.10.1、@modelcontextprotocol/sdk@^1.32.3…`
 
 ### 🔵 低｜[權限] 會讀寫本機檔案（符合宣稱用途）
 
@@ -73,11 +73,11 @@
 
 > 證據：`API_KEY、PASSWORD、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 1 天內有更新
+### ⚪ 資訊｜[維護] 最近 0 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-30`
+> 證據：`最後推送 2026-12-31`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -87,7 +87,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 5757｜fork 498｜語言 TypeScript｜建立 2026-04-12｜最後推送 2026-12-30
+⭐ 5759｜fork 500｜語言 TypeScript｜建立 2026-04-12｜最後推送 2026-12-31
 
 ---
 

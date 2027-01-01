@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `modelcontextprotocol/servers` |
 | 專案說明 | Model Context Protocol Reference Servers |
-| 星數 / Fork | ⭐ 93322 / 12116 |
+| 星數 / Fork | ⭐ 93345 / 12122 |
 | 最後更新 | 2026-12-31 |
 | 授權 | Other |
 | npm 套件 | `@modelcontextprotocol/servers`（registry 查無） |
 | 已掃描檔案 | 404 個 |
-| 檢查時間 | 2026-12-31 01:29 |
+| 檢查時間 | 2027-01-01 01:47 |
 
 ## 風險摘要
 
@@ -87,7 +87,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`API_KEY、PASSWORD、PRIVATE_KEY、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 0 天內有更新
+### ⚪ 資訊｜[維護] 最近 1 天內有更新
 
 專案仍在活躍維護中。
 
@@ -95,7 +95,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 93322｜fork 12116｜語言 TypeScript｜建立 2024-11-19｜最後推送 2026-12-31
+⭐ 93345｜fork 12122｜語言 TypeScript｜建立 2024-11-19｜最後推送 2026-12-31
 
 ---
 

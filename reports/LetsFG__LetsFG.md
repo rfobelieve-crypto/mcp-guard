@@ -5,12 +5,12 @@
 | 項目 | 內容 |
 |---|---|
 | 稽核對象 | `LetsFG/LetsFG` |
-| 專案說明 | LetsFG | Book the best flights or hotels from Claude, ChatGPT or any AI agent. D |
-| 星數 / Fork | ⭐ 2359 / 162 |
-| 最後更新 | 2026-12-27 |
+| 專案說明 | Search and book flights and hotels from ChatGPT, Claude, Perplexity or any AI ag |
+| 星數 / Fork | ⭐ 2361 / 162 |
+| 最後更新 | 2026-12-31 |
 | 授權 | Other |
-| 已掃描檔案 | 168 個 |
-| 檢查時間 | 2026-12-31 01:34 |
+| 已掃描檔案 | 170 個 |
+| 檢查時間 | 2027-01-01 01:50 |
 
 ## 風險摘要
 
@@ -68,15 +68,15 @@
 
 > 證據：`API_KEY、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 4 天內有更新
+### ⚪ 資訊｜[維護] 最近 0 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-27`
+> 證據：`最後推送 2026-12-31`
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 2359｜fork 162｜語言 Python｜建立 2026-03-01｜最後推送 2026-12-27
+⭐ 2361｜fork 162｜語言 Python｜建立 2026-03-01｜最後推送 2026-12-31
 
 ---
 

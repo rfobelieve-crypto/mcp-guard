@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `JanDeDobbeleer/oh-my-posh` |
 | 專案說明 | The most customisable and low-latency cross platform/shell prompt renderer |
-| 星數 / Fork | ⭐ 23933 / 2822 |
-| 最後更新 | 2026-12-29 |
+| 星數 / Fork | ⭐ 23936 / 2825 |
+| 最後更新 | 2026-12-31 |
 | 授權 | MIT License |
 | 已掃描檔案 | 405 個 |
-| 檢查時間 | 2026-12-31 01:31 |
+| 檢查時間 | 2027-01-01 01:48 |
 
 ## 風險摘要
 
@@ -28,11 +28,11 @@
 
 eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻可能來自外部輸入。請確認被執行的字串不可被使用者或遠端資料操控。
 
-### 🟡 中｜[權限] 會連往 21 個外部主機
+### 🟡 中｜[權限] 會連往 22 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`aka.ms、cdn.ohmyposh.dev、containers.dev、discord.com、docs.microsoft.com、en.wikipedia.org、example.awsapps.com、go.microsoft.com、golang.org、golangci-lint.run…`
+> 證據：`aka.ms、argo-cd.readthedocs.io、cdn.ohmyposh.dev、containers.dev、discord.com、docs.microsoft.com、en.wikipedia.org、example.awsapps.com、go.microsoft.com、golang.org…`
 
 ### 🔵 低｜[權限] 會執行外部指令 / 開子行程（符合宣稱用途）
 
@@ -72,11 +72,11 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 > 證據：`PASSWORD、PRIVATE_KEY、SECRET、TOKEN`
 
-### ⚪ 資訊｜[維護] 最近 2 天內有更新
+### ⚪ 資訊｜[維護] 最近 0 天內有更新
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-29`
+> 證據：`最後推送 2026-12-31`
 
 ### ⚪ 資訊｜[身分] 官方 registry：網域驗證
 
@@ -86,7 +86,7 @@ eval 會讓靜態稽核失效——原始碼看起來安全，執行的內容卻
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 23933｜fork 2822｜語言 Go｜建立 2019-03-13｜最後推送 2026-12-29
+⭐ 23936｜fork 2825｜語言 Go｜建立 2019-03-13｜最後推送 2026-12-31
 
 ---
 

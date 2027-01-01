@@ -6,11 +6,11 @@
 |---|---|
 | 稽核對象 | `droidrun/mobilerun` |
 | 專案說明 | Open-source mobile automation framework for Android and iOS. Use Python, the CLI |
-| 星數 / Fork | ⭐ 10583 / 1160 |
-| 最後更新 | 2026-12-30 |
+| 星數 / Fork | ⭐ 10608 / 1168 |
+| 最後更新 | 2026-12-31 |
 | 授權 | MIT License |
 | 已掃描檔案 | 400 個 |
-| 檢查時間 | 2026-12-31 01:31 |
+| 檢查時間 | 2027-01-01 01:48 |
 
 ## 風險摘要
 
@@ -18,11 +18,11 @@
 
 ## 詳細發現
 
-### 🟡 中｜[權限] 會連往 10 個外部主機
+### 🟡 中｜[權限] 會連往 6 個外部主機
 
 確認這些連線是功能必需的，而不是把你的資料送到第三方。
 
-> 證據：`api.mobilerun.ai、api.test、cloud.mobilerun.ai、docs.claude.com、docs.mobilerun.ai、eu.i.posthog.com、example.invalid、phone.test、staging.test、test.pypi.org`
+> 證據：`api.mobilerun.ai、cloud.mobilerun.ai、docs.claude.com、docs.mobilerun.ai、eu.i.posthog.com、test.pypi.org`
 
 ### 🔵 低｜[供應鏈] 有 17 個依賴未鎖定版本
 
@@ -72,7 +72,7 @@
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-30`
+> 證據：`最後推送 2026-12-31`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -82,7 +82,7 @@
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 10583｜fork 1160｜語言 Python｜建立 2025-04-12｜最後推送 2026-12-30
+⭐ 10608｜fork 1168｜語言 Python｜建立 2025-04-12｜最後推送 2026-12-31
 
 ---
 
