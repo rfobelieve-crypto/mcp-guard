@@ -6,12 +6,12 @@
 |---|---|
 | 稽核對象 | `upstash/context7` |
 | 專案說明 | Context7 Platform -- Up-to-date docs for AI agents |
-| 星數 / Fork | ⭐ 67218 / 3455 |
-| 最後更新 | 2026-12-31 |
+| 星數 / Fork | ⭐ 67261 / 3464 |
+| 最後更新 | 2027-01-01 |
 | 授權 | MIT License |
 | npm 套件 | `@upstash/context7`（registry 查無） |
 | 已掃描檔案 | 391 個 |
-| 檢查時間 | 2027-01-01 01:48 |
+| 檢查時間 | 2027-01-02 01:49 |
 
 ## 風險摘要
 
@@ -67,7 +67,7 @@ Call Context7 when you are not sure of a detail of a library or tool: its API, o
 
 > 證據：`packages/admin-mcp/src/ui/console-html.ts、packages/admin-mcp/test/admin-mcp.test.ts、packages/admin-mcp/ui/demo/host.ts、packages/admin-mcp/ui/src/host.ts、packages/cli/src/__tests__/auth-utils.test.ts`
 
-### 🔵 低｜[維護] 未處理 issue 偏多（124 則）
+### 🔵 低｜[維護] 未處理 issue 偏多（133 則）
 
 可能代表維護者回應不及，遇到問題時求助無門。
 
@@ -95,7 +95,7 @@ Call Context7 when you are not sure of a detail of a library or tool: its API, o
 
 專案仍在活躍維護中。
 
-> 證據：`最後推送 2026-12-31`
+> 證據：`最後推送 2027-01-01`
 
 ### ⚪ 資訊｜[身分] 官方 registry：GitHub 帳號驗證
 
@@ -105,7 +105,7 @@ Call Context7 when you are not sure of a detail of a library or tool: its API, o
 
 ### ⚪ 資訊｜[身分] 倉庫基本資料
 
-⭐ 67218｜fork 3455｜語言 TypeScript｜建立 2025-03-26｜最後推送 2026-12-31
+⭐ 67261｜fork 3464｜語言 TypeScript｜建立 2025-03-26｜最後推送 2027-01-01
 
 ---
 
